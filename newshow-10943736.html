@@ -39,6 +39,7 @@
     <li><a href="/about.html" >关于我们</a></li>
     <li><a href="/contact.html" >联系我们</a></li>
   </ul>
+  <button class="burger" id="burgerBtn" aria-label="menu"><span></span><span></span><span></span></button>
   <div class="hd-cta">
     <a class="lang-sw" href="https://nbq.nhpwr.com/en/" style="margin-right:12px;font-size:13px;font-weight:600;color:#5b6b7c;border:1px solid #d7e0ea;border-radius:16px;padding:4px 10px;white-space:nowrap">EN</a>
     <div class="hd-tel"><span>服务热线</span><b>0531-68684888</b></div>
@@ -48,6 +49,7 @@
 <div class="mnav" id="mnav">
   <div class="mnav-h"><b>能华机电</b><button id="mnavClose" aria-label="close">✕</button></div>
   <a href="/">首页</a><a href="/products.html">产品中心</a>
+  <a class="sub" href="/products.html#cat-comm">通信电源</a><a class="sub" href="/products.html#cat-inv">逆变器</a><a class="sub" href="/products.html#cat-conv">直流变换器</a><a class="sub" href="/products.html#cat-ups">UPS/EPS 电源系统</a><a class="sub" href="/products.html#cat-custom">定制电源</a>
   <a href="/news.html">资讯中心</a><a href="/about.html">关于我们</a>
   <a href="/contact.html">联系我们</a>
   <div class="mnav-tel">0531-68684888<br>18766446695</div>
@@ -64,7 +66,7 @@
 <span style="font-size:14px;">在数据中心、通信基站、工业配电等核心场景中，<span style="font-size:18px;">高频开关电源</span>是供电系统的核心枢纽，而配套机柜作为电源设备的承载载体、防护外壳与运行空间，直接决定电源系统的运行稳定性、使用寿命与运维便捷性。很多供电故障、设备老化、系统宕机问题，并非源于电源主机质量缺陷，而是机柜选型不当、参数不匹配、防护不达标、结构不合理所致。机柜选型绝非简单的尺寸匹配，而是兼顾适配性、安全性、散热性、扩展性的系统性工程。唯有遵循科学选型准则，精准匹配工况需求，才能让高频开关电源长效稳定运行。深耕高频电源研发与配套方案的能华机电，始终坚持“机柜同源、精准适配”的理念，以标准化、定制化的机柜配套方案，为电源系统稳定运转筑牢硬件根基。</span>
 </p>
 <p style="text-align:center;text-indent:2em;">
-<img align="" alt="如何选择高频开关电源配套机柜？" height="298" src="/images/c3af8251231a.jpg" title="如何选择高频开关电源配套机柜？" width="500"/>
+<img align="" alt="如何选择高频开关电源配套机柜？" src="/images/c3af8251231a.jpg" title="如何选择高频开关电源配套机柜？"/>
 </p>
 <p style="text-indent:2em;">
 <span style="font-size:14px;">精准匹配尺寸参数、贴合设备规格，是机柜选型的基础核心原则。高频开关电源为模块化精密设备，对安装空间、机柜规格有着严苛要求。市面上机柜尺寸规格繁杂，若选型仅凭经验盲目选择，极易出现空间不足、设备卡顿、尾部外露、安装错位等问题，不仅影响设备装配精度，还会导致线路排布混乱、检修空间缺失。选型过程中，需严格对照电源模块尺寸、模块数量、母线规格及蓄电池体积，核算机柜高度、宽度、深度，同时结合现场机房门洞、摆放空间尺寸，保障设备顺利进场、规范安装。能华机电依托丰富的工程经验，针对不同功率、不同模块的高频开关电源，匹配标准化机柜尺寸，兼顾装配适配性与现场落地性，从源头杜绝尺寸不符带来的安装隐患。</span>
@@ -125,7 +127,7 @@
   <div class="bottom"><span>© 2026 济南能华机电设备有限公司 · nbq.nhpwr.com</span><span>济南市高新区联合财富广场1号楼1506</span></div>
 </div></footer>
 <div class="float-cs">
-  <div class="cs-panel" id="csPanel">
+  <div class="cs-panel off" id="csPanel">
     <button class="cs-close" id="csClose" aria-label="close">✕</button>
     <div class="cs-head"><b>扫码加微信</b><span>18766446695</span></div>
     <div class="cs-body"><div class="qr"><img src="/assets/wechat-qr.jpg" alt="WeChat QR"></div>
@@ -140,6 +142,7 @@
 </div>
 <script>
 (function(){var b=document.getElementById('csBtn'),p=document.getElementById('csPanel'),c=document.getElementById('csClose');
+if(p&&window.matchMedia&&window.matchMedia('(min-width:1081px)').matches){p.classList.remove('off')}
 b&&b.addEventListener('click',function(){p.classList.toggle('off')});c&&c.addEventListener('click',function(){p.classList.add('off')});
 var burger=document.getElementById('mnav'),close=document.getElementById('mnavClose');
 document.querySelectorAll('.burger').forEach(function(x){x.addEventListener('click',function(){burger.classList.add('on')})});

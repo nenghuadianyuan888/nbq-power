@@ -39,6 +39,7 @@
     <li><a href="/about.html" >关于我们</a></li>
     <li><a href="/contact.html" >联系我们</a></li>
   </ul>
+  <button class="burger" id="burgerBtn" aria-label="menu"><span></span><span></span><span></span></button>
   <div class="hd-cta">
     <a class="lang-sw" href="https://nbq.nhpwr.com/en/" style="margin-right:12px;font-size:13px;font-weight:600;color:#5b6b7c;border:1px solid #d7e0ea;border-radius:16px;padding:4px 10px;white-space:nowrap">EN</a>
     <div class="hd-tel"><span>服务热线</span><b>0531-68684888</b></div>
@@ -48,6 +49,7 @@
 <div class="mnav" id="mnav">
   <div class="mnav-h"><b>能华机电</b><button id="mnavClose" aria-label="close">✕</button></div>
   <a href="/">首页</a><a href="/products.html">产品中心</a>
+  <a class="sub" href="/products.html#cat-comm">通信电源</a><a class="sub" href="/products.html#cat-inv">逆变器</a><a class="sub" href="/products.html#cat-conv">直流变换器</a><a class="sub" href="/products.html#cat-ups">UPS/EPS 电源系统</a><a class="sub" href="/products.html#cat-custom">定制电源</a>
   <a href="/news.html">资讯中心</a><a href="/about.html">关于我们</a>
   <a href="/contact.html">联系我们</a>
   <div class="mnav-tel">0531-68684888<br>18766446695</div>
@@ -64,7 +66,7 @@
 <span style="font-size:14px;">通信基础设施的持续建设，对直流供电系统提出了更高要求，节能降耗、高效稳定已经成为电源选型的核心指标。传统可控硅（晶闸管）直流电源曾在早期机房广泛使用，依靠晶闸管相控整流实现交直流变换。但随着技术发展，以高频开关变换为核心的<span style="font-size:18px;">48V通信电源</span>逐步替代可控硅电源，成为通信基站、机房、弱电工程的主流供电方案。济南能华机电设备有限公司深耕通信电源研发制造多年，在大量项目对比测试中验证：48V高频通信电源相比可控硅直流电源拥有显著的节能优势，这种差距来源于拓扑架构、工作频率、功率器件与控制方式的底层差异，并非简单的参数微调，是电力电子技术迭代带来的能效变革。</span>
 </p>
 <p style="text-align:center;text-indent:2em;">
-<img align="" alt="48v通信电源为什么比可控硅直流电源节能呢?" height="667" src="/images/bc85d57da547.jpg" title="48v通信电源为什么比可控硅直流电源节能呢?" width="500"/>
+<img align="" alt="48v通信电源为什么比可控硅直流电源节能呢?" src="/images/bc85d57da547.jpg" title="48v通信电源为什么比可控硅直流电源节能呢?"/>
 </p>
 <p style="text-indent:2em;">
 <span style="font-size:14px;">可控硅直流电源采用工频相控整流方案，工作频率与市电50Hz保持一致，依靠改变晶闸管导通角调节输出电压。这种架构先天存在能耗短板。首先，工频变压器体积庞大、铜损铁损高。工频变压器铁芯与绕组在持续工作中不断产生热量，大量电能以热能形式散失。其次，相控整流会产生严重的谐波污染，功率因数偏低。可控硅在非全导通状态下，输入电流波形畸变，无功功率占比高，电网需要额外承载无功电流，不仅造成电能浪费，还会干扰机房内其他通信设备。同时，可控硅电源调节响应速度慢，轻载工况下效率断崖式下跌，机房负载往往波动较大，夜间业务量下降时，可控硅电源依旧维持较高损耗，长期运行累计的耗电量十分可观。此外，可控硅电源散热压力大，配套散热风机需要持续大功率运转，进一步增加了附属能耗。</span>
@@ -131,7 +133,7 @@
   <div class="bottom"><span>© 2026 济南能华机电设备有限公司 · nbq.nhpwr.com</span><span>济南市高新区联合财富广场1号楼1506</span></div>
 </div></footer>
 <div class="float-cs">
-  <div class="cs-panel" id="csPanel">
+  <div class="cs-panel off" id="csPanel">
     <button class="cs-close" id="csClose" aria-label="close">✕</button>
     <div class="cs-head"><b>扫码加微信</b><span>18766446695</span></div>
     <div class="cs-body"><div class="qr"><img src="/assets/wechat-qr.jpg" alt="WeChat QR"></div>
@@ -146,6 +148,7 @@
 </div>
 <script>
 (function(){var b=document.getElementById('csBtn'),p=document.getElementById('csPanel'),c=document.getElementById('csClose');
+if(p&&window.matchMedia&&window.matchMedia('(min-width:1081px)').matches){p.classList.remove('off')}
 b&&b.addEventListener('click',function(){p.classList.toggle('off')});c&&c.addEventListener('click',function(){p.classList.add('off')});
 var burger=document.getElementById('mnav'),close=document.getElementById('mnavClose');
 document.querySelectorAll('.burger').forEach(function(x){x.addEventListener('click',function(){burger.classList.add('on')})});

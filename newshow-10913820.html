@@ -39,6 +39,7 @@
     <li><a href="/about.html" >关于我们</a></li>
     <li><a href="/contact.html" >联系我们</a></li>
   </ul>
+  <button class="burger" id="burgerBtn" aria-label="menu"><span></span><span></span><span></span></button>
   <div class="hd-cta">
     <a class="lang-sw" href="https://nbq.nhpwr.com/en/" style="margin-right:12px;font-size:13px;font-weight:600;color:#5b6b7c;border:1px solid #d7e0ea;border-radius:16px;padding:4px 10px;white-space:nowrap">EN</a>
     <div class="hd-tel"><span>服务热线</span><b>0531-68684888</b></div>
@@ -48,6 +49,7 @@
 <div class="mnav" id="mnav">
   <div class="mnav-h"><b>能华机电</b><button id="mnavClose" aria-label="close">✕</button></div>
   <a href="/">首页</a><a href="/products.html">产品中心</a>
+  <a class="sub" href="/products.html#cat-comm">通信电源</a><a class="sub" href="/products.html#cat-inv">逆变器</a><a class="sub" href="/products.html#cat-conv">直流变换器</a><a class="sub" href="/products.html#cat-ups">UPS/EPS 电源系统</a><a class="sub" href="/products.html#cat-custom">定制电源</a>
   <a href="/news.html">资讯中心</a><a href="/about.html">关于我们</a>
   <a href="/contact.html">联系我们</a>
   <div class="mnav-tel">0531-68684888<br>18766446695</div>
@@ -64,7 +66,7 @@
 <span style="font-size:14px;"><span style="font-size:18px;">48V通信电源</span>是通信基站、机房设备、弱电系统的核心供电基石，是保障通信网络稳定传输、设备持续运行的“心脏”。在数字化网络全覆盖、通信服务全天候运转的当下，通信电源的稳定性、安全性与长效性，直接关系到通信系统的正常运转，关乎民生通信保障与行业基建稳定。当下众多运维单位存在普遍认知误区：重设备采购、轻后期维保，重故障抢修、轻前置预防，长期忽视48V通信电源的定期检查与保养。殊不知，优质的设备性能源于精良生产工艺，更得益于常态化、规范化的运维养护。深耕通信电源领域多年的能华机电电源，始终坚持“品质造设备，维保护长效”的发展理念，深耕48V通信电源运维体系建设，以科学定期的检查保养模式，印证维保工作的核心价值，为通信设备稳定运行保驾护航。</span>
 </p>
 <p style="text-align:center;text-indent:2em;">
-<img align="" alt="定期检查保养48v通信电源的优点" height="500" src="/images/0266d64a1814.jpg" title="定期检查保养48v通信电源的优点" width="500"/>
+<img align="" alt="定期检查保养48v通信电源的优点" src="/images/0266d64a1814.jpg" title="定期检查保养48v通信电源的优点"/>
 </p>
 <p style="text-indent:2em;">
 <span style="font-size:14px;">定期检查保养，是规避安全隐患、筑牢通信运维安全防线的根本保障。48V通信电源长期处于不间断运行状态，常年承受电压波动、环境潮湿、灰尘堆积、元件老化等多重影响。若无定期维保，电源模块积尘短路、蓄电池容量衰减、线路接头氧化、散热系统堵塞等隐患会持续累积，轻则出现供电不稳、电压异常、设备闪断等问题，重则引发短路起火、设备烧毁、基站瘫痪等重大安全事故，造成不可估量的损失。通信行业属于高连续性、高安全性要求的特殊领域，任何微小的电源故障，都可能引发整片区域的通信中断。相较于故障发生后的被动抢修，定期检查保养是前置性、预防性的安全管控手段。能华机电电源始终将安全运维放在首位，倡导标准化定期维保机制，针对48V通信电源的电路模块、蓄电池组、散热系统、接线端子、稳压系统开展周期性专项排查，提前识别隐性故障、消除安全隐患，从源头规避设备安全风险，为通信系统运行筑牢安全屏障。</span>
@@ -125,7 +127,7 @@
   <div class="bottom"><span>© 2026 济南能华机电设备有限公司 · nbq.nhpwr.com</span><span>济南市高新区联合财富广场1号楼1506</span></div>
 </div></footer>
 <div class="float-cs">
-  <div class="cs-panel" id="csPanel">
+  <div class="cs-panel off" id="csPanel">
     <button class="cs-close" id="csClose" aria-label="close">✕</button>
     <div class="cs-head"><b>扫码加微信</b><span>18766446695</span></div>
     <div class="cs-body"><div class="qr"><img src="/assets/wechat-qr.jpg" alt="WeChat QR"></div>
@@ -140,6 +142,7 @@
 </div>
 <script>
 (function(){var b=document.getElementById('csBtn'),p=document.getElementById('csPanel'),c=document.getElementById('csClose');
+if(p&&window.matchMedia&&window.matchMedia('(min-width:1081px)').matches){p.classList.remove('off')}
 b&&b.addEventListener('click',function(){p.classList.toggle('off')});c&&c.addEventListener('click',function(){p.classList.add('off')});
 var burger=document.getElementById('mnav'),close=document.getElementById('mnavClose');
 document.querySelectorAll('.burger').forEach(function(x){x.addEventListener('click',function(){burger.classList.add('on')})});

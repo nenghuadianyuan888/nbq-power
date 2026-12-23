@@ -39,6 +39,7 @@
     <li><a href="/about.html" >关于我们</a></li>
     <li><a href="/contact.html" >联系我们</a></li>
   </ul>
+  <button class="burger" id="burgerBtn" aria-label="menu"><span></span><span></span><span></span></button>
   <div class="hd-cta">
     <a class="lang-sw" href="https://nbq.nhpwr.com/en/" style="margin-right:12px;font-size:13px;font-weight:600;color:#5b6b7c;border:1px solid #d7e0ea;border-radius:16px;padding:4px 10px;white-space:nowrap">EN</a>
     <div class="hd-tel"><span>服务热线</span><b>0531-68684888</b></div>
@@ -48,6 +49,7 @@
 <div class="mnav" id="mnav">
   <div class="mnav-h"><b>能华机电</b><button id="mnavClose" aria-label="close">✕</button></div>
   <a href="/">首页</a><a href="/products.html">产品中心</a>
+  <a class="sub" href="/products.html#cat-comm">通信电源</a><a class="sub" href="/products.html#cat-inv">逆变器</a><a class="sub" href="/products.html#cat-conv">直流变换器</a><a class="sub" href="/products.html#cat-ups">UPS/EPS 电源系统</a><a class="sub" href="/products.html#cat-custom">定制电源</a>
   <a href="/news.html">资讯中心</a><a href="/about.html">关于我们</a>
   <a href="/contact.html">联系我们</a>
   <div class="mnav-tel">0531-68684888<br>18766446695</div>
@@ -64,7 +66,7 @@
 <span style="font-size:14px;">随着数字新基建持续推进，5G基站、光纤接入站点、边缘计算节点、智慧交通物联网终端大量落地，通信基础设施呈现分布式部署、站点小型化、运维无人化的发展趋势。传统集中式直流电源柜体积庞大、部署僵化，难以适配当前多样化建设场景。<span style="font-size:18px;">嵌入式直流通信电源</span>凭借结构、可靠性、扩容性、智能化、经济性等多重优势，成为通信供电领域主流方案。能华机电电源深耕嵌入式直流通信电源研发与工程落地，结合大量站点现场应用实践，剖析嵌入式直流通信电源得以大范围普及的深层原因。</span>
 </p>
 <p style="text-align:center;text-indent:2em;">
-<img align="" alt="嵌入式直流通信电源应用广的原因分析" height="299" src="/images/cbd0531c6385.jpg" title="嵌入式直流通信电源应用广的原因分析" width="500"/>
+<img align="" alt="嵌入式直流通信电源应用广的原因分析" src="/images/cbd0531c6385.jpg" title="嵌入式直流通信电源应用广的原因分析"/>
 </p>
 <p style="text-indent:2em;">
 <span style="font-size:14px;">嵌入式机架化结构，空间占用小、部署灵活，是其应用场景不断拓展的基础条件。传统独立电源柜需要单独规划机房区域，土建、布线工程量大，在很多小型站点、户外一体化机柜、杆站场景下根本没有条件安放。嵌入式直流通信电源采用19英寸标准机架设计，可直接嵌入通信主设备机柜内部，与传输设备、基站BBU、光通信设备同柜集成，无需独立机房空间，大幅节省场地成本。整套系统集成整流单元、交直流配电、防雷保护与监控模块，功率密度高，缩短直流供电线缆长度，减少线路压降与电磁干扰，降低现场施工难度。无论是室内综合接入机房、室外一体化基站柜，还是智慧城市、轨道交通、工业物联网控制柜等狭小空间，能华机电嵌入式直流通信电源均可快速完成装机，适配通信站点分散化、多点化建设需求，打破传统电源对场地条件的限制，拓展了供电设备的适用边界。</span>
@@ -137,7 +139,7 @@
   <div class="bottom"><span>© 2026 济南能华机电设备有限公司 · nbq.nhpwr.com</span><span>济南市高新区联合财富广场1号楼1506</span></div>
 </div></footer>
 <div class="float-cs">
-  <div class="cs-panel" id="csPanel">
+  <div class="cs-panel off" id="csPanel">
     <button class="cs-close" id="csClose" aria-label="close">✕</button>
     <div class="cs-head"><b>扫码加微信</b><span>18766446695</span></div>
     <div class="cs-body"><div class="qr"><img src="/assets/wechat-qr.jpg" alt="WeChat QR"></div>
@@ -152,6 +154,7 @@
 </div>
 <script>
 (function(){var b=document.getElementById('csBtn'),p=document.getElementById('csPanel'),c=document.getElementById('csClose');
+if(p&&window.matchMedia&&window.matchMedia('(min-width:1081px)').matches){p.classList.remove('off')}
 b&&b.addEventListener('click',function(){p.classList.toggle('off')});c&&c.addEventListener('click',function(){p.classList.add('off')});
 var burger=document.getElementById('mnav'),close=document.getElementById('mnavClose');
 document.querySelectorAll('.burger').forEach(function(x){x.addEventListener('click',function(){burger.classList.add('on')})});

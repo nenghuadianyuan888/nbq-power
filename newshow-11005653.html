@@ -39,6 +39,7 @@
     <li><a href="/about.html" >关于我们</a></li>
     <li><a href="/contact.html" >联系我们</a></li>
   </ul>
+  <button class="burger" id="burgerBtn" aria-label="menu"><span></span><span></span><span></span></button>
   <div class="hd-cta">
     <a class="lang-sw" href="https://nbq.nhpwr.com/en/" style="margin-right:12px;font-size:13px;font-weight:600;color:#5b6b7c;border:1px solid #d7e0ea;border-radius:16px;padding:4px 10px;white-space:nowrap">EN</a>
     <div class="hd-tel"><span>服务热线</span><b>0531-68684888</b></div>
@@ -48,6 +49,7 @@
 <div class="mnav" id="mnav">
   <div class="mnav-h"><b>能华机电</b><button id="mnavClose" aria-label="close">✕</button></div>
   <a href="/">首页</a><a href="/products.html">产品中心</a>
+  <a class="sub" href="/products.html#cat-comm">通信电源</a><a class="sub" href="/products.html#cat-inv">逆变器</a><a class="sub" href="/products.html#cat-conv">直流变换器</a><a class="sub" href="/products.html#cat-ups">UPS/EPS 电源系统</a><a class="sub" href="/products.html#cat-custom">定制电源</a>
   <a href="/news.html">资讯中心</a><a href="/about.html">关于我们</a>
   <a href="/contact.html">联系我们</a>
   <div class="mnav-tel">0531-68684888<br>18766446695</div>
@@ -64,7 +66,7 @@
 <span style="font-size:14px;">在5G基站、边缘机房、通信接入站点等场景中，<span style="font-size:18px;">48V通信电源</span>作为整套通信系统的动力基石，承担着市电变换、负载供电、后备储能的核心职能。市电正常时，它将交流电转换为稳定的-48V直流电，为通信设备供电并给蓄电池浮充；市电中断，蓄电池无缝接续供电，保障业务不中断；市电恢复后自动转入充电流程。设备能否长期可靠运行，不仅取决于电源硬件本身的品质，更依赖标准化的使用流程、常态化巡检与科学的故障处置。济南能华机电设备有限公司深耕通信电源领域多年，在大量项目落地实践中总结出：只有吃透48V通信电源操作规范，建立全周期运维体系，才能规避接线错误、电池早衰、模块过热短路等风险，为通信基础设施筑牢供电防线。</span>
 </p>
 <p style="text-align:center;text-indent:2em;">
-<img align="" alt="分享48v通信电源使用方法" height="500" src="/images/d6d901ec60bb.jpg" title="分享48v通信电源使用方法" width="500"/>
+<img align="" alt="分享48v通信电源使用方法" src="/images/d6d901ec60bb.jpg" title="分享48v通信电源使用方法"/>
 </p>
 <p style="text-indent:2em;">
 <span style="font-size:14px;">用好48V通信电源，首要前提是严守上电与断电的操作顺序，杜绝颠倒流程带来的设备损伤。整套系统由交流配电单元、高频整流模块、监控单元、蓄电池组、直流配电单元组成，模块化机型支持整流模块无损伤热插拔，方便现场快速维护，但便捷不等于可以随意带电操作。设备初次投运前，技术人员需要逐项开展上电前检查：核验交流输入电压是否在额定范围，线缆规格匹配负载电流，接线端子紧固，区分直流正负极，严防反接；清理机柜内部杂物灰尘，检查防雷模块状态，查看蓄电池有无鼓包、漏液、变形。确认全部条件达标后，方可按规范上电：先闭合交流输入空开，启动整流模块，待监控面板电压稳定在标准区间，再接入蓄电池熔丝，蕞后接通负载回路。断电操作顺序与之相反，优先断开负载，再切断电池回路，蕞后关闭交流输入。济南能华机电设备有限公司在设备交付配套指引中反复强调，严禁带大负载直接强行断电，瞬时冲击电压极易击穿整流模块、损毁后端通信设备，这是现场作业不可逾越的安全底线。</span>
@@ -125,7 +127,7 @@
   <div class="bottom"><span>© 2026 济南能华机电设备有限公司 · nbq.nhpwr.com</span><span>济南市高新区联合财富广场1号楼1506</span></div>
 </div></footer>
 <div class="float-cs">
-  <div class="cs-panel" id="csPanel">
+  <div class="cs-panel off" id="csPanel">
     <button class="cs-close" id="csClose" aria-label="close">✕</button>
     <div class="cs-head"><b>扫码加微信</b><span>18766446695</span></div>
     <div class="cs-body"><div class="qr"><img src="/assets/wechat-qr.jpg" alt="WeChat QR"></div>
@@ -140,6 +142,7 @@
 </div>
 <script>
 (function(){var b=document.getElementById('csBtn'),p=document.getElementById('csPanel'),c=document.getElementById('csClose');
+if(p&&window.matchMedia&&window.matchMedia('(min-width:1081px)').matches){p.classList.remove('off')}
 b&&b.addEventListener('click',function(){p.classList.toggle('off')});c&&c.addEventListener('click',function(){p.classList.add('off')});
 var burger=document.getElementById('mnav'),close=document.getElementById('mnavClose');
 document.querySelectorAll('.burger').forEach(function(x){x.addEventListener('click',function(){burger.classList.add('on')})});

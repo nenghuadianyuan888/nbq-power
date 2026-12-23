@@ -39,6 +39,7 @@
     <li><a href="/about.html" >关于我们</a></li>
     <li><a href="/contact.html" >联系我们</a></li>
   </ul>
+  <button class="burger" id="burgerBtn" aria-label="menu"><span></span><span></span><span></span></button>
   <div class="hd-cta">
     <a class="lang-sw" href="https://nbq.nhpwr.com/en/" style="margin-right:12px;font-size:13px;font-weight:600;color:#5b6b7c;border:1px solid #d7e0ea;border-radius:16px;padding:4px 10px;white-space:nowrap">EN</a>
     <div class="hd-tel"><span>服务热线</span><b>0531-68684888</b></div>
@@ -48,6 +49,7 @@
 <div class="mnav" id="mnav">
   <div class="mnav-h"><b>能华机电</b><button id="mnavClose" aria-label="close">✕</button></div>
   <a href="/">首页</a><a href="/products.html">产品中心</a>
+  <a class="sub" href="/products.html#cat-comm">通信电源</a><a class="sub" href="/products.html#cat-inv">逆变器</a><a class="sub" href="/products.html#cat-conv">直流变换器</a><a class="sub" href="/products.html#cat-ups">UPS/EPS 电源系统</a><a class="sub" href="/products.html#cat-custom">定制电源</a>
   <a href="/news.html">资讯中心</a><a href="/about.html">关于我们</a>
   <a href="/contact.html">联系我们</a>
   <div class="mnav-tel">0531-68684888<br>18766446695</div>
@@ -64,7 +66,7 @@
 <span style="font-size:14px;"><span style="font-size:18px;">通信开关电源</span>是现代通信网络的“电力心脏”，基站信号传输、机房数据交换、通信设备全天候运转，皆离不开稳定可靠的电源支撑。不同于普通民用开关电源，通信场景对供电的持续性、精准性、抗干扰性、安全性有着极致要求，而电源整机的稳定表现，本质源于各大核心构成模块的各司其职、协同联动。一台高品质的通信开关电源，绝非简单元器件的拼凑，而是输入防护电路、整流滤波单元、功率变换主电路、稳压控制系统、输出保护电路五大关键部分的有机融合。深耕通信电源研发制造领域的能华机电电源，始终立足核心组件的技术迭代与工艺升级，深耕每一个模块的性能优化，以标准化、高品质的核心构成，打造适配严苛通信工况的专注电源产品。</span>
 </p>
 <p style="text-align:center;text-indent:2em;">
-<img align="" alt="通信开关电源的关键构成部分有什么" height="298" src="/images/3bcf4d2281b4.jpg" title="通信开关电源的关键构成部分有什么" width="500"/>
+<img align="" alt="通信开关电源的关键构成部分有什么" src="/images/3bcf4d2281b4.jpg" title="通信开关电源的关键构成部分有什么"/>
 </p>
 <p style="text-indent:2em;">
 <span style="font-size:14px;">输入防护与EMI滤波单元，是通信开关电源的第一道安全屏障，决定电源的环境适配能力。通信设备多部署于户外基站、城郊机房、工业周边等复杂场景，电网波动、雷电浪涌、高频电磁干扰、瞬时冲击电流无处不在，若无完善的前端防护，精密电源电路极易被击穿损毁。该核心单元主要由保险丝、NTC热敏电阻、压敏电阻、共模电感、安规电容等关键元器件组成，兼具防护与净化双重功能。一方面可抑制上电瞬间的冲击电流，抵御电网高压浪涌，避免整机突发损毁；另一方面能有效过滤电网中的共模、差模干扰，净化输入电能，阻断电磁杂波对后级电路的影响。行业内诸多低端电源为压缩成本，简化滤波电路、删减防护元器件，导致设备抗干扰能力薄弱，极易出现频闪、停机、烧毁等故障。能华机电电源坚持配齐高端滤波防护组件，优化电路布局，强化前端抗干扰、抗雷击、防冲击性能，让电源在复杂电网环境中稳定启动、安全运行。</span>
@@ -137,7 +139,7 @@
   <div class="bottom"><span>© 2026 济南能华机电设备有限公司 · nbq.nhpwr.com</span><span>济南市高新区联合财富广场1号楼1506</span></div>
 </div></footer>
 <div class="float-cs">
-  <div class="cs-panel" id="csPanel">
+  <div class="cs-panel off" id="csPanel">
     <button class="cs-close" id="csClose" aria-label="close">✕</button>
     <div class="cs-head"><b>扫码加微信</b><span>18766446695</span></div>
     <div class="cs-body"><div class="qr"><img src="/assets/wechat-qr.jpg" alt="WeChat QR"></div>
@@ -152,6 +154,7 @@
 </div>
 <script>
 (function(){var b=document.getElementById('csBtn'),p=document.getElementById('csPanel'),c=document.getElementById('csClose');
+if(p&&window.matchMedia&&window.matchMedia('(min-width:1081px)').matches){p.classList.remove('off')}
 b&&b.addEventListener('click',function(){p.classList.toggle('off')});c&&c.addEventListener('click',function(){p.classList.add('off')});
 var burger=document.getElementById('mnav'),close=document.getElementById('mnavClose');
 document.querySelectorAll('.burger').forEach(function(x){x.addEventListener('click',function(){burger.classList.add('on')})});

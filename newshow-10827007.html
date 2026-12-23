@@ -39,6 +39,7 @@
     <li><a href="/about.html" >关于我们</a></li>
     <li><a href="/contact.html" >联系我们</a></li>
   </ul>
+  <button class="burger" id="burgerBtn" aria-label="menu"><span></span><span></span><span></span></button>
   <div class="hd-cta">
     <a class="lang-sw" href="https://nbq.nhpwr.com/en/" style="margin-right:12px;font-size:13px;font-weight:600;color:#5b6b7c;border:1px solid #d7e0ea;border-radius:16px;padding:4px 10px;white-space:nowrap">EN</a>
     <div class="hd-tel"><span>服务热线</span><b>0531-68684888</b></div>
@@ -48,6 +49,7 @@
 <div class="mnav" id="mnav">
   <div class="mnav-h"><b>能华机电</b><button id="mnavClose" aria-label="close">✕</button></div>
   <a href="/">首页</a><a href="/products.html">产品中心</a>
+  <a class="sub" href="/products.html#cat-comm">通信电源</a><a class="sub" href="/products.html#cat-inv">逆变器</a><a class="sub" href="/products.html#cat-conv">直流变换器</a><a class="sub" href="/products.html#cat-ups">UPS/EPS 电源系统</a><a class="sub" href="/products.html#cat-custom">定制电源</a>
   <a href="/news.html">资讯中心</a><a href="/about.html">关于我们</a>
   <a href="/contact.html">联系我们</a>
   <div class="mnav-tel">0531-68684888<br>18766446695</div>
@@ -64,7 +66,7 @@
 <span style="font-size:14px;">户外设备是现代社会运转的“神经末梢”，从通信基站、电力巡检设备到市政亮化灯具、交通监控系统，从偏远山区的信号发射器到城市街头的智能终端，它们常年暴露在风雨、高温、严寒、粉尘等复杂环境中，承受着极端天气与电压波动的双重考验。而<span style="font-size:18px;">高频开关直流电源柜</span>，作为户外设备的“动力心脏”，以高效、稳定、可靠的供电保障，破解户外供电难题，确保各类户外设备持续正常运行，成为支撑户外基础设施稳定运转的核心基石。能华机电电源深耕高频开关直流电源领域，以专业研发与精细化制造，打造适配户外复杂工况的电源柜产品，用稳定供电守护户外设备每一刻的正常运转，彰显企业责任与技术实力。</span>
 </p>
 <p style="text-align:center;text-indent:2em;">
-<img align="" alt="高频开关直流电源柜的应用确保户外设备的一切正常运行" height="500" src="/images/6b8b4044c430.jpg" title="高频开关直流电源柜的应用确保户外设备的一切正常运行" width="500"/>
+<img align="" alt="高频开关直流电源柜的应用确保户外设备的一切正常运行" src="/images/6b8b4044c430.jpg" title="高频开关直流电源柜的应用确保户外设备的一切正常运行"/>
 </p>
 <p style="text-indent:2em;">
 <span style="font-size:14px;">高频开关直流电源柜的高效稳定供电，是户外设备抵御极端环境、持续运转的核心支撑。户外环境的不确定性，对供电设备的适应性提出了极高要求——高温暴晒易导致电源元件老化，暴雨潮湿可能引发短路故障，严寒低温会影响供电稳定性，电压波动则可能直接导致设备停机。而高频开关直流电源柜凭借自身核心技术优势，完美适配户外复杂工况：其高频整流技术大幅提升供电效率，减少能量损耗，确保在不同环境下都能输出稳定的直流电源；完善的防护设计，可抵御户外风雨、粉尘、高低温等侵蚀，避免因环境因素引发的供电故障；精准的电压调控功能，能有效应对电网电压波动，防止电压过高或过低对户外设备造成损坏。试想，若没有高频开关直流电源柜的保障，通信基站可能因电压不稳中断信号，交通监控可能因暴雨短路停止工作，市政亮化灯具可能因供电故障陷入黑暗，各类户外设备的正常运行将无从谈起。</span>
@@ -125,7 +127,7 @@
   <div class="bottom"><span>© 2026 济南能华机电设备有限公司 · nbq.nhpwr.com</span><span>济南市高新区联合财富广场1号楼1506</span></div>
 </div></footer>
 <div class="float-cs">
-  <div class="cs-panel" id="csPanel">
+  <div class="cs-panel off" id="csPanel">
     <button class="cs-close" id="csClose" aria-label="close">✕</button>
     <div class="cs-head"><b>扫码加微信</b><span>18766446695</span></div>
     <div class="cs-body"><div class="qr"><img src="/assets/wechat-qr.jpg" alt="WeChat QR"></div>
@@ -140,6 +142,7 @@
 </div>
 <script>
 (function(){var b=document.getElementById('csBtn'),p=document.getElementById('csPanel'),c=document.getElementById('csClose');
+if(p&&window.matchMedia&&window.matchMedia('(min-width:1081px)').matches){p.classList.remove('off')}
 b&&b.addEventListener('click',function(){p.classList.toggle('off')});c&&c.addEventListener('click',function(){p.classList.add('off')});
 var burger=document.getElementById('mnav'),close=document.getElementById('mnavClose');
 document.querySelectorAll('.burger').forEach(function(x){x.addEventListener('click',function(){burger.classList.add('on')})});

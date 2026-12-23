@@ -39,6 +39,7 @@
     <li><a href="/about.html" >关于我们</a></li>
     <li><a href="/contact.html" >联系我们</a></li>
   </ul>
+  <button class="burger" id="burgerBtn" aria-label="menu"><span></span><span></span><span></span></button>
   <div class="hd-cta">
     <a class="lang-sw" href="https://nbq.nhpwr.com/en/" style="margin-right:12px;font-size:13px;font-weight:600;color:#5b6b7c;border:1px solid #d7e0ea;border-radius:16px;padding:4px 10px;white-space:nowrap">EN</a>
     <div class="hd-tel"><span>服务热线</span><b>0531-68684888</b></div>
@@ -48,6 +49,7 @@
 <div class="mnav" id="mnav">
   <div class="mnav-h"><b>能华机电</b><button id="mnavClose" aria-label="close">✕</button></div>
   <a href="/">首页</a><a href="/products.html">产品中心</a>
+  <a class="sub" href="/products.html#cat-comm">通信电源</a><a class="sub" href="/products.html#cat-inv">逆变器</a><a class="sub" href="/products.html#cat-conv">直流变换器</a><a class="sub" href="/products.html#cat-ups">UPS/EPS 电源系统</a><a class="sub" href="/products.html#cat-custom">定制电源</a>
   <a href="/news.html">资讯中心</a><a href="/about.html">关于我们</a>
   <a href="/contact.html">联系我们</a>
   <div class="mnav-tel">0531-68684888<br>18766446695</div>
@@ -64,7 +66,7 @@
 <span style="font-size:14px;">在数字化、智能化飞速发展，电力作为各行各业的核心动力，其稳定、高效、精准的供给，直接决定着设备运行的可靠性与业务开展的连续性。<span style="font-size:18px;">高频开关电源</span>作为现代电力转换与供给体系的核心枢纽，摒弃了传统电源的短板，凭借高效节能、调控精准、体积小巧的优势，深度渗透到工业生产、通信基站、数据中心、新能源等诸多领域，成为连接电网与终端设备的“桥梁”。作为深耕电源领域多年的专注企业，能华机电电源深知，高频开关电源的作用远不止“电能转换”的表层功能，其在保障供电稳定、推动节能降耗、赋能产业升级等方面发挥着不可替代的核心作用，这既是技术迭代的必然成果，也是能华机电电源深耕研发、践行责任，为各行业赋能的生动体现。</span>
 </p>
 <p style="text-align:center;text-indent:2em;">
-<img align="" alt="你了解高频开关电源的具体作用吗" height="365" src="/images/d88c4bfd7502.jpg" title="你了解高频开关电源的具体作用吗" width="500"/>
+<img align="" alt="你了解高频开关电源的具体作用吗" src="/images/d88c4bfd7502.jpg" title="你了解高频开关电源的具体作用吗"/>
 </p>
 <p style="text-indent:2em;">
 <span style="font-size:14px;">高频开关电源的核心作用，在于实现电能的高效转换与精准调控，为终端设备提供稳定可靠的电力支撑。电力供给的核心需求的是“适配”——不同终端设备对电压、电流的要求各不相同，而电网输入的电能往往无法直接满足设备需求，高频开关电源的核心价值，就是通过交流-直流、直流-直流的精准转换，将电网电能转化为终端设备所需的稳定电力，同时实现电压、电流的精准调控，保障设备正常运行。能华机电电源深耕高频开关电源研发生产，其产品凭借先进的PWM脉冲宽度调制技术，可实现输出电压、电流的精准调控，误差控制在行业水平，既能适配精密电子设备的低功耗、高精度供电需求，也能满足工业设备的高功率、高稳定性供电要求。无论是通信基站的信号发射器，还是数据中心的服务器集群，亦或是工业生产线的PLC控制器，都需要高频开关电源提供稳定、精准的电力供给，避免因电压波动、电流不稳导致设备故障、数据丢失或生产中断，这也是高频开关电源成为各行业核心供电设备的根本原因。</span>
@@ -131,7 +133,7 @@
   <div class="bottom"><span>© 2026 济南能华机电设备有限公司 · nbq.nhpwr.com</span><span>济南市高新区联合财富广场1号楼1506</span></div>
 </div></footer>
 <div class="float-cs">
-  <div class="cs-panel" id="csPanel">
+  <div class="cs-panel off" id="csPanel">
     <button class="cs-close" id="csClose" aria-label="close">✕</button>
     <div class="cs-head"><b>扫码加微信</b><span>18766446695</span></div>
     <div class="cs-body"><div class="qr"><img src="/assets/wechat-qr.jpg" alt="WeChat QR"></div>
@@ -146,6 +148,7 @@
 </div>
 <script>
 (function(){var b=document.getElementById('csBtn'),p=document.getElementById('csPanel'),c=document.getElementById('csClose');
+if(p&&window.matchMedia&&window.matchMedia('(min-width:1081px)').matches){p.classList.remove('off')}
 b&&b.addEventListener('click',function(){p.classList.toggle('off')});c&&c.addEventListener('click',function(){p.classList.add('off')});
 var burger=document.getElementById('mnav'),close=document.getElementById('mnavClose');
 document.querySelectorAll('.burger').forEach(function(x){x.addEventListener('click',function(){burger.classList.add('on')})});

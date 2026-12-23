@@ -39,6 +39,7 @@
     <li><a href="/about.html" >关于我们</a></li>
     <li><a href="/contact.html" >联系我们</a></li>
   </ul>
+  <button class="burger" id="burgerBtn" aria-label="menu"><span></span><span></span><span></span></button>
   <div class="hd-cta">
     <a class="lang-sw" href="https://nbq.nhpwr.com/en/" style="margin-right:12px;font-size:13px;font-weight:600;color:#5b6b7c;border:1px solid #d7e0ea;border-radius:16px;padding:4px 10px;white-space:nowrap">EN</a>
     <div class="hd-tel"><span>服务热线</span><b>0531-68684888</b></div>
@@ -48,6 +49,7 @@
 <div class="mnav" id="mnav">
   <div class="mnav-h"><b>能华机电</b><button id="mnavClose" aria-label="close">✕</button></div>
   <a href="/">首页</a><a href="/products.html">产品中心</a>
+  <a class="sub" href="/products.html#cat-comm">通信电源</a><a class="sub" href="/products.html#cat-inv">逆变器</a><a class="sub" href="/products.html#cat-conv">直流变换器</a><a class="sub" href="/products.html#cat-ups">UPS/EPS 电源系统</a><a class="sub" href="/products.html#cat-custom">定制电源</a>
   <a href="/news.html">资讯中心</a><a href="/about.html">关于我们</a>
   <a href="/contact.html">联系我们</a>
   <div class="mnav-tel">0531-68684888<br>18766446695</div>
@@ -64,7 +66,7 @@
 <span style="font-size:14px;"><span style="font-size:18px;">48V通信电源</span>是通信基站、机房设备、储能配套、亮化工程等领域的基础供电核心设备，原生设计以恒压输出为核心，主打电压稳定、持续稳压供电。但在LED亮化负载、蓄电池充电、精密设备测试、老化试验等特殊工况中，恒定电压输出无法适配负载动态变化需求，极易出现电流波动、负载过载、设备损伤等问题。因此，依托成熟的48V通信电源电路改造搭建恒流装置，实现恒压、恒流双模切换，成为工业供电升级的重要技术方向。深耕通信电源研发制造与电路优化领域的能华机电电源，基于多年工程实战经验，通过标准化、安全化的电路改造逻辑，解锁48V通信电源恒流输出能力，让传统恒压电源适配更多精细化、专注化的工业供电场景。</span>
 </p>
 <p style="text-align:center;text-indent:2em;">
-<img align="" alt="想要48v通信电源电路形成恒流装置该怎么做" height="500" src="/images/d6d901ec60bb.jpg" title="想要48v通信电源电路形成恒流装置该怎么做" width="500"/>
+<img align="" alt="想要48v通信电源电路形成恒流装置该怎么做" src="/images/d6d901ec60bb.jpg" title="想要48v通信电源电路形成恒流装置该怎么做"/>
 </p>
 <p style="text-indent:2em;">
 <span style="font-size:14px;">厘清电路工作原理，是48V通信电源成功搭建恒流装置的核心前提。传统48V通信电源本质是稳压型开关电源，核心逻辑是通过反馈电路锁定输出电压，无论负载电阻如何小幅波动，始终维持48V恒定电压输出，输出电流随负载变化被动浮动。而恒流装置的核心特性与之相反，需实现负载动态变化时，输出电流恒定不变，电压随负载电阻自适应调节，短路状态下亦可稳定控流，杜绝电流激增过载。二者的核心差异在于反馈控制逻辑：恒压电源采样输出电压调节占空比，恒流装置需采样输出电流实现闭环调控。基于这一原理，48V通信电源改造并非颠覆原有电路架构，而是在原有稳压电路基础上，增设独立电流采样、基准对比、闭环调控模块，构建“电压、电流双闭环控制系统”，这也是低成本、高效率实现恒流输出的核心理论支撑。</span>
@@ -131,7 +133,7 @@
   <div class="bottom"><span>© 2026 济南能华机电设备有限公司 · nbq.nhpwr.com</span><span>济南市高新区联合财富广场1号楼1506</span></div>
 </div></footer>
 <div class="float-cs">
-  <div class="cs-panel" id="csPanel">
+  <div class="cs-panel off" id="csPanel">
     <button class="cs-close" id="csClose" aria-label="close">✕</button>
     <div class="cs-head"><b>扫码加微信</b><span>18766446695</span></div>
     <div class="cs-body"><div class="qr"><img src="/assets/wechat-qr.jpg" alt="WeChat QR"></div>
@@ -146,6 +148,7 @@
 </div>
 <script>
 (function(){var b=document.getElementById('csBtn'),p=document.getElementById('csPanel'),c=document.getElementById('csClose');
+if(p&&window.matchMedia&&window.matchMedia('(min-width:1081px)').matches){p.classList.remove('off')}
 b&&b.addEventListener('click',function(){p.classList.toggle('off')});c&&c.addEventListener('click',function(){p.classList.add('off')});
 var burger=document.getElementById('mnav'),close=document.getElementById('mnavClose');
 document.querySelectorAll('.burger').forEach(function(x){x.addEventListener('click',function(){burger.classList.add('on')})});

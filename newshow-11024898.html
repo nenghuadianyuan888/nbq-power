@@ -39,6 +39,7 @@
     <li><a href="/about.html" >关于我们</a></li>
     <li><a href="/contact.html" >联系我们</a></li>
   </ul>
+  <button class="burger" id="burgerBtn" aria-label="menu"><span></span><span></span><span></span></button>
   <div class="hd-cta">
     <a class="lang-sw" href="https://nbq.nhpwr.com/en/" style="margin-right:12px;font-size:13px;font-weight:600;color:#5b6b7c;border:1px solid #d7e0ea;border-radius:16px;padding:4px 10px;white-space:nowrap">EN</a>
     <div class="hd-tel"><span>服务热线</span><b>0531-68684888</b></div>
@@ -48,6 +49,7 @@
 <div class="mnav" id="mnav">
   <div class="mnav-h"><b>能华机电</b><button id="mnavClose" aria-label="close">✕</button></div>
   <a href="/">首页</a><a href="/products.html">产品中心</a>
+  <a class="sub" href="/products.html#cat-comm">通信电源</a><a class="sub" href="/products.html#cat-inv">逆变器</a><a class="sub" href="/products.html#cat-conv">直流变换器</a><a class="sub" href="/products.html#cat-ups">UPS/EPS 电源系统</a><a class="sub" href="/products.html#cat-custom">定制电源</a>
   <a href="/news.html">资讯中心</a><a href="/about.html">关于我们</a>
   <a href="/contact.html">联系我们</a>
   <div class="mnav-tel">0531-68684888<br>18766446695</div>
@@ -64,7 +66,7 @@
 <span style="font-size:14px;">我们每天刷手机、上网、打视频，享受畅通稳定的通信服务时，很少会留意机房、基站机柜里默默运转的供电设备。<span style="font-size:18px;">通信逆变电源</span>，就是通信供电体系里不可或缺的一环。它看似不起眼，却承担着直流电转交流电的核心任务，保障各类交流负载在市电中断时持续运转。能华机电电源深耕通信电源领域，把成熟的逆变技术转化为可靠产品，用专业实力让大众读懂这台“看不见的供电卫士”。</span>
 </p>
 <p style="text-align:center;text-indent:2em;">
-<img align="" alt="带你了解通信逆变电源的小知识" height="267" src="/images/d10ad6a38f4e.jpg" title="带你了解通信逆变电源的小知识" width="500"/>
+<img align="" alt="带你了解通信逆变电源的小知识" src="/images/d10ad6a38f4e.jpg" title="带你了解通信逆变电源的小知识"/>
 </p>
 <p style="text-indent:2em;">
 <span style="font-size:14px;">很多人会把通信逆变电源和普通逆变器混为一谈，其实二者有着本质区别。普通逆变器多用于车载、户外小家电，侧重简单电能转换；而通信逆变电源是为通信行业量身定制的专用设备，主流适配通信标准-48V直流母线，依靠SPWM脉宽调制技术，把蓄电池组输出的直流电转换成纯净稳定的220V正弦交流电，供机房空调、监控单元、交换机辅助模块、广播设备等交流负载使用....。它最核心的亮点，就是市电与逆变之间的无缝旁路切换：市电正常时走旁路供电，同时给电池浮充维护；一旦停电、电压异常，设备毫秒级切换至电池逆变模式，做到负载不停机、网络不中断，完美适配基站、机房长期无人值守的运维模式。</span>
@@ -131,7 +133,7 @@
   <div class="bottom"><span>© 2026 济南能华机电设备有限公司 · nbq.nhpwr.com</span><span>济南市高新区联合财富广场1号楼1506</span></div>
 </div></footer>
 <div class="float-cs">
-  <div class="cs-panel" id="csPanel">
+  <div class="cs-panel off" id="csPanel">
     <button class="cs-close" id="csClose" aria-label="close">✕</button>
     <div class="cs-head"><b>扫码加微信</b><span>18766446695</span></div>
     <div class="cs-body"><div class="qr"><img src="/assets/wechat-qr.jpg" alt="WeChat QR"></div>
@@ -146,6 +148,7 @@
 </div>
 <script>
 (function(){var b=document.getElementById('csBtn'),p=document.getElementById('csPanel'),c=document.getElementById('csClose');
+if(p&&window.matchMedia&&window.matchMedia('(min-width:1081px)').matches){p.classList.remove('off')}
 b&&b.addEventListener('click',function(){p.classList.toggle('off')});c&&c.addEventListener('click',function(){p.classList.add('off')});
 var burger=document.getElementById('mnav'),close=document.getElementById('mnavClose');
 document.querySelectorAll('.burger').forEach(function(x){x.addEventListener('click',function(){burger.classList.add('on')})});

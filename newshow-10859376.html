@@ -39,6 +39,7 @@
     <li><a href="/about.html" >关于我们</a></li>
     <li><a href="/contact.html" >联系我们</a></li>
   </ul>
+  <button class="burger" id="burgerBtn" aria-label="menu"><span></span><span></span><span></span></button>
   <div class="hd-cta">
     <a class="lang-sw" href="https://nbq.nhpwr.com/en/" style="margin-right:12px;font-size:13px;font-weight:600;color:#5b6b7c;border:1px solid #d7e0ea;border-radius:16px;padding:4px 10px;white-space:nowrap">EN</a>
     <div class="hd-tel"><span>服务热线</span><b>0531-68684888</b></div>
@@ -48,6 +49,7 @@
 <div class="mnav" id="mnav">
   <div class="mnav-h"><b>能华机电</b><button id="mnavClose" aria-label="close">✕</button></div>
   <a href="/">首页</a><a href="/products.html">产品中心</a>
+  <a class="sub" href="/products.html#cat-comm">通信电源</a><a class="sub" href="/products.html#cat-inv">逆变器</a><a class="sub" href="/products.html#cat-conv">直流变换器</a><a class="sub" href="/products.html#cat-ups">UPS/EPS 电源系统</a><a class="sub" href="/products.html#cat-custom">定制电源</a>
   <a href="/news.html">资讯中心</a><a href="/about.html">关于我们</a>
   <a href="/contact.html">联系我们</a>
   <div class="mnav-tel">0531-68684888<br>18766446695</div>
@@ -64,7 +66,7 @@
 <span style="font-size:14px;"><span style="font-size:18px;">通信电源系统</span>是通信基站、机房设备、网络传输系统的核心动力心脏，是保障现代通信网络持续稳定运行的基础载体。作为通信设备的动力源泉，电源系统的正常启停、稳定运行，直接关系到通信信号传输、数据交互、设备运转的全过程。一旦通信电源系统出现无法开机的故障，轻则导致局部通信设备停运、信号中断，重则引发整片区域网络瘫痪、通信服务中断，对民生通信、政企办公、应急通讯造成不可逆的影响。在日常运维工作中，电源无法开机是通信电源蕞常见、蕞紧急的故障类型，不少运维人员因处置不规范、排查不科学，不仅无法快速解决问题，还极易造成二次设备损坏、故障范围扩大。由此可见，掌握科学规范的故障处理方法，是通信运维工作的核心必修课。能华机电电源深耕通信电源研发、生产与技术服务领域多年，依托海量现场故障处置经验，深度剖析通信电源系统无法开机的故障成因与科学处置逻辑，为行业规范化运维提供专注参考。</span>
 </p>
 <p style="text-align:center;text-indent:2em;">
-<img align="" alt="通信电源系统无法开机时处理方法" height="500" src="/images/d6d901ec60bb.jpg" title="通信电源系统无法开机时处理方法" width="500"/>
+<img align="" alt="通信电源系统无法开机时处理方法" src="/images/d6d901ec60bb.jpg" title="通信电源系统无法开机时处理方法"/>
 </p>
 <p style="text-indent:2em;">
 <span style="font-size:14px;">科学处置电源开机故障，首要前提是摒弃盲目操作误区，坚持安全优先、循序排查的核心原则。在实际运维场景中，部分工作人员面对电源无法开机的紧急情况，往往急于恢复设备运行，陷入强行开机、反复按压开机键、随意插拔线路、私自拆卸设备的操作误区。这类盲目操作极具安全隐患，不仅无法解决开机故障，还可能导致电源内部电路击穿、主板烧毁，甚至引发短路、漏电、起火等安全事故，进一步扩大故障损失。通信电源系统属于精密电力设备，集成了整流模块、监控模块、蓄电池组、配电单元等多重核心结构，故障成因复杂，涵盖电路、硬件、环境、操作等多个维度，绝非简单重启即可解决。紧急处置的核心逻辑，应当是先控险、后排查、再修复，优先切断隐患电源供电、隔离故障设备、排查安全风险，杜绝违规操作，为后续精准排查修复筑牢安全基础。能华机电电源始终倡导规范化运维理念，坚持“安全前置、科学排查、精准修复”的故障处置准则，从操作源头规避人为失误带来的设备损耗与安全风险。</span>
@@ -128,7 +130,7 @@
   <div class="bottom"><span>© 2026 济南能华机电设备有限公司 · nbq.nhpwr.com</span><span>济南市高新区联合财富广场1号楼1506</span></div>
 </div></footer>
 <div class="float-cs">
-  <div class="cs-panel" id="csPanel">
+  <div class="cs-panel off" id="csPanel">
     <button class="cs-close" id="csClose" aria-label="close">✕</button>
     <div class="cs-head"><b>扫码加微信</b><span>18766446695</span></div>
     <div class="cs-body"><div class="qr"><img src="/assets/wechat-qr.jpg" alt="WeChat QR"></div>
@@ -143,6 +145,7 @@
 </div>
 <script>
 (function(){var b=document.getElementById('csBtn'),p=document.getElementById('csPanel'),c=document.getElementById('csClose');
+if(p&&window.matchMedia&&window.matchMedia('(min-width:1081px)').matches){p.classList.remove('off')}
 b&&b.addEventListener('click',function(){p.classList.toggle('off')});c&&c.addEventListener('click',function(){p.classList.add('off')});
 var burger=document.getElementById('mnav'),close=document.getElementById('mnavClose');
 document.querySelectorAll('.burger').forEach(function(x){x.addEventListener('click',function(){burger.classList.add('on')})});

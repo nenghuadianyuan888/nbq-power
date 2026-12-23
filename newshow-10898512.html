@@ -39,6 +39,7 @@
     <li><a href="/about.html" >关于我们</a></li>
     <li><a href="/contact.html" >联系我们</a></li>
   </ul>
+  <button class="burger" id="burgerBtn" aria-label="menu"><span></span><span></span><span></span></button>
   <div class="hd-cta">
     <a class="lang-sw" href="https://nbq.nhpwr.com/en/" style="margin-right:12px;font-size:13px;font-weight:600;color:#5b6b7c;border:1px solid #d7e0ea;border-radius:16px;padding:4px 10px;white-space:nowrap">EN</a>
     <div class="hd-tel"><span>服务热线</span><b>0531-68684888</b></div>
@@ -48,6 +49,7 @@
 <div class="mnav" id="mnav">
   <div class="mnav-h"><b>能华机电</b><button id="mnavClose" aria-label="close">✕</button></div>
   <a href="/">首页</a><a href="/products.html">产品中心</a>
+  <a class="sub" href="/products.html#cat-comm">通信电源</a><a class="sub" href="/products.html#cat-inv">逆变器</a><a class="sub" href="/products.html#cat-conv">直流变换器</a><a class="sub" href="/products.html#cat-ups">UPS/EPS 电源系统</a><a class="sub" href="/products.html#cat-custom">定制电源</a>
   <a href="/news.html">资讯中心</a><a href="/about.html">关于我们</a>
   <a href="/contact.html">联系我们</a>
   <div class="mnav-tel">0531-68684888<br>18766446695</div>
@@ -64,7 +66,7 @@
 <span style="font-size:14px;">随着5G基站、大数据中心、云计算产业高速迭代，通信网络基础设施持续扩容，电源柜作为通信系统的核心供电枢纽，其能耗水平直接决定机房运维成本、能源利用率与绿色基建成色。在双碳政策落地与行业降本增效的双重背景下，<span style="font-size:18px;">通信电源柜</span>的核心竞争力，早已不再局限于供电稳定、安全可靠的基础性能，能效比成为评判产品优劣、衡量工程性价比、践行绿色节能的核心标尺。市面通信电源柜产品参差不一，部分产品标称高效却工况失准，看似参数亮眼，实际运行能耗居高不下。唯有掌握科学的能效比对比方法，穿透表面参数误区，立足指标、工况、架构、长效性多维核验，才能甄选真正的高能效产品。深耕通信电源领域多年的能华机电电源，立足行业节能痛点，以硬核技术、全场景适配、智能化优化，重新定义通信电源柜高能效标准，为行业科学选型、高效节能提供核心参考。</span>
 </p>
 <p style="text-align:center;text-indent:2em;">
-<img align="" alt="如何比较通信电源柜的能效比？" height="500" src="/images/6aafe0f35d94.jpg" title="如何比较通信电源柜的能效比？" width="500"/>
+<img align="" alt="如何比较通信电源柜的能效比？" src="/images/6aafe0f35d94.jpg" title="如何比较通信电源柜的能效比？"/>
 </p>
 <p style="text-indent:2em;">
 <span style="font-size:14px;">锚定核心参数，是科学对比能效比的基础前提，破除“唯满载效率论”的认知误区。能效比本质是电源柜有效输出功率与输入功率的比值，数值越高，能源转换损耗越小，节能效果越突出，也是通信电源节能评级的核心依据。多数厂商宣传产品时，仅片面标注满载最高转换效率，误导行业选型，而真正的高能效对比，绝非单一参数的片面比拼，需聚焦空载损耗、满载效率、功率因数三大核心指标综合评判。空载损耗是电源柜待机能耗的关键，劣质产品待机功耗高，长期空载运行持续浪费能源；优质电源柜通过优化电路结构，大幅降低空载损耗，从源头减少无效能耗。满载转换效率体现设备极限工况下的节能能力，行业优质产品效率可突破96%以上，大幅降低电能损耗。同时，功率因数决定电网电能利用率，高功率因数可有效降低谐波干扰，减少电网无功损耗，适配通信机房长期不间断运行需求。能华机电电源坚持真实参数、不虚标、不夸大，旗下通信电源柜通过优化整流模块与电路结构，实现低空载损耗、高满载效率、高功率因数的三重优势，核心能效参数对标行业顶点标准，为高效运行筑牢基础。</span>
@@ -128,7 +130,7 @@
   <div class="bottom"><span>© 2026 济南能华机电设备有限公司 · nbq.nhpwr.com</span><span>济南市高新区联合财富广场1号楼1506</span></div>
 </div></footer>
 <div class="float-cs">
-  <div class="cs-panel" id="csPanel">
+  <div class="cs-panel off" id="csPanel">
     <button class="cs-close" id="csClose" aria-label="close">✕</button>
     <div class="cs-head"><b>扫码加微信</b><span>18766446695</span></div>
     <div class="cs-body"><div class="qr"><img src="/assets/wechat-qr.jpg" alt="WeChat QR"></div>
@@ -143,6 +145,7 @@
 </div>
 <script>
 (function(){var b=document.getElementById('csBtn'),p=document.getElementById('csPanel'),c=document.getElementById('csClose');
+if(p&&window.matchMedia&&window.matchMedia('(min-width:1081px)').matches){p.classList.remove('off')}
 b&&b.addEventListener('click',function(){p.classList.toggle('off')});c&&c.addEventListener('click',function(){p.classList.add('off')});
 var burger=document.getElementById('mnav'),close=document.getElementById('mnavClose');
 document.querySelectorAll('.burger').forEach(function(x){x.addEventListener('click',function(){burger.classList.add('on')})});

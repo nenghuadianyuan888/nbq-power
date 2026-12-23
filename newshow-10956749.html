@@ -39,6 +39,7 @@
     <li><a href="/about.html" >关于我们</a></li>
     <li><a href="/contact.html" >联系我们</a></li>
   </ul>
+  <button class="burger" id="burgerBtn" aria-label="menu"><span></span><span></span><span></span></button>
   <div class="hd-cta">
     <a class="lang-sw" href="https://nbq.nhpwr.com/en/" style="margin-right:12px;font-size:13px;font-weight:600;color:#5b6b7c;border:1px solid #d7e0ea;border-radius:16px;padding:4px 10px;white-space:nowrap">EN</a>
     <div class="hd-tel"><span>服务热线</span><b>0531-68684888</b></div>
@@ -48,6 +49,7 @@
 <div class="mnav" id="mnav">
   <div class="mnav-h"><b>能华机电</b><button id="mnavClose" aria-label="close">✕</button></div>
   <a href="/">首页</a><a href="/products.html">产品中心</a>
+  <a class="sub" href="/products.html#cat-comm">通信电源</a><a class="sub" href="/products.html#cat-inv">逆变器</a><a class="sub" href="/products.html#cat-conv">直流变换器</a><a class="sub" href="/products.html#cat-ups">UPS/EPS 电源系统</a><a class="sub" href="/products.html#cat-custom">定制电源</a>
   <a href="/news.html">资讯中心</a><a href="/about.html">关于我们</a>
   <a href="/contact.html">联系我们</a>
   <div class="mnav-tel">0531-68684888<br>18766446695</div>
@@ -70,7 +72,7 @@
 <span style="font-size:14px;">基础防护方案：浪涌保护器 SPD 为主，实现简单防雷抗浪涌。这是成本蕞低的入门级保护方案，主要由电源浪涌保护器、接地系统组成，重点解决雷击、电网切换产生的瞬时浪涌、尖峰脉冲问题。在计算机输入前端加装 SPD 浪涌保护器，对过电压尖峰进行泄放，抑制雷电感应、电网合闸带来的高压冲击，保护计算机主板、电源芯片不被瞬时高压击穿。该方案优势在于结构简单、安装便捷、投入成本低，适合办公电脑、普通非关键业务主机，只需要做好可靠接地即可投入使用。但此方案短板十分明显，仅能处理瞬时脉冲干扰，面对市电断电、电压跌落、长期过欠压完全无能为力，市电一旦中断，计算机会直接断电停机，无法实现数据保存与正常关机。很多人误以为装了防雷器就万无一失，实际上它只是第一道防护，不能解决断电类故障。能华机电电源配套的浪涌保护模块，可适配嵌入式通信电源机柜集成使用，作为整套供电系统的前置防护，与其他保护设备搭配使用，不建议单独用于重要业务计算机。</span>
 </p>
 <p style="text-align:center;text-indent:2em;">
-<img align="" alt="计算机配套通信电源保护设备的几种配置方案探析" height="500" src="/images/02020928d4f0.jpg" title="计算机配套通信电源保护设备的几种配置方案探析" width="500"/>
+<img align="" alt="计算机配套通信电源保护设备的几种配置方案探析" src="/images/02020928d4f0.jpg" title="计算机配套通信电源保护设备的几种配置方案探析"/>
 </p>
 <p style="text-indent:2em;">
 <span style="font-size:14px;">基础不间断供电方案：标准 UPS 不间断电源单机配置。UPS 是计算机保护蕞普遍的方案，分为后备式、在线互动式、在线式三大类别。整套方案以 UPS 设备为核心，市电正常时对输入电源稳压滤波，同时给蓄电池充电；当市电异常断电，蓄电池快速逆变输出，给计算机持续供电，保障主机可以完成文件保存、正常关机，避免突然断电造成硬盘坏道、程序崩溃、数据丢失。后备式 UPS 价格亲民，适合普通办公计算机；在线互动式稳压能力更强，适合电网波动较大的现场；在线式 UPS 输出波形纯净，几乎零切换时间，多用于服务器主机。单机 UPS 方案部署灵活，设备集成浪涌、稳压、后备供电多重功能，无需复杂改造，单台或少量计算机均可直接使用。该方案局限在于，单机 UPS 负载容量有限，多台计算机集中供电时容易过载；蓄电池内置在主机内部，长期高温环境下老化速度加快，同时多台设备集中部署时，后期电池更换维护工作量大。能华机电电源部分通信电源系统可与 UPS 设备联动，实现告警信号互通，方便运维人员远程掌握供电状态。</span>
@@ -140,7 +142,7 @@
   <div class="bottom"><span>© 2026 济南能华机电设备有限公司 · nbq.nhpwr.com</span><span>济南市高新区联合财富广场1号楼1506</span></div>
 </div></footer>
 <div class="float-cs">
-  <div class="cs-panel" id="csPanel">
+  <div class="cs-panel off" id="csPanel">
     <button class="cs-close" id="csClose" aria-label="close">✕</button>
     <div class="cs-head"><b>扫码加微信</b><span>18766446695</span></div>
     <div class="cs-body"><div class="qr"><img src="/assets/wechat-qr.jpg" alt="WeChat QR"></div>
@@ -155,6 +157,7 @@
 </div>
 <script>
 (function(){var b=document.getElementById('csBtn'),p=document.getElementById('csPanel'),c=document.getElementById('csClose');
+if(p&&window.matchMedia&&window.matchMedia('(min-width:1081px)').matches){p.classList.remove('off')}
 b&&b.addEventListener('click',function(){p.classList.toggle('off')});c&&c.addEventListener('click',function(){p.classList.add('off')});
 var burger=document.getElementById('mnav'),close=document.getElementById('mnavClose');
 document.querySelectorAll('.burger').forEach(function(x){x.addEventListener('click',function(){burger.classList.add('on')})});

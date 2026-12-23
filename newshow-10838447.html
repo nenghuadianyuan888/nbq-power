@@ -39,6 +39,7 @@
     <li><a href="/about.html" >关于我们</a></li>
     <li><a href="/contact.html" >联系我们</a></li>
   </ul>
+  <button class="burger" id="burgerBtn" aria-label="menu"><span></span><span></span><span></span></button>
   <div class="hd-cta">
     <a class="lang-sw" href="https://nbq.nhpwr.com/en/" style="margin-right:12px;font-size:13px;font-weight:600;color:#5b6b7c;border:1px solid #d7e0ea;border-radius:16px;padding:4px 10px;white-space:nowrap">EN</a>
     <div class="hd-tel"><span>服务热线</span><b>0531-68684888</b></div>
@@ -48,6 +49,7 @@
 <div class="mnav" id="mnav">
   <div class="mnav-h"><b>能华机电</b><button id="mnavClose" aria-label="close">✕</button></div>
   <a href="/">首页</a><a href="/products.html">产品中心</a>
+  <a class="sub" href="/products.html#cat-comm">通信电源</a><a class="sub" href="/products.html#cat-inv">逆变器</a><a class="sub" href="/products.html#cat-conv">直流变换器</a><a class="sub" href="/products.html#cat-ups">UPS/EPS 电源系统</a><a class="sub" href="/products.html#cat-custom">定制电源</a>
   <a href="/news.html">资讯中心</a><a href="/about.html">关于我们</a>
   <a href="/contact.html">联系我们</a>
   <div class="mnav-tel">0531-68684888<br>18766446695</div>
@@ -64,7 +66,7 @@
 <span style="font-size:14px;text-indent:2em;">在工业通信产业高质量发展的浪潮中，工业级<span style="font-size:18px;">通信开关电源</span>作为工业通信系统的“动力中枢”，其长效稳定运行直接关乎工业生产调度、信号传输安全与生产效率提升。</span><span style="font-size:14px;text-indent:2em;">能华机电电源深耕工业级通信开关电源领域，秉持“精工筑品、护航通信”的核心理念，以严苛品质打造产品，以专注服务赋能行业，其生产的工业级通信开关电源凭借稳定性能、耐用品质，成为工业通信领域的信赖之选。工业级通信开关电源的日常维护与检修，并非简单的常规检查，而是守护设备长效运行、规避故障风险、延长使用寿命的核心举措，更是能华机电电源践行品牌承诺、彰显责任担当的生动体现，深入探讨其日常维护与检修要点，既是对工业通信设备运维的专注指引，更是对能华机电电源“品质为先、服务至上”理念的深刻诠释。</span>
 </p>
 <p style="text-align:center;text-indent:2em;">
-<img align="" alt="工业级通信开关电源的日常维护与检修" height="299" src="/images/84aecb10bdc4.jpg" title="工业级通信开关电源的日常维护与检修" width="500"/>
+<img align="" alt="工业级通信开关电源的日常维护与检修" src="/images/84aecb10bdc4.jpg" title="工业级通信开关电源的日常维护与检修"/>
 </p>
 <p style="text-indent:2em;">
 <span style="font-size:14px;">日常维护是防范故障、筑牢工业级通信开关电源运行根基的首要前提，彰显能华机电电源的品质坚守与运维理念。工业级通信开关电源长期处于高强度、高负荷的运行状态，受工业环境粉尘、温度波动、电压冲击等因素影响，易出现部件损耗、性能衰减等问题，而科学规范的日常维护，能从源头规避隐患，让电源始终保持蕞佳运行状态。能华机电电源结合自身产品特性与工业场景需求，总结出一套贴合实际的日常维护体系，为用户提供专注指引。其一，定期清洁除尘，工业环境粉尘较多，易堆积在电源散热口、内部电路板上，导致散热不畅、电路短路，运维人员需定期清理电源表面及内部粉尘，确保散热通道畅通，这与能华机电电源优化散热结构、提升防尘性能的产品设计理念相辅相成；其二，常态化检查参数，实时监测电源输出电压、电流、温度等核心参数，对比能华机电电源产品手册的标准参数，及时发现电压波动、温度异常等问题，避免部件因参数失衡出现损耗；其三，定期检查线路与接口，工业生产中的振动、拉扯易导致线路松动、接口氧化，需及时紧固线路、清理接口氧化层，确保电源与通信设备连接稳定，这也是能华机电电源在产品研发中强化接口稳定性的核心考量。日常维护的核心的是“防患于未然”，这既是对工业通信系统安全的守护，更是能华机电电源“长效赋能”理念的具体落地。</span>
@@ -131,7 +133,7 @@
   <div class="bottom"><span>© 2026 济南能华机电设备有限公司 · nbq.nhpwr.com</span><span>济南市高新区联合财富广场1号楼1506</span></div>
 </div></footer>
 <div class="float-cs">
-  <div class="cs-panel" id="csPanel">
+  <div class="cs-panel off" id="csPanel">
     <button class="cs-close" id="csClose" aria-label="close">✕</button>
     <div class="cs-head"><b>扫码加微信</b><span>18766446695</span></div>
     <div class="cs-body"><div class="qr"><img src="/assets/wechat-qr.jpg" alt="WeChat QR"></div>
@@ -146,6 +148,7 @@
 </div>
 <script>
 (function(){var b=document.getElementById('csBtn'),p=document.getElementById('csPanel'),c=document.getElementById('csClose');
+if(p&&window.matchMedia&&window.matchMedia('(min-width:1081px)').matches){p.classList.remove('off')}
 b&&b.addEventListener('click',function(){p.classList.toggle('off')});c&&c.addEventListener('click',function(){p.classList.add('off')});
 var burger=document.getElementById('mnav'),close=document.getElementById('mnavClose');
 document.querySelectorAll('.burger').forEach(function(x){x.addEventListener('click',function(){burger.classList.add('on')})});

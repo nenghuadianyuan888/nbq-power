@@ -39,6 +39,7 @@
     <li><a href="/about.html" >关于我们</a></li>
     <li><a href="/contact.html" >联系我们</a></li>
   </ul>
+  <button class="burger" id="burgerBtn" aria-label="menu"><span></span><span></span><span></span></button>
   <div class="hd-cta">
     <a class="lang-sw" href="https://nbq.nhpwr.com/en/" style="margin-right:12px;font-size:13px;font-weight:600;color:#5b6b7c;border:1px solid #d7e0ea;border-radius:16px;padding:4px 10px;white-space:nowrap">EN</a>
     <div class="hd-tel"><span>服务热线</span><b>0531-68684888</b></div>
@@ -48,6 +49,7 @@
 <div class="mnav" id="mnav">
   <div class="mnav-h"><b>能华机电</b><button id="mnavClose" aria-label="close">✕</button></div>
   <a href="/">首页</a><a href="/products.html">产品中心</a>
+  <a class="sub" href="/products.html#cat-comm">通信电源</a><a class="sub" href="/products.html#cat-inv">逆变器</a><a class="sub" href="/products.html#cat-conv">直流变换器</a><a class="sub" href="/products.html#cat-ups">UPS/EPS 电源系统</a><a class="sub" href="/products.html#cat-custom">定制电源</a>
   <a href="/news.html">资讯中心</a><a href="/about.html">关于我们</a>
   <a href="/contact.html">联系我们</a>
   <div class="mnav-tel">0531-68684888<br>18766446695</div>
@@ -64,7 +66,7 @@
 <span style="font-size:14px;"><span style="font-size:18px;">通信电源柜</span>是通信网络的核心供电保障，承担着市电中断时应急备电、稳压护网、保障通信设备全天候稳定运行的关键使命。电池作为电源柜的核心储能组件，其性能稳定性、使用寿命、安全系数与适配性，直接决定通信基站、机房设备、网络传输系统的运行可靠性。当下通信行业主流电池分为阀控式铅酸电池与磷酸铁锂电池两大类，二者各有优劣，适配场景差异显著。结合5G组网普及、基站轻量化、运维降本、安全提质的行业发展趋势，磷酸铁锂电池已然成为现代通信电源柜的蕞优适配电池。深耕通信电源领域多年的能华机电电源，立足行业场景需求与技术迭代趋势，精准聚焦磷酸铁锂电池的技术升级与场景落地，以专注储能方案印证蕞优电池选型的核心价值，为通信网络稳定运行筑牢电力根基。</span>
 </p>
 <p style="text-align:center;text-indent:2em;">
-<img align="" alt="哪种电池更适合通信电源柜？" height="500" src="/images/94aadc8435ca.jpg" title="哪种电池更适合通信电源柜？" width="500"/>
+<img align="" alt="哪种电池更适合通信电源柜？" src="/images/94aadc8435ca.jpg" title="哪种电池更适合通信电源柜？"/>
 </p>
 <p style="text-indent:2em;">
 <span style="font-size:14px;">从适配性能维度审视，磷酸铁锂电池凭借硬核性能优势，全面适配通信电源柜严苛的运行需求，远超传统铅酸电池。通信电源柜常年处于不间断待命状态，需应对高低温交替、频繁充放电、长时间待机的复杂工况，对电池的能量密度、循环寿命、放电稳定性有着极高要求。传统铅酸电池技术成熟、初始造价低廉，是早期通信电源柜的主流选择，但其短板在现代化通信场景中日益凸显。铅酸电池能量密度仅30-50Wh/kg，体积庞大、重量笨重，占用机房大量空间，难以适配轻量化、集成化的新型通信电源柜布局；同时其循环寿命仅500-600次，使用寿命3-5年，频繁的更换迭代大幅增加运维成本与设备损耗。</span>
@@ -143,7 +145,7 @@
   <div class="bottom"><span>© 2026 济南能华机电设备有限公司 · nbq.nhpwr.com</span><span>济南市高新区联合财富广场1号楼1506</span></div>
 </div></footer>
 <div class="float-cs">
-  <div class="cs-panel" id="csPanel">
+  <div class="cs-panel off" id="csPanel">
     <button class="cs-close" id="csClose" aria-label="close">✕</button>
     <div class="cs-head"><b>扫码加微信</b><span>18766446695</span></div>
     <div class="cs-body"><div class="qr"><img src="/assets/wechat-qr.jpg" alt="WeChat QR"></div>
@@ -158,6 +160,7 @@
 </div>
 <script>
 (function(){var b=document.getElementById('csBtn'),p=document.getElementById('csPanel'),c=document.getElementById('csClose');
+if(p&&window.matchMedia&&window.matchMedia('(min-width:1081px)').matches){p.classList.remove('off')}
 b&&b.addEventListener('click',function(){p.classList.toggle('off')});c&&c.addEventListener('click',function(){p.classList.add('off')});
 var burger=document.getElementById('mnav'),close=document.getElementById('mnavClose');
 document.querySelectorAll('.burger').forEach(function(x){x.addEventListener('click',function(){burger.classList.add('on')})});

@@ -39,6 +39,7 @@
     <li><a href="/about.html" >关于我们</a></li>
     <li><a href="/contact.html" >联系我们</a></li>
   </ul>
+  <button class="burger" id="burgerBtn" aria-label="menu"><span></span><span></span><span></span></button>
   <div class="hd-cta">
     <a class="lang-sw" href="https://nbq.nhpwr.com/en/" style="margin-right:12px;font-size:13px;font-weight:600;color:#5b6b7c;border:1px solid #d7e0ea;border-radius:16px;padding:4px 10px;white-space:nowrap">EN</a>
     <div class="hd-tel"><span>服务热线</span><b>0531-68684888</b></div>
@@ -48,6 +49,7 @@
 <div class="mnav" id="mnav">
   <div class="mnav-h"><b>能华机电</b><button id="mnavClose" aria-label="close">✕</button></div>
   <a href="/">首页</a><a href="/products.html">产品中心</a>
+  <a class="sub" href="/products.html#cat-comm">通信电源</a><a class="sub" href="/products.html#cat-inv">逆变器</a><a class="sub" href="/products.html#cat-conv">直流变换器</a><a class="sub" href="/products.html#cat-ups">UPS/EPS 电源系统</a><a class="sub" href="/products.html#cat-custom">定制电源</a>
   <a href="/news.html">资讯中心</a><a href="/about.html">关于我们</a>
   <a href="/contact.html">联系我们</a>
   <div class="mnav-tel">0531-68684888<br>18766446695</div>
@@ -64,7 +66,7 @@
 <span style="font-size:14px;"><span style="font-size:18px;">高频开关电源</span>凭借高效节能、体积精巧、适配性广的核心优势，成为工业生产、智能设备、户外亮化、精密电子领域的核心供电设备，设备运行的稳定性与纯净度，直接关乎整套电气系统的运行精度与安全秩序。相较于传统线性电源，高频开关电源依托高频切换工作模式实现能效升级，但也自然存在电磁辐射、电流波动等潜在干扰风险。实践证明，多数电源干扰问题并非产品本身性能缺陷，而是使用、安装、运维不当所致。不规范的使用方式会放大高频电源的电磁特性弊端，引发严重的干扰故障，造成设备信号紊乱、运行失准、系统瘫痪等一系列问题。深耕高频开关电源研发制造的能华机电电源，深耕行业痛点，聚焦不当使用引发的干扰难题，以标准化产品、规范化技术方案、专注化运维指导，为各类用电场景规避干扰、稳定供电保驾护航。</span>
 </p>
 <p style="text-align:center;text-indent:2em;">
-<img align="" alt="高频开关电源使用不当会引起严重的干扰问题" height="267" src="/images/91641c3fc3aa.jpg" title="高频开关电源使用不当会引起严重的干扰问题" width="500"/>
+<img align="" alt="高频开关电源使用不当会引起严重的干扰问题" src="/images/91641c3fc3aa.jpg" title="高频开关电源使用不当会引起严重的干扰问题"/>
 </p>
 <p style="text-indent:2em;">
 <span style="font-size:14px;">使用不规范，是高频开关电源产生电磁干扰、信号干扰的核心人为诱因。高频开关电源依靠高频开关管快速通断实现电压转换，工作过程中会产生高频谐波与电磁辐射，正规合格产品通过内部滤波、屏蔽设计，可将干扰控制在国家标准范围内，不会影响设备正常运行。但诸多用户在实际应用中，常存在超负荷带载、多台电源密集堆叠、线路混接乱接等不当操作，彻底打破设备原本的抗干扰体系。长期超负荷运行，会导致电源开关频率紊乱、电流波形畸变，产生大量杂波干扰，污染供电回路；多台电源无间距密集安装，会造成电磁辐射叠加、磁场互相干扰，形成严重的串扰问题；强弱电线路同管铺设、接线不规范，会让高频杂波顺着线路传导，形成传导干扰，直接影响精密设备、信号控制系统的正常工作。能华机电电源在产品研发阶段便搭载多重滤波、全屏蔽抗干扰设计，从硬件层面压制原生干扰，同时明确设备适配负载、安装间距、接线规范等使用标准，从源头规避人为使用不当带来的干扰隐患。</span>
@@ -119,7 +121,7 @@
   <div class="bottom"><span>© 2026 济南能华机电设备有限公司 · nbq.nhpwr.com</span><span>济南市高新区联合财富广场1号楼1506</span></div>
 </div></footer>
 <div class="float-cs">
-  <div class="cs-panel" id="csPanel">
+  <div class="cs-panel off" id="csPanel">
     <button class="cs-close" id="csClose" aria-label="close">✕</button>
     <div class="cs-head"><b>扫码加微信</b><span>18766446695</span></div>
     <div class="cs-body"><div class="qr"><img src="/assets/wechat-qr.jpg" alt="WeChat QR"></div>
@@ -134,6 +136,7 @@
 </div>
 <script>
 (function(){var b=document.getElementById('csBtn'),p=document.getElementById('csPanel'),c=document.getElementById('csClose');
+if(p&&window.matchMedia&&window.matchMedia('(min-width:1081px)').matches){p.classList.remove('off')}
 b&&b.addEventListener('click',function(){p.classList.toggle('off')});c&&c.addEventListener('click',function(){p.classList.add('off')});
 var burger=document.getElementById('mnav'),close=document.getElementById('mnavClose');
 document.querySelectorAll('.burger').forEach(function(x){x.addEventListener('click',function(){burger.classList.add('on')})});

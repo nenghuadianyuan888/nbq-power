@@ -39,6 +39,7 @@
     <li><a href="/about.html" >关于我们</a></li>
     <li><a href="/contact.html" >联系我们</a></li>
   </ul>
+  <button class="burger" id="burgerBtn" aria-label="menu"><span></span><span></span><span></span></button>
   <div class="hd-cta">
     <a class="lang-sw" href="https://nbq.nhpwr.com/en/" style="margin-right:12px;font-size:13px;font-weight:600;color:#5b6b7c;border:1px solid #d7e0ea;border-radius:16px;padding:4px 10px;white-space:nowrap">EN</a>
     <div class="hd-tel"><span>服务热线</span><b>0531-68684888</b></div>
@@ -48,6 +49,7 @@
 <div class="mnav" id="mnav">
   <div class="mnav-h"><b>能华机电</b><button id="mnavClose" aria-label="close">✕</button></div>
   <a href="/">首页</a><a href="/products.html">产品中心</a>
+  <a class="sub" href="/products.html#cat-comm">通信电源</a><a class="sub" href="/products.html#cat-inv">逆变器</a><a class="sub" href="/products.html#cat-conv">直流变换器</a><a class="sub" href="/products.html#cat-ups">UPS/EPS 电源系统</a><a class="sub" href="/products.html#cat-custom">定制电源</a>
   <a href="/news.html">资讯中心</a><a href="/about.html">关于我们</a>
   <a href="/contact.html">联系我们</a>
   <div class="mnav-tel">0531-68684888<br>18766446695</div>
@@ -64,7 +66,7 @@
 <span style="font-size:14px;">在变电站、配电房的电力二次系统中，直流屏是继电保护、断路器分合闸、信号测控装置的独立供电心脏，而<span style="font-size:18px;">直流屏电源模块</span>，就是整套直流系统实现电能变换、电池充放电管理的核心单元。市电正常时，它将交流电转化为稳定直流电，一边供给二次负载，一边为蓄电池组浮充维护；市电失压时，模块退出供电，由蓄电池接管保障关键保护回路持续运行。很多现场运维人员只知直流屏不可或缺，却对模块内部工作逻辑、技术特性理解浅显，容易出现选型偏差、调试不当、维护疏漏等问题。能华机电电源专注电力高频整流模块研发制造，结合电力行业运行标准，剖析直流屏电源模块的工作原理与核心特点，为工程选型、现场运维提供清晰的技术认知。</span>
 </p>
 <p style="text-align:center;text-indent:2em;">
-<img align="" alt="浅谈直流屏电源模块的使用原理和特点" height="500" src="/images/6aafe0f35d94.jpg" title="浅谈直流屏电源模块的使用原理和特点" width="500"/>
+<img align="" alt="浅谈直流屏电源模块的使用原理和特点" src="/images/6aafe0f35d94.jpg" title="浅谈直流屏电源模块的使用原理和特点"/>
 </p>
 <p style="text-indent:2em;">
 <span style="font-size:14px;">直流屏电源模块主流为高频开关整流架构，区别于老式工频硅整流设备，依靠多级电能变换完成交直流转换与稳压调控。电能流转的第一步是输入滤波与EMI抑制，三相或单相交流电进入模块，先经过防雷、尖峰吸收与滤波电路，滤除电网浪涌、谐波干扰，避免电网扰动损伤后级功率器件；第二步是整流与功率因数校正，交流电转化为高压脉动直流，通过PFC电路校正电流相位，提升功率因数，降低对公用电网的谐波污染；第三步为高频逆变变换，高压直流经PWM脉宽调制转化为高频交流，再通过隔离高频变压器实现电气隔离与电压适配；蕞后经过高频整流、输出滤波，输出纹波极低、电压精准可控的直流电，供给直流母线与蓄电池组。整套变换流程由DSP数字控制单元闭环管控，实时采集输出电压、电流、温度信号，动态调节脉宽，保障负载变化、电网波动时输出稳定。这套数字化控制体系，也是模块能够自动切换均充、浮充模式的底层基础：电池亏电时进入均充限流快充，电压达标后自动转入浮充稳压，配合温度补偿功能，适配蓄电池的充放电特性，延缓电池老化。</span>
@@ -143,7 +145,7 @@
   <div class="bottom"><span>© 2026 济南能华机电设备有限公司 · nbq.nhpwr.com</span><span>济南市高新区联合财富广场1号楼1506</span></div>
 </div></footer>
 <div class="float-cs">
-  <div class="cs-panel" id="csPanel">
+  <div class="cs-panel off" id="csPanel">
     <button class="cs-close" id="csClose" aria-label="close">✕</button>
     <div class="cs-head"><b>扫码加微信</b><span>18766446695</span></div>
     <div class="cs-body"><div class="qr"><img src="/assets/wechat-qr.jpg" alt="WeChat QR"></div>
@@ -158,6 +160,7 @@
 </div>
 <script>
 (function(){var b=document.getElementById('csBtn'),p=document.getElementById('csPanel'),c=document.getElementById('csClose');
+if(p&&window.matchMedia&&window.matchMedia('(min-width:1081px)').matches){p.classList.remove('off')}
 b&&b.addEventListener('click',function(){p.classList.toggle('off')});c&&c.addEventListener('click',function(){p.classList.add('off')});
 var burger=document.getElementById('mnav'),close=document.getElementById('mnavClose');
 document.querySelectorAll('.burger').forEach(function(x){x.addEventListener('click',function(){burger.classList.add('on')})});

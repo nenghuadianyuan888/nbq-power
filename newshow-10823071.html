@@ -39,6 +39,7 @@
     <li><a href="/about.html" >关于我们</a></li>
     <li><a href="/contact.html" >联系我们</a></li>
   </ul>
+  <button class="burger" id="burgerBtn" aria-label="menu"><span></span><span></span><span></span></button>
   <div class="hd-cta">
     <a class="lang-sw" href="https://nbq.nhpwr.com/en/" style="margin-right:12px;font-size:13px;font-weight:600;color:#5b6b7c;border:1px solid #d7e0ea;border-radius:16px;padding:4px 10px;white-space:nowrap">EN</a>
     <div class="hd-tel"><span>服务热线</span><b>0531-68684888</b></div>
@@ -48,6 +49,7 @@
 <div class="mnav" id="mnav">
   <div class="mnav-h"><b>能华机电</b><button id="mnavClose" aria-label="close">✕</button></div>
   <a href="/">首页</a><a href="/products.html">产品中心</a>
+  <a class="sub" href="/products.html#cat-comm">通信电源</a><a class="sub" href="/products.html#cat-inv">逆变器</a><a class="sub" href="/products.html#cat-conv">直流变换器</a><a class="sub" href="/products.html#cat-ups">UPS/EPS 电源系统</a><a class="sub" href="/products.html#cat-custom">定制电源</a>
   <a href="/news.html">资讯中心</a><a href="/about.html">关于我们</a>
   <a href="/contact.html">联系我们</a>
   <div class="mnav-tel">0531-68684888<br>18766446695</div>
@@ -64,7 +66,7 @@
 <span style="font-size:14px;">通信行业是数字时代的核心枢纽，而通信开关电源作为通信设备的“心脏”，承担着将市电转化为稳定直流电、为基站、机房、传输设备提供持续动力的关键使命。其运行的稳定性与安全性，直接关系到通信网络的畅通与否，一旦出现故障，不仅会导致通信中断、数据丢失，更会造成巨大的经济损失与社会影响。因此，科学保护通信开关电源，延长其使用寿命、防范运行隐患，已成为通信行业高质量发展的重要课题。能华机电电源深耕电源生产领域多年，深耕通信开关电源的研发、生产与服务，精准把握其运行规律与保护痛点，以专注技术与完善服务，为<span style="font-size:18px;">通信开关电</span><span style="font-size:18px;">源</span>的安全稳定运行保驾护航，用实践诠释了“科学保护，方能守通致远”的核心内涵，彰显了专注电源厂家的责任与实力。</span>
 </p>
 <p style="text-align:center;text-indent:2em;">
-<img align="" alt="怎样够好的保护我们的通信开关电源" height="500" src="/images/94aadc8435ca.jpg" title="怎样够好的保护我们的通信开关电源" width="500"/>
+<img align="" alt="怎样够好的保护我们的通信开关电源" src="/images/94aadc8435ca.jpg" title="怎样够好的保护我们的通信开关电源"/>
 </p>
 <p style="text-indent:2em;">
 <span style="font-size:14px;">科学保护通信开关电源，首要前提是优化运行环境，从源头规避外部隐患。通信开关电源多运行于基站机房、户外机柜等场景，环境中的温度、湿度、粉尘、电压波动等因素，都是影响其运行稳定性的关键变量。高温会导致电源内部元器件老化加速、散热不畅，引发短路故障；高湿度易造成内部电路腐蚀、绝缘性能下降；粉尘堆积会堵塞散热通道，加剧设备损耗；电压骤升骤降则会直接损坏电源核心模块。不少通信设备故障，根源都在于忽视了运行环境的管控。能华机电电源在研发通信开关电源时，充分考虑各类复杂运行场景，优化产品结构设计——采用高效散热风道与全密封外壳，既能有效隔绝粉尘、潮气，又能快速导出内部热量，适配-40℃~60℃的宽温运行环境，从容应对户外极端天气与机房高温问题；同时，电源内置防雷、防浪涌模块，可有效抵御电压骤升、雷击等突发情况，从产品设计层面为环境适应提供保障，为后续保护工作奠定坚实基础。</span>
@@ -131,7 +133,7 @@
   <div class="bottom"><span>© 2026 济南能华机电设备有限公司 · nbq.nhpwr.com</span><span>济南市高新区联合财富广场1号楼1506</span></div>
 </div></footer>
 <div class="float-cs">
-  <div class="cs-panel" id="csPanel">
+  <div class="cs-panel off" id="csPanel">
     <button class="cs-close" id="csClose" aria-label="close">✕</button>
     <div class="cs-head"><b>扫码加微信</b><span>18766446695</span></div>
     <div class="cs-body"><div class="qr"><img src="/assets/wechat-qr.jpg" alt="WeChat QR"></div>
@@ -146,6 +148,7 @@
 </div>
 <script>
 (function(){var b=document.getElementById('csBtn'),p=document.getElementById('csPanel'),c=document.getElementById('csClose');
+if(p&&window.matchMedia&&window.matchMedia('(min-width:1081px)').matches){p.classList.remove('off')}
 b&&b.addEventListener('click',function(){p.classList.toggle('off')});c&&c.addEventListener('click',function(){p.classList.add('off')});
 var burger=document.getElementById('mnav'),close=document.getElementById('mnavClose');
 document.querySelectorAll('.burger').forEach(function(x){x.addEventListener('click',function(){burger.classList.add('on')})});

@@ -39,6 +39,7 @@
     <li><a href="/about.html" >关于我们</a></li>
     <li><a href="/contact.html" >联系我们</a></li>
   </ul>
+  <button class="burger" id="burgerBtn" aria-label="menu"><span></span><span></span><span></span></button>
   <div class="hd-cta">
     <a class="lang-sw" href="https://nbq.nhpwr.com/en/" style="margin-right:12px;font-size:13px;font-weight:600;color:#5b6b7c;border:1px solid #d7e0ea;border-radius:16px;padding:4px 10px;white-space:nowrap">EN</a>
     <div class="hd-tel"><span>服务热线</span><b>0531-68684888</b></div>
@@ -48,6 +49,7 @@
 <div class="mnav" id="mnav">
   <div class="mnav-h"><b>能华机电</b><button id="mnavClose" aria-label="close">✕</button></div>
   <a href="/">首页</a><a href="/products.html">产品中心</a>
+  <a class="sub" href="/products.html#cat-comm">通信电源</a><a class="sub" href="/products.html#cat-inv">逆变器</a><a class="sub" href="/products.html#cat-conv">直流变换器</a><a class="sub" href="/products.html#cat-ups">UPS/EPS 电源系统</a><a class="sub" href="/products.html#cat-custom">定制电源</a>
   <a href="/news.html">资讯中心</a><a href="/about.html">关于我们</a>
   <a href="/contact.html">联系我们</a>
   <div class="mnav-tel">0531-68684888<br>18766446695</div>
@@ -64,7 +66,7 @@
 <span style="font-size:14px;"><span style="font-size:18px;">通信逆变电源</span>作为基站、机房、弱电站点保障不间断交流供电的核心设备，其放置方案不只是简单的安装固定问题，更是项目规划、空间利用率、散热维护与后期扩容的关键设计环节。不同机房面积、站点类型、负载规模决定逆变电源的摆放形式，方案选型失误会造成机房拥挤、散热不良、运维困难，甚至缩短电源整机使用寿命。能华机电电源深耕通信供电设备研发制造，针对不同工程场景开发机架式、壁挂式、落地塔式、一体化机柜集成四种主流放置方案，结合空间约束、散热条件、运维需求，为通信项目提供灵活可靠的供电部署思路。</span>
 </p>
 <p style="text-align:center;text-indent:2em;">
-<img align="" alt="通信逆变电源在空间占据上有几种放置方式？" height="500" src="/images/d6d901ec60bb.jpg" title="通信逆变电源在空间占据上有几种放置方式？" width="500"/>
+<img align="" alt="通信逆变电源在空间占据上有几种放置方式？" src="/images/d6d901ec60bb.jpg" title="通信逆变电源在空间占据上有几种放置方式？"/>
 </p>
 <p style="text-indent:2em;">
 <span style="font-size:14px;">机架式安装是大中型通信机房标准化的主流放置方案。这类逆变电源采用19英寸标准机箱结构，以1U、2U、3U模块化高度嵌入标准机柜内部，与交换机、传输设备、整流电源并排部署，充分利用机柜垂直空间，大幅节约机房地面面积。整套供电系统集中收纳在机柜中，线缆整齐排布，动环监控、配电单元、蓄电池统一管理，方便工程师集中巡检与故障排查。模块化的机架结构支持后期按需扩容，站点负载提升时直接叠加逆变模块，无需重新规划机房布局。但机架式方案对机柜通风、机柜承重、走线规范有着严格要求，机柜内部风道堵塞会造成逆变设备散热恶化，高温环境下容易触发过温保护，影响供电稳定性。能华机电电源的机架式通信逆变产品匹配行业标准机柜尺寸，优化前后对流风道设计，适配机房冷热通道布局，适合运营商核心机房、汇聚站点等高集成化通信场景。</span>
@@ -131,7 +133,7 @@
   <div class="bottom"><span>© 2026 济南能华机电设备有限公司 · nbq.nhpwr.com</span><span>济南市高新区联合财富广场1号楼1506</span></div>
 </div></footer>
 <div class="float-cs">
-  <div class="cs-panel" id="csPanel">
+  <div class="cs-panel off" id="csPanel">
     <button class="cs-close" id="csClose" aria-label="close">✕</button>
     <div class="cs-head"><b>扫码加微信</b><span>18766446695</span></div>
     <div class="cs-body"><div class="qr"><img src="/assets/wechat-qr.jpg" alt="WeChat QR"></div>
@@ -146,6 +148,7 @@
 </div>
 <script>
 (function(){var b=document.getElementById('csBtn'),p=document.getElementById('csPanel'),c=document.getElementById('csClose');
+if(p&&window.matchMedia&&window.matchMedia('(min-width:1081px)').matches){p.classList.remove('off')}
 b&&b.addEventListener('click',function(){p.classList.toggle('off')});c&&c.addEventListener('click',function(){p.classList.add('off')});
 var burger=document.getElementById('mnav'),close=document.getElementById('mnavClose');
 document.querySelectorAll('.burger').forEach(function(x){x.addEventListener('click',function(){burger.classList.add('on')})});

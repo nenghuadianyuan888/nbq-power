@@ -39,6 +39,7 @@
     <li><a href="/about.html" >关于我们</a></li>
     <li><a href="/contact.html" >联系我们</a></li>
   </ul>
+  <button class="burger" id="burgerBtn" aria-label="menu"><span></span><span></span><span></span></button>
   <div class="hd-cta">
     <a class="lang-sw" href="https://nbq.nhpwr.com/en/" style="margin-right:12px;font-size:13px;font-weight:600;color:#5b6b7c;border:1px solid #d7e0ea;border-radius:16px;padding:4px 10px;white-space:nowrap">EN</a>
     <div class="hd-tel"><span>服务热线</span><b>0531-68684888</b></div>
@@ -48,6 +49,7 @@
 <div class="mnav" id="mnav">
   <div class="mnav-h"><b>能华机电</b><button id="mnavClose" aria-label="close">✕</button></div>
   <a href="/">首页</a><a href="/products.html">产品中心</a>
+  <a class="sub" href="/products.html#cat-comm">通信电源</a><a class="sub" href="/products.html#cat-inv">逆变器</a><a class="sub" href="/products.html#cat-conv">直流变换器</a><a class="sub" href="/products.html#cat-ups">UPS/EPS 电源系统</a><a class="sub" href="/products.html#cat-custom">定制电源</a>
   <a href="/news.html">资讯中心</a><a href="/about.html">关于我们</a>
   <a href="/contact.html">联系我们</a>
   <div class="mnav-tel">0531-68684888<br>18766446695</div>
@@ -64,7 +66,7 @@
 <span style="font-size:14px;">在这岁末之际，‌能华机电电源‌衷心感谢您长期以来的支持与信任。<span style="font-size:18px;">通信开关电源</span>作为核心供电设备，其稳定性直接影响整个通信系统的可靠性。然而，在实际运行中，设备可能因环境因素、元器件老化或操作不当等原因导致失效，进而影响业务连续性。为帮助您更好地分析和预防开关电源故障，‌能华机电电源‌ 特别整理了常见失效原因及相应的预防措施，助您提升设备运行稳定性。如需进一步的技术支持或产品咨询，欢迎随时与 ‌能华机电电源‌ 联系，我们将以专注、高效的服务为您排忧解难！</span>
 </p>
 <p style="text-align:center;text-indent:2em;">
-<img align="" alt="通信开关电源失效的原因分析与预防措施" height="500" src="/images/de08cfbab892.jpg" title="通信开关电源失效的原因分析与预防措施" width="500"/>
+<img align="" alt="通信开关电源失效的原因分析与预防措施" src="/images/de08cfbab892.jpg" title="通信开关电源失效的原因分析与预防措施"/>
 </p>
 <p style="text-indent:2em;">
 <span style="font-size:14px;">在现代通信系统中，开关电源作为能量转换的核心部件，其稳定性直接影响整个系统的运行质量。据统计，通信基站故障中约35%与电源系统相关，其中开关电源失效占主要部分。通过对大量案例的梳理，可将失效原因归纳为元器件老化、环境因素、设计缺陷及人为操作四大类，需要采取系统性预防措施保障通信安全。</span>
@@ -134,7 +136,7 @@
   <div class="bottom"><span>© 2026 济南能华机电设备有限公司 · nbq.nhpwr.com</span><span>济南市高新区联合财富广场1号楼1506</span></div>
 </div></footer>
 <div class="float-cs">
-  <div class="cs-panel" id="csPanel">
+  <div class="cs-panel off" id="csPanel">
     <button class="cs-close" id="csClose" aria-label="close">✕</button>
     <div class="cs-head"><b>扫码加微信</b><span>18766446695</span></div>
     <div class="cs-body"><div class="qr"><img src="/assets/wechat-qr.jpg" alt="WeChat QR"></div>
@@ -149,6 +151,7 @@
 </div>
 <script>
 (function(){var b=document.getElementById('csBtn'),p=document.getElementById('csPanel'),c=document.getElementById('csClose');
+if(p&&window.matchMedia&&window.matchMedia('(min-width:1081px)').matches){p.classList.remove('off')}
 b&&b.addEventListener('click',function(){p.classList.toggle('off')});c&&c.addEventListener('click',function(){p.classList.add('off')});
 var burger=document.getElementById('mnav'),close=document.getElementById('mnavClose');
 document.querySelectorAll('.burger').forEach(function(x){x.addEventListener('click',function(){burger.classList.add('on')})});

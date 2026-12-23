@@ -39,6 +39,7 @@
     <li><a href="/about.html" >关于我们</a></li>
     <li><a href="/contact.html" >联系我们</a></li>
   </ul>
+  <button class="burger" id="burgerBtn" aria-label="menu"><span></span><span></span><span></span></button>
   <div class="hd-cta">
     <a class="lang-sw" href="https://nbq.nhpwr.com/en/" style="margin-right:12px;font-size:13px;font-weight:600;color:#5b6b7c;border:1px solid #d7e0ea;border-radius:16px;padding:4px 10px;white-space:nowrap">EN</a>
     <div class="hd-tel"><span>服务热线</span><b>0531-68684888</b></div>
@@ -48,6 +49,7 @@
 <div class="mnav" id="mnav">
   <div class="mnav-h"><b>能华机电</b><button id="mnavClose" aria-label="close">✕</button></div>
   <a href="/">首页</a><a href="/products.html">产品中心</a>
+  <a class="sub" href="/products.html#cat-comm">通信电源</a><a class="sub" href="/products.html#cat-inv">逆变器</a><a class="sub" href="/products.html#cat-conv">直流变换器</a><a class="sub" href="/products.html#cat-ups">UPS/EPS 电源系统</a><a class="sub" href="/products.html#cat-custom">定制电源</a>
   <a href="/news.html">资讯中心</a><a href="/about.html">关于我们</a>
   <a href="/contact.html">联系我们</a>
   <div class="mnav-tel">0531-68684888<br>18766446695</div>
@@ -64,7 +66,7 @@
 <span style="font-size:14px;"><span style="font-size:18px;">通信开关电源</span>是通信网络供电系统的核心基石，承担着电压转换、稳压供电、应急蓄能的关键职能，其运行稳定性直接关乎5G基站、核心机房、传输节点等各类通信设施的持续运转。运维模式的科学与否，是决定电源设备使用寿命、供电可靠性以及网络运维成本的核心因素。传统工业设备普遍采用的预检预修模式，以固定周期拆机检查、零部件预防性更换、全项参数核验为核心，一度被部分行业套用至通信电源运维工作中。但经过长期工程实践验证，这种固化的维护方式并不适配通信开关电源的设备特性与通信行业运维场景，不仅无法有效规避设备故障，反而会引发额外运行风险、抬高运维成本、降低设备稳定性。深耕通信电源研发、生产与配套运维服务领域多年的能华机电电源，基于海量设备落地数据与一线运维经验，明确提出：通信开关电源不宜采用预检预修维护方法，相较于刻板的定期预检预修，适配设备特性的状态化运维、故障预判运维才是更科学、高效的选择。</span>
 </p>
 <p style="text-align:center;text-indent:2em;">
-<img align="" alt="通信开关电源不宜采用预检预修维护方法" height="267" src="/images/56f11b67545d.jpg" title="通信开关电源不宜采用预检预修维护方法" width="500"/>
+<img align="" alt="通信开关电源不宜采用预检预修维护方法" src="/images/56f11b67545d.jpg" title="通信开关电源不宜采用预检预修维护方法"/>
 </p>
 <p style="text-indent:2em;">
 <span style="font-size:14px;">从设备结构与运行原理来看，通信开关电源高集成、高稳定、免拆机的特性，决定了预检预修模式毫无必要，且存在人为故障风险。预检预修的核心逻辑是针对结构松散、机械磨损大、易老化松动的传统机电设备，通过定期拆解检修规避机械故障、部件老化问题。但现代通信开关电源早已实现模块化、集成化、固态化设计，能华机电电源旗下全系通信开关电源产品均采用无机械磨损的电子电路架构，核心元器件为电容、电感、芯片、功率管等固态器件，无齿轮、轴承、传动结构等易损耗机械部件，设备运行过程中不存在机械磨损、松动、位移等常规隐患。这类设备的故障诱因极少来自日常损耗，更多源于电网波动、环境温湿度异常、雷击浪涌、元器件自然寿命到期等不可预判的偶发因素。频繁开展预检预修，需要反复拆机、插拔模块、接线核验，反而会破坏设备出厂时的精密装配结构，导致接线松动、模块接触不良、密封性能下降，引入人为接触故障、防尘防潮失效等新问题。大量运维案例证实，多数采用月度、季度预检预修的通信电源设备，其人为故障发生率远高于自然故障发生率，彻底违背了设备维护的初衷。</span>
@@ -125,7 +127,7 @@
   <div class="bottom"><span>© 2026 济南能华机电设备有限公司 · nbq.nhpwr.com</span><span>济南市高新区联合财富广场1号楼1506</span></div>
 </div></footer>
 <div class="float-cs">
-  <div class="cs-panel" id="csPanel">
+  <div class="cs-panel off" id="csPanel">
     <button class="cs-close" id="csClose" aria-label="close">✕</button>
     <div class="cs-head"><b>扫码加微信</b><span>18766446695</span></div>
     <div class="cs-body"><div class="qr"><img src="/assets/wechat-qr.jpg" alt="WeChat QR"></div>
@@ -140,6 +142,7 @@
 </div>
 <script>
 (function(){var b=document.getElementById('csBtn'),p=document.getElementById('csPanel'),c=document.getElementById('csClose');
+if(p&&window.matchMedia&&window.matchMedia('(min-width:1081px)').matches){p.classList.remove('off')}
 b&&b.addEventListener('click',function(){p.classList.toggle('off')});c&&c.addEventListener('click',function(){p.classList.add('off')});
 var burger=document.getElementById('mnav'),close=document.getElementById('mnavClose');
 document.querySelectorAll('.burger').forEach(function(x){x.addEventListener('click',function(){burger.classList.add('on')})});

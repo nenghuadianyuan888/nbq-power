@@ -39,6 +39,7 @@
     <li><a href="/about.html" >关于我们</a></li>
     <li><a href="/contact.html" >联系我们</a></li>
   </ul>
+  <button class="burger" id="burgerBtn" aria-label="menu"><span></span><span></span><span></span></button>
   <div class="hd-cta">
     <a class="lang-sw" href="https://nbq.nhpwr.com/en/" style="margin-right:12px;font-size:13px;font-weight:600;color:#5b6b7c;border:1px solid #d7e0ea;border-radius:16px;padding:4px 10px;white-space:nowrap">EN</a>
     <div class="hd-tel"><span>服务热线</span><b>0531-68684888</b></div>
@@ -48,6 +49,7 @@
 <div class="mnav" id="mnav">
   <div class="mnav-h"><b>能华机电</b><button id="mnavClose" aria-label="close">✕</button></div>
   <a href="/">首页</a><a href="/products.html">产品中心</a>
+  <a class="sub" href="/products.html#cat-comm">通信电源</a><a class="sub" href="/products.html#cat-inv">逆变器</a><a class="sub" href="/products.html#cat-conv">直流变换器</a><a class="sub" href="/products.html#cat-ups">UPS/EPS 电源系统</a><a class="sub" href="/products.html#cat-custom">定制电源</a>
   <a href="/news.html">资讯中心</a><a href="/about.html">关于我们</a>
   <a href="/contact.html">联系我们</a>
   <div class="mnav-tel">0531-68684888<br>18766446695</div>
@@ -64,7 +66,7 @@
 <span style="font-size:14px;">在工业自动化、通信设备、智能制造等产业持续升级的当下，交转直（AC-DC）电源作为各类设备的能量源头，是保障产线稳定运行的核心部件。很多企业采购时只看重价格与标称功率，忽略工况适配、可靠性、防护等级等关键指标，最终出现电源过早损坏、设备停机、电磁干扰超标等问题，造成生产停摆与额外成本。因此，企业选择<span style="font-size:18px;">交转直电源</span>，不能简单比价，应当以自身生产场景为根基，从电气参数、环境适配、安全合规、供应链服务多维度综合评估，济南能华机电设备有限公司深耕交转直电源领域多年，为通信、工业制造等行业提供定制化电源解决方案，印证了合适的电源产品，是兼顾生产稳定、成本可控与长期运维的底层支撑。</span>
 </p>
 <p style="text-align:center;text-indent:2em;">
-<img align="" alt="企业在生产中如何选择到适合自己的交转直电源产品" height="500" src="/images/f88e2e0a35de.jpg" title="企业在生产中如何选择到适合自己的交转直电源产品" width="500"/>
+<img align="" alt="企业在生产中如何选择到适合自己的交转直电源产品" src="/images/f88e2e0a35de.jpg" title="企业在生产中如何选择到适合自己的交转直电源产品"/>
 </p>
 <p style="text-indent:2em;">
 <span style="font-size:14px;">选型的第一要义，是立足负载需求，精准匹配电气核心参数，预留合理功率余量。交转直电源的核心作用是把交流电转换成稳定直流电，输入电压范围、输出电压、额定功率、纹波噪声、功率因数、保护机制，都是首要核对指标。企业首先要理清设备负载类型，区分是恒定负载还是冲击性负载，冲击负载需要更大的瞬时输出能力。在功率选型上，行业普遍建议额定功率比实际负载预留 20%~30% 余量，避免电源长期满负荷工作加速老化，提升设备连续运行稳定性。同时，精密工控设备对纹波、噪声要求严苛，普通电源的波纹会干扰信号采集，导致设备误动作；大功率设备则需要配置 PFC 功率因数校正电路，降低电网谐波污染，符合电网规范。过压、过流、短路、过热保护功能属于标配，一旦发生故障，电源能够自我保护，避免连带损坏后端昂贵生产设备。济南能华机电设备有限公司的交转直模块，针对通信 RRU、户外分布式设备等场景设计多功率规格产品，从 1000W、2000W 到 3000W 户外型交转直电源，可适配不同负载需求，兼顾稳定输出与完善保护机制，适配工业与通信场景的负载特性。</span>
@@ -131,7 +133,7 @@
   <div class="bottom"><span>© 2026 济南能华机电设备有限公司 · nbq.nhpwr.com</span><span>济南市高新区联合财富广场1号楼1506</span></div>
 </div></footer>
 <div class="float-cs">
-  <div class="cs-panel" id="csPanel">
+  <div class="cs-panel off" id="csPanel">
     <button class="cs-close" id="csClose" aria-label="close">✕</button>
     <div class="cs-head"><b>扫码加微信</b><span>18766446695</span></div>
     <div class="cs-body"><div class="qr"><img src="/assets/wechat-qr.jpg" alt="WeChat QR"></div>
@@ -146,6 +148,7 @@
 </div>
 <script>
 (function(){var b=document.getElementById('csBtn'),p=document.getElementById('csPanel'),c=document.getElementById('csClose');
+if(p&&window.matchMedia&&window.matchMedia('(min-width:1081px)').matches){p.classList.remove('off')}
 b&&b.addEventListener('click',function(){p.classList.toggle('off')});c&&c.addEventListener('click',function(){p.classList.add('off')});
 var burger=document.getElementById('mnav'),close=document.getElementById('mnavClose');
 document.querySelectorAll('.burger').forEach(function(x){x.addEventListener('click',function(){burger.classList.add('on')})});

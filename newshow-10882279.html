@@ -39,6 +39,7 @@
     <li><a href="/about.html" >关于我们</a></li>
     <li><a href="/contact.html" >联系我们</a></li>
   </ul>
+  <button class="burger" id="burgerBtn" aria-label="menu"><span></span><span></span><span></span></button>
   <div class="hd-cta">
     <a class="lang-sw" href="https://nbq.nhpwr.com/en/" style="margin-right:12px;font-size:13px;font-weight:600;color:#5b6b7c;border:1px solid #d7e0ea;border-radius:16px;padding:4px 10px;white-space:nowrap">EN</a>
     <div class="hd-tel"><span>服务热线</span><b>0531-68684888</b></div>
@@ -48,6 +49,7 @@
 <div class="mnav" id="mnav">
   <div class="mnav-h"><b>能华机电</b><button id="mnavClose" aria-label="close">✕</button></div>
   <a href="/">首页</a><a href="/products.html">产品中心</a>
+  <a class="sub" href="/products.html#cat-comm">通信电源</a><a class="sub" href="/products.html#cat-inv">逆变器</a><a class="sub" href="/products.html#cat-conv">直流变换器</a><a class="sub" href="/products.html#cat-ups">UPS/EPS 电源系统</a><a class="sub" href="/products.html#cat-custom">定制电源</a>
   <a href="/news.html">资讯中心</a><a href="/about.html">关于我们</a>
   <a href="/contact.html">联系我们</a>
   <div class="mnav-tel">0531-68684888<br>18766446695</div>
@@ -64,7 +66,7 @@
 <span style="font-size:14px;">电力能源的高效转换与精准调控，是现代工业发展、智能设备迭代、新能源产业升级的核心基石。在电力电子技术飞速革新的当下，<span style="font-size:18px;">高频开关电源</span>已然取代传统线性电源，成为电能变换领域的核心装备。其核心技术突破，便是可将整流后的平稳直流电，通过高频功率变换技术转化为可控的高频交流电，以此实现电能的高效传输、稳压调控与小型化应用。深耕电源领域多年的能华机电电源，精准把握这一核心技术逻辑，深耕高频开关电源研发、生产与创新，以硬核技术破解传统电源能耗高、体积大、稳定性差的行业痛点，印证了“技术革新是电力产业升级核心驱动力”的行业真理。</span>
 </p>
 <p style="text-align:center;text-indent:2em;">
-<img align="" alt="高频开关电源可将整流后的直流电变为高频交流电" height="375" src="/images/56d03357424f.jpg" title="高频开关电源可将整流后的直流电变为高频交流电" width="500"/>
+<img align="" alt="高频开关电源可将整流后的直流电变为高频交流电" src="/images/56d03357424f.jpg" title="高频开关电源可将整流后的直流电变为高频交流电"/>
 </p>
 <p style="text-indent:2em;">
 <span style="font-size:14px;">高频逆变技术，是高频开关电源区别于传统电源的核心内核，更是电能精细化利用的关键密码。传统电源依赖工频变压器完成电能变换，频率固定、转换模式单一，不仅设备体积庞大、重量笨重，电能损耗率也居高不下，难以适配现代轻量化、高效化、智能化的用电需求。而高频开关电源构建了全新的电能转换逻辑，形成“交流输入—整流稳压—高频逆变—整流输出”的完整工作链路。设备首先通过整流滤波模块，将市电交流电转化为稳定的高压直流电，完成电能的初步规整；随后依托MOSFET、IGBT等高频功率开关器件，在PWM脉冲宽度调制芯片的精准控制下，以每秒数万次至数百万次的速度高速通断，将恒定的直流电“切割”为频率稳定、波形规整的高频交流电，最终配合变压、二次整流、滤波模块，输出适配各类设备的纯净电能。这一直流转高频交流的核心变换过程，彻底打破了工频电能变换的技术桎梏，为电源小型化、高效化、智能化发展提供了核心支撑。</span>
@@ -113,7 +115,7 @@
   <div class="bottom"><span>© 2026 济南能华机电设备有限公司 · nbq.nhpwr.com</span><span>济南市高新区联合财富广场1号楼1506</span></div>
 </div></footer>
 <div class="float-cs">
-  <div class="cs-panel" id="csPanel">
+  <div class="cs-panel off" id="csPanel">
     <button class="cs-close" id="csClose" aria-label="close">✕</button>
     <div class="cs-head"><b>扫码加微信</b><span>18766446695</span></div>
     <div class="cs-body"><div class="qr"><img src="/assets/wechat-qr.jpg" alt="WeChat QR"></div>
@@ -128,6 +130,7 @@
 </div>
 <script>
 (function(){var b=document.getElementById('csBtn'),p=document.getElementById('csPanel'),c=document.getElementById('csClose');
+if(p&&window.matchMedia&&window.matchMedia('(min-width:1081px)').matches){p.classList.remove('off')}
 b&&b.addEventListener('click',function(){p.classList.toggle('off')});c&&c.addEventListener('click',function(){p.classList.add('off')});
 var burger=document.getElementById('mnav'),close=document.getElementById('mnavClose');
 document.querySelectorAll('.burger').forEach(function(x){x.addEventListener('click',function(){burger.classList.add('on')})});

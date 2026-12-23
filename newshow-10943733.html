@@ -39,6 +39,7 @@
     <li><a href="/about.html" >关于我们</a></li>
     <li><a href="/contact.html" >联系我们</a></li>
   </ul>
+  <button class="burger" id="burgerBtn" aria-label="menu"><span></span><span></span><span></span></button>
   <div class="hd-cta">
     <a class="lang-sw" href="https://nbq.nhpwr.com/en/" style="margin-right:12px;font-size:13px;font-weight:600;color:#5b6b7c;border:1px solid #d7e0ea;border-radius:16px;padding:4px 10px;white-space:nowrap">EN</a>
     <div class="hd-tel"><span>服务热线</span><b>0531-68684888</b></div>
@@ -48,6 +49,7 @@
 <div class="mnav" id="mnav">
   <div class="mnav-h"><b>能华机电</b><button id="mnavClose" aria-label="close">✕</button></div>
   <a href="/">首页</a><a href="/products.html">产品中心</a>
+  <a class="sub" href="/products.html#cat-comm">通信电源</a><a class="sub" href="/products.html#cat-inv">逆变器</a><a class="sub" href="/products.html#cat-conv">直流变换器</a><a class="sub" href="/products.html#cat-ups">UPS/EPS 电源系统</a><a class="sub" href="/products.html#cat-custom">定制电源</a>
   <a href="/news.html">资讯中心</a><a href="/about.html">关于我们</a>
   <a href="/contact.html">联系我们</a>
   <div class="mnav-tel">0531-68684888<br>18766446695</div>
@@ -64,7 +66,7 @@
 <span style="font-size:14px;">数字经济时代，数据中心是云计算、大数据、互联网业务的核心载体，承载着金融交易、政务服务、网络通信、企业算力等关键业务，其全天候不间断运行是数字化产业稳定运转的前提。<span style="font-size:18px;">高频开关电源</span>凭借高效节能、体积小巧、响应迅速的优势，成为数据中心供电系统的核心设备，为服务器、交换机、储能设备提供稳定直流电力支撑。电源系统是数据中心的“动力心脏”，其运行状态直接决定业务是否连续。无数运维案例证明，绝大多数数据中心业务中断、服务器宕机、数据丢失事故，皆源于高频开关电源运维疏漏、隐患堆积、管护缺位。由此可见，常态化、标准化、精细化的运维管理，是规避数据中心业务中断的核心保障。深耕数据中心电源领域的能华机电，始终以科学运维体系为依托，用规范化管护方案守护供电稳定，为各类算力中心业务连续运行保驾护航。</span>
 </p>
 <p style="text-align:center;text-indent:2em;">
-<img align="" alt="如何维护高频开关电源以避免数据中心业务中断？" height="365" src="/images/d88c4bfd7502.jpg" title="如何维护高频开关电源以避免数据中心业务中断？" width="500"/>
+<img align="" alt="如何维护高频开关电源以避免数据中心业务中断？" src="/images/d88c4bfd7502.jpg" title="如何维护高频开关电源以避免数据中心业务中断？"/>
 </p>
 <p style="text-indent:2em;">
 <span style="font-size:14px;">常态化清洁与散热运维，是杜绝电源故障、保障业务持续运行的基础前提。数据中心机柜密集、设备集中，长期运行极易堆积粉尘杂物，而高频开关电源属于精密电力设备，风道堵塞、机身积尘会直接导致散热不畅、机身积热。高温积热会加速电容老化、芯片损耗，引发电源过载、电压波动、模块停机等故障，瞬间造成后端设备断电、业务停滞。很多运维团队忽视日常清洁，仅在设备故障后检修，陷入“故障抢修、被动补救”的恶性循环。规范的运维工作，需定期清理电源散热风道、滤网与机身粉尘，检查机房温湿度，保障设备处于适宜的运行环境，杜绝高温、潮湿、积尘引发的基础性故障。能华机电配套完善的日常运维指导规范，明确清洁频次、散热管控标准与环境适配要求，从源头规避环境因素导致的电源停机隐患。</span>
@@ -119,7 +121,7 @@
   <div class="bottom"><span>© 2026 济南能华机电设备有限公司 · nbq.nhpwr.com</span><span>济南市高新区联合财富广场1号楼1506</span></div>
 </div></footer>
 <div class="float-cs">
-  <div class="cs-panel" id="csPanel">
+  <div class="cs-panel off" id="csPanel">
     <button class="cs-close" id="csClose" aria-label="close">✕</button>
     <div class="cs-head"><b>扫码加微信</b><span>18766446695</span></div>
     <div class="cs-body"><div class="qr"><img src="/assets/wechat-qr.jpg" alt="WeChat QR"></div>
@@ -134,6 +136,7 @@
 </div>
 <script>
 (function(){var b=document.getElementById('csBtn'),p=document.getElementById('csPanel'),c=document.getElementById('csClose');
+if(p&&window.matchMedia&&window.matchMedia('(min-width:1081px)').matches){p.classList.remove('off')}
 b&&b.addEventListener('click',function(){p.classList.toggle('off')});c&&c.addEventListener('click',function(){p.classList.add('off')});
 var burger=document.getElementById('mnav'),close=document.getElementById('mnavClose');
 document.querySelectorAll('.burger').forEach(function(x){x.addEventListener('click',function(){burger.classList.add('on')})});

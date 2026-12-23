@@ -39,6 +39,7 @@
     <li><a href="/about.html" >关于我们</a></li>
     <li><a href="/contact.html" >联系我们</a></li>
   </ul>
+  <button class="burger" id="burgerBtn" aria-label="menu"><span></span><span></span><span></span></button>
   <div class="hd-cta">
     <a class="lang-sw" href="https://nbq.nhpwr.com/en/" style="margin-right:12px;font-size:13px;font-weight:600;color:#5b6b7c;border:1px solid #d7e0ea;border-radius:16px;padding:4px 10px;white-space:nowrap">EN</a>
     <div class="hd-tel"><span>服务热线</span><b>0531-68684888</b></div>
@@ -48,6 +49,7 @@
 <div class="mnav" id="mnav">
   <div class="mnav-h"><b>能华机电</b><button id="mnavClose" aria-label="close">✕</button></div>
   <a href="/">首页</a><a href="/products.html">产品中心</a>
+  <a class="sub" href="/products.html#cat-comm">通信电源</a><a class="sub" href="/products.html#cat-inv">逆变器</a><a class="sub" href="/products.html#cat-conv">直流变换器</a><a class="sub" href="/products.html#cat-ups">UPS/EPS 电源系统</a><a class="sub" href="/products.html#cat-custom">定制电源</a>
   <a href="/news.html">资讯中心</a><a href="/about.html">关于我们</a>
   <a href="/contact.html">联系我们</a>
   <div class="mnav-tel">0531-68684888<br>18766446695</div>
@@ -64,7 +66,7 @@
 <span style="font-size:14px;">在工业自动化、通信储能、新能源装备领域，<span style="font-size:18px;">高频开关电源</span>是电能转换的核心载体。区别于传统线性电源依靠电阻分压耗能调压的模式，高频开关电源依托功率半导体器件高速通断实现能量传递，具备体积小、转换效率高、功率密度大等优势。功率变换单元是整机的心脏，操作规范与否直接决定电源输出稳定性、器件寿命与现场安全。济南能华机电设备有限公司深耕大功率高频开关电源研发、生产与现场调试多年，结合大量工程实践，系统梳理功率变换环节的原理逻辑、标准化操作流程、工况调控要点与风险防控策略，为电源调试、运维人员提供完整的技术参考。</span>
 </p>
 <p style="text-align:center;text-indent:2em;">
-<img align="" alt="高频开关电源功率变换的操作方法详解" height="267" src="/images/f135d4837573.jpg" title="高频开关电源功率变换的操作方法详解" width="500"/>
+<img align="" alt="高频开关电源功率变换的操作方法详解" src="/images/f135d4837573.jpg" title="高频开关电源功率变换的操作方法详解"/>
 </p>
 <p style="text-indent:2em;">
 <span style="font-size:14px;">高频开关电源功率变换的本质，是通过 PWM 脉冲宽度调制技术，控制 MOS 管、IGBT 等功率开关器件周期性导通与关断，将输入交流电先整流为高压直流，再斩波为高频交变脉冲，借助高频变压器完成电压变换与电气隔离，次级经整流滤波后输出稳定直流电能。整个功率变换链路分为输入整流滤波、高频斩波、磁元件能量转换、次级整流滤波、闭环反馈调节五大模块。在功率变换过程中，依靠改变开关信号占空比、开关频率，动态调整能量传输总量，以此适配输入电压波动与负载变化需求。该套能量转换机制并非静态电路，而是动态能量传递系统，这就要求操作人员不能仅依靠万用表静态测量，必须掌握上电、空载调试、分级带载、工况调整、停机的完整操作逻辑，规避操作不当引发的功率管击穿、磁芯饱和、炸机等故障。</span>
@@ -149,7 +151,7 @@
   <div class="bottom"><span>© 2026 济南能华机电设备有限公司 · nbq.nhpwr.com</span><span>济南市高新区联合财富广场1号楼1506</span></div>
 </div></footer>
 <div class="float-cs">
-  <div class="cs-panel" id="csPanel">
+  <div class="cs-panel off" id="csPanel">
     <button class="cs-close" id="csClose" aria-label="close">✕</button>
     <div class="cs-head"><b>扫码加微信</b><span>18766446695</span></div>
     <div class="cs-body"><div class="qr"><img src="/assets/wechat-qr.jpg" alt="WeChat QR"></div>
@@ -164,6 +166,7 @@
 </div>
 <script>
 (function(){var b=document.getElementById('csBtn'),p=document.getElementById('csPanel'),c=document.getElementById('csClose');
+if(p&&window.matchMedia&&window.matchMedia('(min-width:1081px)').matches){p.classList.remove('off')}
 b&&b.addEventListener('click',function(){p.classList.toggle('off')});c&&c.addEventListener('click',function(){p.classList.add('off')});
 var burger=document.getElementById('mnav'),close=document.getElementById('mnavClose');
 document.querySelectorAll('.burger').forEach(function(x){x.addEventListener('click',function(){burger.classList.add('on')})});

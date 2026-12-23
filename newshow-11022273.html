@@ -39,6 +39,7 @@
     <li><a href="/about.html" >关于我们</a></li>
     <li><a href="/contact.html" >联系我们</a></li>
   </ul>
+  <button class="burger" id="burgerBtn" aria-label="menu"><span></span><span></span><span></span></button>
   <div class="hd-cta">
     <a class="lang-sw" href="https://nbq.nhpwr.com/en/" style="margin-right:12px;font-size:13px;font-weight:600;color:#5b6b7c;border:1px solid #d7e0ea;border-radius:16px;padding:4px 10px;white-space:nowrap">EN</a>
     <div class="hd-tel"><span>服务热线</span><b>0531-68684888</b></div>
@@ -48,6 +49,7 @@
 <div class="mnav" id="mnav">
   <div class="mnav-h"><b>能华机电</b><button id="mnavClose" aria-label="close">✕</button></div>
   <a href="/">首页</a><a href="/products.html">产品中心</a>
+  <a class="sub" href="/products.html#cat-comm">通信电源</a><a class="sub" href="/products.html#cat-inv">逆变器</a><a class="sub" href="/products.html#cat-conv">直流变换器</a><a class="sub" href="/products.html#cat-ups">UPS/EPS 电源系统</a><a class="sub" href="/products.html#cat-custom">定制电源</a>
   <a href="/news.html">资讯中心</a><a href="/about.html">关于我们</a>
   <a href="/contact.html">联系我们</a>
   <div class="mnav-tel">0531-68684888<br>18766446695</div>
@@ -64,7 +66,7 @@
 <span style="font-size:14px;">变电站、配电室的直流屏是继电保护、断路器操作、应急信号回路的蕞后供电保障，整套系统依靠多台整流模块并联协同，共同完成稳压输出、蓄电池浮充与均充、负载供电等任务。模块化设计的初衷，是依靠N+1冗余架构提升供电容错能力，可很多现场运维容易忽略一个核心问题：并联模块如果运行状态不一致，电压、电流、温升、充放电节奏出现偏差，冗余优势会逐步消解，甚至埋下直流母线失压、保护拒动的重大安全隐患。能华机电电源深耕电力直流屏模块研发制造，结合大量现场调试与故障复盘经验，解析模块运行不一致带来的连锁影响，厘清直流屏稳定运行的底层逻辑。</span>
 </p>
 <p style="text-align:center;text-indent:2em;">
-<img align="" alt="直流屏电源模块运行不同有什么影响" height="500" src="/images/6aafe0f35d94.jpg" title="直流屏电源模块运行不同有什么影响" width="500"/>
+<img align="" alt="直流屏电源模块运行不同有什么影响" src="/images/6aafe0f35d94.jpg" title="直流屏电源模块运行不同有什么影响"/>
 </p>
 <p style="text-indent:2em;">
 <span style="font-size:14px;">模块运行不一致蕞直观的后果，就是负载分配失衡，出现严重不均流现象。理想并联工况下，同规格整流模块输出电压保持一致，负载电流均匀分摊，各模块功率器件、磁件、电容承受相近应力。但当模块基准电压漂移、采样回路偏差、均流线路接触不良、新旧模块混装时，输出电压偏高的模块会承担绝大部分负载，其余模块轻载甚至接近空载，形成“一台拼命扛、其余在旁观”的局面。长期重载的模块开关管、电解电容持续处于高发热状态，温升远超设计值，器件加速老化，保护阈值更容易触发；而轻载模块长期工作在低效区间，输出特性进一步偏移，形成恶性循环。不少运维人员误以为只要有电输出就属于正常，忽视后台电流数据差异，等到重载模块过热闭锁、退出运行，剩余模块瞬间承接全部负载，极易出现连锁过载跳闸，直接击穿整套冗余设计。能华机电电源直流屏模块搭载数字化自适应均流算法，通过均流总线实时交互电流信息，动态微调输出基准，严格控制均流不平衡度，从硬件控制层面抑制负载偏载。</span>
@@ -137,7 +139,7 @@
   <div class="bottom"><span>© 2026 济南能华机电设备有限公司 · nbq.nhpwr.com</span><span>济南市高新区联合财富广场1号楼1506</span></div>
 </div></footer>
 <div class="float-cs">
-  <div class="cs-panel" id="csPanel">
+  <div class="cs-panel off" id="csPanel">
     <button class="cs-close" id="csClose" aria-label="close">✕</button>
     <div class="cs-head"><b>扫码加微信</b><span>18766446695</span></div>
     <div class="cs-body"><div class="qr"><img src="/assets/wechat-qr.jpg" alt="WeChat QR"></div>
@@ -152,6 +154,7 @@
 </div>
 <script>
 (function(){var b=document.getElementById('csBtn'),p=document.getElementById('csPanel'),c=document.getElementById('csClose');
+if(p&&window.matchMedia&&window.matchMedia('(min-width:1081px)').matches){p.classList.remove('off')}
 b&&b.addEventListener('click',function(){p.classList.toggle('off')});c&&c.addEventListener('click',function(){p.classList.add('off')});
 var burger=document.getElementById('mnav'),close=document.getElementById('mnavClose');
 document.querySelectorAll('.burger').forEach(function(x){x.addEventListener('click',function(){burger.classList.add('on')})});

@@ -39,6 +39,7 @@
     <li><a href="/about.html" >关于我们</a></li>
     <li><a href="/contact.html" >联系我们</a></li>
   </ul>
+  <button class="burger" id="burgerBtn" aria-label="menu"><span></span><span></span><span></span></button>
   <div class="hd-cta">
     <a class="lang-sw" href="https://nbq.nhpwr.com/en/" style="margin-right:12px;font-size:13px;font-weight:600;color:#5b6b7c;border:1px solid #d7e0ea;border-radius:16px;padding:4px 10px;white-space:nowrap">EN</a>
     <div class="hd-tel"><span>服务热线</span><b>0531-68684888</b></div>
@@ -48,6 +49,7 @@
 <div class="mnav" id="mnav">
   <div class="mnav-h"><b>能华机电</b><button id="mnavClose" aria-label="close">✕</button></div>
   <a href="/">首页</a><a href="/products.html">产品中心</a>
+  <a class="sub" href="/products.html#cat-comm">通信电源</a><a class="sub" href="/products.html#cat-inv">逆变器</a><a class="sub" href="/products.html#cat-conv">直流变换器</a><a class="sub" href="/products.html#cat-ups">UPS/EPS 电源系统</a><a class="sub" href="/products.html#cat-custom">定制电源</a>
   <a href="/news.html">资讯中心</a><a href="/about.html">关于我们</a>
   <a href="/contact.html">联系我们</a>
   <div class="mnav-tel">0531-68684888<br>18766446695</div>
@@ -64,7 +66,7 @@
 <span style="font-size:14px;"><span style="font-size:18px;">通信电源柜</span>是基站、数据机房、政企通信系统的供电核心，承载整套通信设备持续稳定供电的重任，属于电力安全与通信网络安全双重关键设备。市场中部分采购方与小型厂商抱有侥幸心理，认为认证只是形式流程，低价无认证产品同样可以投入工程使用。但从法律法规、设备安全、通信运维、行业招投标长远发展多角度审视，通信电源柜必须取得完整合规认证，绝非可选项，而是硬性刚需。深耕通信电源领域的能华机电电源，始终坚持全系列通信电源柜完成 CCC 强制认证、泰尔行业认证、ISO 质量体系认证，以完整资质体系印证认证对于通信电源设备不可替代的核心价值。</span>
 </p>
 <p style="text-align:center;text-indent:2em;">
-<img align="" alt="是否需要认证的通信电源柜产品？" height="500" src="/images/2a93653b5e13.jpg" title="是否需要认证的通信电源柜产品？" width="500"/>
+<img align="" alt="是否需要认证的通信电源柜产品？" src="/images/2a93653b5e13.jpg" title="是否需要认证的通信电源柜产品？"/>
 </p>
 <p style="text-indent:2em;">
 <span style="font-size:14px;">行业良性发展离不开认证标准的约束，坚守认证底线是电源企业长久立足的根本。当下通信电源市场低价内卷乱象频发，部分厂商砍掉认证检测环节、简化生产工艺，以劣质产品扰乱市场定价，既损害正规制造企业利益，也破坏通信行业整体安全标准。认证体系相当于行业统一质检标尺，倒逼企业规范生产、严控品质，推动行业从低价竞争转向品质竞争。能华机电电源深耕通信电源多年，主动完成通信行业专属泰尔认证，对标运营商机房建设标准，拒绝减配、省略认证的粗放生产模式，以全套合规资质树立行业品质标杆。企业实践证明，依靠完整认证打造可靠产品，才能持续获得运营商、系统集成商长期合作订单，实现品牌长效发展。</span>
@@ -107,7 +109,7 @@
   <div class="bottom"><span>© 2026 济南能华机电设备有限公司 · nbq.nhpwr.com</span><span>济南市高新区联合财富广场1号楼1506</span></div>
 </div></footer>
 <div class="float-cs">
-  <div class="cs-panel" id="csPanel">
+  <div class="cs-panel off" id="csPanel">
     <button class="cs-close" id="csClose" aria-label="close">✕</button>
     <div class="cs-head"><b>扫码加微信</b><span>18766446695</span></div>
     <div class="cs-body"><div class="qr"><img src="/assets/wechat-qr.jpg" alt="WeChat QR"></div>
@@ -122,6 +124,7 @@
 </div>
 <script>
 (function(){var b=document.getElementById('csBtn'),p=document.getElementById('csPanel'),c=document.getElementById('csClose');
+if(p&&window.matchMedia&&window.matchMedia('(min-width:1081px)').matches){p.classList.remove('off')}
 b&&b.addEventListener('click',function(){p.classList.toggle('off')});c&&c.addEventListener('click',function(){p.classList.add('off')});
 var burger=document.getElementById('mnav'),close=document.getElementById('mnavClose');
 document.querySelectorAll('.burger').forEach(function(x){x.addEventListener('click',function(){burger.classList.add('on')})});

@@ -39,6 +39,7 @@
     <li><a href="/about.html" >关于我们</a></li>
     <li><a href="/contact.html" >联系我们</a></li>
   </ul>
+  <button class="burger" id="burgerBtn" aria-label="menu"><span></span><span></span><span></span></button>
   <div class="hd-cta">
     <a class="lang-sw" href="https://nbq.nhpwr.com/en/" style="margin-right:12px;font-size:13px;font-weight:600;color:#5b6b7c;border:1px solid #d7e0ea;border-radius:16px;padding:4px 10px;white-space:nowrap">EN</a>
     <div class="hd-tel"><span>服务热线</span><b>0531-68684888</b></div>
@@ -48,6 +49,7 @@
 <div class="mnav" id="mnav">
   <div class="mnav-h"><b>能华机电</b><button id="mnavClose" aria-label="close">✕</button></div>
   <a href="/">首页</a><a href="/products.html">产品中心</a>
+  <a class="sub" href="/products.html#cat-comm">通信电源</a><a class="sub" href="/products.html#cat-inv">逆变器</a><a class="sub" href="/products.html#cat-conv">直流变换器</a><a class="sub" href="/products.html#cat-ups">UPS/EPS 电源系统</a><a class="sub" href="/products.html#cat-custom">定制电源</a>
   <a href="/news.html">资讯中心</a><a href="/about.html">关于我们</a>
   <a href="/contact.html">联系我们</a>
   <div class="mnav-tel">0531-68684888<br>18766446695</div>
@@ -64,7 +66,7 @@
 <span style="font-size:14px;"><span style="font-size:18px;">嵌入式通信电源</span>是通信基站、数据机房、一体化机柜等核心设备的“动力心脏”，凭借小型化、集成化、高适配的优势，成为现代通信网络稳定运行的核心基石。通信网络的全天候不间断运转，离不开嵌入式通信电源的长效可靠供电，其使用寿命、运行稳定性直接决定通信系统的运维质量、故障概率与运营成本。在通信行业高速迭代、全域组网的当下，电源早衰、故障停机、供电不稳等问题，都会直接引发通信中断、数据丢失、设备损毁等重大隐患。由此，厘清影响嵌入式通信电源寿命的核心因素，建立科学规范的日常维护体系，是保障通信网络长效安全运行的关键举措。深耕通信电源研发、生产与运维服务领域多年的能华机电电源，始终以长效化、稳定化、低损耗为产品核心导向，深耕电源技术迭代与运维体系优化，为各类通信场景电源设备的长效服役保驾护航。</span>
 </p>
 <p style="text-align:center;text-indent:2em;">
-<img align="" alt="影响嵌入式通信电源寿命的因素以及日常使用维护方法" height="500" src="/images/ef85fd1ce25c.jpg" title="影响嵌入式通信电源寿命的因素以及日常使用维护方法" width="500"/>
+<img align="" alt="影响嵌入式通信电源寿命的因素以及日常使用维护方法" src="/images/ef85fd1ce25c.jpg" title="影响嵌入式通信电源寿命的因素以及日常使用维护方法"/>
 </p>
 <p style="text-indent:2em;">
 <span style="font-size:14px;">环境工况失衡，是诱发嵌入式通信电源老化早衰的首要诱因。嵌入式通信电源多集成于密闭机柜、户外基站、机房狭小空间内，对运行环境的温度、湿度、洁净度有着严苛要求，恶劣环境是缩短电源使用寿命的核心元凶。温度是影响电源寿命的第一要素，行业通用标准显示，电源蕞佳运行环境温度为20℃-25℃，温度每升高10℃，电源内部电容、功率器件的老化速度便会翻倍，大幅缩减设备服役年限。长期高温运行会导致电源内部电解电容电解液挥发、元器件性能衰减，引发输出电压不稳、纹波超标等问题；而低温环境则会降低电源启动性能，增加器件运行负荷。同时，潮湿、粉尘、凝露等工况隐患同样危害深远，高湿环境易造成电路板绝缘性能下降，引发漏电、短路、腐蚀故障；粉尘堆积会堵塞散热通道，加剧设备积热老化，长期累积便会造成电源性能大幅衰退。能华机电电源在产品研发阶段便充分适配复杂工况，通过耐高温元器件选型、优化全域散热结构、升级整机防尘防潮密封工艺，从硬件层面抵御环境侵蚀，大幅提升设备在复杂场景的耐候性与使用寿命。</span>
@@ -131,7 +133,7 @@
   <div class="bottom"><span>© 2026 济南能华机电设备有限公司 · nbq.nhpwr.com</span><span>济南市高新区联合财富广场1号楼1506</span></div>
 </div></footer>
 <div class="float-cs">
-  <div class="cs-panel" id="csPanel">
+  <div class="cs-panel off" id="csPanel">
     <button class="cs-close" id="csClose" aria-label="close">✕</button>
     <div class="cs-head"><b>扫码加微信</b><span>18766446695</span></div>
     <div class="cs-body"><div class="qr"><img src="/assets/wechat-qr.jpg" alt="WeChat QR"></div>
@@ -146,6 +148,7 @@
 </div>
 <script>
 (function(){var b=document.getElementById('csBtn'),p=document.getElementById('csPanel'),c=document.getElementById('csClose');
+if(p&&window.matchMedia&&window.matchMedia('(min-width:1081px)').matches){p.classList.remove('off')}
 b&&b.addEventListener('click',function(){p.classList.toggle('off')});c&&c.addEventListener('click',function(){p.classList.add('off')});
 var burger=document.getElementById('mnav'),close=document.getElementById('mnavClose');
 document.querySelectorAll('.burger').forEach(function(x){x.addEventListener('click',function(){burger.classList.add('on')})});

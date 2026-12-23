@@ -39,6 +39,7 @@
     <li><a href="/about.html" >关于我们</a></li>
     <li><a href="/contact.html" >联系我们</a></li>
   </ul>
+  <button class="burger" id="burgerBtn" aria-label="menu"><span></span><span></span><span></span></button>
   <div class="hd-cta">
     <a class="lang-sw" href="https://nbq.nhpwr.com/en/" style="margin-right:12px;font-size:13px;font-weight:600;color:#5b6b7c;border:1px solid #d7e0ea;border-radius:16px;padding:4px 10px;white-space:nowrap">EN</a>
     <div class="hd-tel"><span>服务热线</span><b>0531-68684888</b></div>
@@ -48,6 +49,7 @@
 <div class="mnav" id="mnav">
   <div class="mnav-h"><b>能华机电</b><button id="mnavClose" aria-label="close">✕</button></div>
   <a href="/">首页</a><a href="/products.html">产品中心</a>
+  <a class="sub" href="/products.html#cat-comm">通信电源</a><a class="sub" href="/products.html#cat-inv">逆变器</a><a class="sub" href="/products.html#cat-conv">直流变换器</a><a class="sub" href="/products.html#cat-ups">UPS/EPS 电源系统</a><a class="sub" href="/products.html#cat-custom">定制电源</a>
   <a href="/news.html">资讯中心</a><a href="/about.html">关于我们</a>
   <a href="/contact.html">联系我们</a>
   <div class="mnav-tel">0531-68684888<br>18766446695</div>
@@ -64,7 +66,7 @@
 <span style="font-size:14px;"><span style="font-size:18px;">通信逆变电源</span>作为基站、机房的备用供电核心，承担市电中断时直流蓄电池向交流负载供电的关键任务。在工程实践中，不少项目把关注点集中在设备功率、后备时长，却忽视负荷匹配与能耗损耗之间的内在联系。盲目放大设备容量、忽视轻载损耗，不仅造成设备资源闲置，还带来持续的电能浪费，缩短蓄电池使用寿命。能华机电电源深耕通信逆变电源领域，在大量站点项目实践中体会到，备用电源不是功率越大越可靠，合理的负荷配置、正视设备固有损耗，兼顾供电安全与能耗控制，才是通信供电系统长久稳定运行的关键。</span>
 </p>
 <p style="text-align:center;text-indent:2em;">
-<img align="" alt="理性看待通信逆变电源备用电源的负荷匹配与能耗管控" height="375" src="/images/56d03357424f.jpg" title="理性看待通信逆变电源备用电源的负荷匹配与能耗管控" width="500"/>
+<img align="" alt="理性看待通信逆变电源备用电源的负荷匹配与能耗管控" src="/images/56d03357424f.jpg" title="理性看待通信逆变电源备用电源的负荷匹配与能耗管控"/>
 </p>
 <p style="text-indent:2em;">
 <span style="font-size:14px;">负荷率直接决定逆变电源的转换效率，是能耗管控的核心逻辑。通信逆变电源的转换效率并非固定不变，而是跟随实际负载率动态变化。工频逆变电源受变压器铁损、开关器件损耗影响，存在客观的空载与轻载损耗，设备即使没有外接负载，控制电路、工频变压器依旧会消耗一定电能。当负载率处于 30%‑70% 区间，整机可以发挥蕞优转换效率；长期处于 20% 以下轻载状态，转换效率会明显下滑，自身损耗占比显著抬升，形成 “大马拉小车” 的隐形能耗浪费。很多工程人员出于安全考量，习惯选用远大于实际负载的大功率逆变电源，认为余量越大越稳妥。但站点常年轻载运行，变压器持续产生铁磁损耗，日积月累，电费成本居高不下，同时无效发热加剧设备老化。能华机电电源通信逆变电源产品，针对通信站点常见轻载工况优化电路设计，压低空载损耗，兼顾可靠性与能效，引导工程方摒弃一味放大功率的选型惯性。</span>
@@ -131,7 +133,7 @@
   <div class="bottom"><span>© 2026 济南能华机电设备有限公司 · nbq.nhpwr.com</span><span>济南市高新区联合财富广场1号楼1506</span></div>
 </div></footer>
 <div class="float-cs">
-  <div class="cs-panel" id="csPanel">
+  <div class="cs-panel off" id="csPanel">
     <button class="cs-close" id="csClose" aria-label="close">✕</button>
     <div class="cs-head"><b>扫码加微信</b><span>18766446695</span></div>
     <div class="cs-body"><div class="qr"><img src="/assets/wechat-qr.jpg" alt="WeChat QR"></div>
@@ -146,6 +148,7 @@
 </div>
 <script>
 (function(){var b=document.getElementById('csBtn'),p=document.getElementById('csPanel'),c=document.getElementById('csClose');
+if(p&&window.matchMedia&&window.matchMedia('(min-width:1081px)').matches){p.classList.remove('off')}
 b&&b.addEventListener('click',function(){p.classList.toggle('off')});c&&c.addEventListener('click',function(){p.classList.add('off')});
 var burger=document.getElementById('mnav'),close=document.getElementById('mnavClose');
 document.querySelectorAll('.burger').forEach(function(x){x.addEventListener('click',function(){burger.classList.add('on')})});

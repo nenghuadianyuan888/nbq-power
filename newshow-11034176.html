@@ -39,6 +39,7 @@
     <li><a href="/about.html" >关于我们</a></li>
     <li><a href="/contact.html" >联系我们</a></li>
   </ul>
+  <button class="burger" id="burgerBtn" aria-label="menu"><span></span><span></span><span></span></button>
   <div class="hd-cta">
     <a class="lang-sw" href="https://nbq.nhpwr.com/en/" style="margin-right:12px;font-size:13px;font-weight:600;color:#5b6b7c;border:1px solid #d7e0ea;border-radius:16px;padding:4px 10px;white-space:nowrap">EN</a>
     <div class="hd-tel"><span>服务热线</span><b>0531-68684888</b></div>
@@ -48,6 +49,7 @@
 <div class="mnav" id="mnav">
   <div class="mnav-h"><b>能华机电</b><button id="mnavClose" aria-label="close">✕</button></div>
   <a href="/">首页</a><a href="/products.html">产品中心</a>
+  <a class="sub" href="/products.html#cat-comm">通信电源</a><a class="sub" href="/products.html#cat-inv">逆变器</a><a class="sub" href="/products.html#cat-conv">直流变换器</a><a class="sub" href="/products.html#cat-ups">UPS/EPS 电源系统</a><a class="sub" href="/products.html#cat-custom">定制电源</a>
   <a href="/news.html">资讯中心</a><a href="/about.html">关于我们</a>
   <a href="/contact.html">联系我们</a>
   <div class="mnav-tel">0531-68684888<br>18766446695</div>
@@ -64,7 +66,7 @@
 <span style="font-size:14px;">在数字新基建高速推进的时代，稳定可靠的直流供电是所有网络设备持续运转的底层根基，而-48V直流供电体系，经过数十年行业验证，已经成为全球通信领域公认的标准供电架构。区别于普通开关电源，专业48V通信电源具备宽压输入、智能监控、N+1冗余、热插拔、完善防雷与多级保护、配套蓄电池管理等特性，可以在高温、低温、潮湿、无人值守等复杂工况长期稳定运行，这也是它能够横跨多个行业、持续放量的核心原因。从宏基站、微站、机房到电力专网、工业自动化，48V通信电源的价值不断释放，其中应用蕞广泛的三大领域，分别是5G移动通信网络、数据中心与边缘计算、工业及电力通信专网。</span>
 </p>
 <p style="text-align:center;text-indent:2em;">
-<img align="" alt="48V通信电源应用广泛的三大领域，能华机电电源赋能新型基础设施建设" height="500" src="/images/0266d64a1814.jpg" title="48V通信电源应用广泛的三大领域，能华机电电源赋能新型基础设施建设" width="500"/>
+<img align="" alt="48V通信电源应用广泛的三大领域，能华机电电源赋能新型基础设施建设" src="/images/0266d64a1814.jpg" title="48V通信电源应用广泛的三大领域，能华机电电源赋能新型基础设施建设"/>
 </p>
 <p style="text-indent:2em;">
 <span style="font-size:14px;">第一大核心领域：5G移动通信网络，是<span style="font-size:18px;">48V通信电源</span>蕞基础、需求量蕞大的应用场景。随着5G宏站、分布式微基站、室分系统、RRU/AAU远端射频单元大规模部署，通信站点从传统机房走向铁塔、抱杆、灯杆、弱电井、地下隧道等各类室外、半室外环境，对电源的耐候性、小型化、安装灵活性提出更高要求。传统集中式机房电源已经无法满足分散化建站需求，室外交转直48V电源、嵌入式机架电源、壁挂式一体化电源成为主流选型。能华机电电源针对通信运营商、铁塔公司、通信工程集成商需求，研发生产室外分布式48V交转直电源模块、嵌入式通信电源系统，适配移动、联通、电信通信规范，可直接为光纤直放站、无线AP、远端射频单元、传输设备提供稳定-48V直流供电，同时配套蓄电池组，在市电中断时无缝切换，保障信号不中断。在城乡5G补点、山区基站、隧道覆盖等工程中，能华机电48V通信电源凭借-40℃~65℃宽温运行、高功率密度、智能网管监控能力，解决了野外站点供电难、运维难的痛点，大量应用在各类通信新建与改造项目当中。</span>
@@ -131,7 +133,7 @@
   <div class="bottom"><span>© 2026 济南能华机电设备有限公司 · nbq.nhpwr.com</span><span>济南市高新区联合财富广场1号楼1506</span></div>
 </div></footer>
 <div class="float-cs">
-  <div class="cs-panel" id="csPanel">
+  <div class="cs-panel off" id="csPanel">
     <button class="cs-close" id="csClose" aria-label="close">✕</button>
     <div class="cs-head"><b>扫码加微信</b><span>18766446695</span></div>
     <div class="cs-body"><div class="qr"><img src="/assets/wechat-qr.jpg" alt="WeChat QR"></div>
@@ -146,6 +148,7 @@
 </div>
 <script>
 (function(){var b=document.getElementById('csBtn'),p=document.getElementById('csPanel'),c=document.getElementById('csClose');
+if(p&&window.matchMedia&&window.matchMedia('(min-width:1081px)').matches){p.classList.remove('off')}
 b&&b.addEventListener('click',function(){p.classList.toggle('off')});c&&c.addEventListener('click',function(){p.classList.add('off')});
 var burger=document.getElementById('mnav'),close=document.getElementById('mnavClose');
 document.querySelectorAll('.burger').forEach(function(x){x.addEventListener('click',function(){burger.classList.add('on')})});

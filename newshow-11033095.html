@@ -39,6 +39,7 @@
     <li><a href="/about.html" >关于我们</a></li>
     <li><a href="/contact.html" >联系我们</a></li>
   </ul>
+  <button class="burger" id="burgerBtn" aria-label="menu"><span></span><span></span><span></span></button>
   <div class="hd-cta">
     <a class="lang-sw" href="https://nbq.nhpwr.com/en/" style="margin-right:12px;font-size:13px;font-weight:600;color:#5b6b7c;border:1px solid #d7e0ea;border-radius:16px;padding:4px 10px;white-space:nowrap">EN</a>
     <div class="hd-tel"><span>服务热线</span><b>0531-68684888</b></div>
@@ -48,6 +49,7 @@
 <div class="mnav" id="mnav">
   <div class="mnav-h"><b>能华机电</b><button id="mnavClose" aria-label="close">✕</button></div>
   <a href="/">首页</a><a href="/products.html">产品中心</a>
+  <a class="sub" href="/products.html#cat-comm">通信电源</a><a class="sub" href="/products.html#cat-inv">逆变器</a><a class="sub" href="/products.html#cat-conv">直流变换器</a><a class="sub" href="/products.html#cat-ups">UPS/EPS 电源系统</a><a class="sub" href="/products.html#cat-custom">定制电源</a>
   <a href="/news.html">资讯中心</a><a href="/about.html">关于我们</a>
   <a href="/contact.html">联系我们</a>
   <div class="mnav-tel">0531-68684888<br>18766446695</div>
@@ -64,7 +66,7 @@
 <span style="font-size:14px;">随着通信网络密度持续提升，通信电源机柜功率不断走高，柜内整流模块、蓄电池、功率器件在满负载运行下持续释放热量。一旦散热链路失效，柜内局部热点聚集，电解电容加速老化、蓄电池寿命大幅缩短，严重时触发电源过热保护、整机停机，造成基站断网、业务中断。很多通信电源故障溯源后发现，根源并非主模块质量缺陷，而是风扇配套零配件老化、缺失或选型不当。能华机电电源深耕通信电源、逆变电源与一体化通信机柜研发制造，服务运营商、政企专网、工业通信项目，在现场运维案例中印证：风扇零配件虽属于小件，却是整套通信电源热管理体系中不可替代的一环。</span>
 </p>
 <p style="text-align:center;text-indent:2em;">
-<img align="" alt="通信电源柜厂家科普：通信电源机柜风扇零配件，是供电系统热稳定的关键" height="500" src="/images/d6d901ec60bb.jpg" title="通信电源柜厂家科普：通信电源机柜风扇零配件，是供电系统热稳定的关键" width="500"/>
+<img align="" alt="通信电源柜厂家科普：通信电源机柜风扇零配件，是供电系统热稳定的关键" src="/images/d6d901ec60bb.jpg" title="通信电源柜厂家科普：通信电源机柜风扇零配件，是供电系统热稳定的关键"/>
 </p>
 <p style="text-indent:2em;">
 <span style="font-size:14px;">一套完整的通信电源机柜风扇散热组件，包含轴流风扇本体、风扇托盘、防尘过滤网、减震胶圈、温控传感器、PWM调速端子、故障告警信号线、安全防护格栅等零配件，每一类配件分工明确，协同构建稳定可控的强制对流风道，保障48V通信电源系统在无人值守工况下长期稳定运行。</span>
@@ -155,7 +157,7 @@
   <div class="bottom"><span>© 2026 济南能华机电设备有限公司 · nbq.nhpwr.com</span><span>济南市高新区联合财富广场1号楼1506</span></div>
 </div></footer>
 <div class="float-cs">
-  <div class="cs-panel" id="csPanel">
+  <div class="cs-panel off" id="csPanel">
     <button class="cs-close" id="csClose" aria-label="close">✕</button>
     <div class="cs-head"><b>扫码加微信</b><span>18766446695</span></div>
     <div class="cs-body"><div class="qr"><img src="/assets/wechat-qr.jpg" alt="WeChat QR"></div>
@@ -170,6 +172,7 @@
 </div>
 <script>
 (function(){var b=document.getElementById('csBtn'),p=document.getElementById('csPanel'),c=document.getElementById('csClose');
+if(p&&window.matchMedia&&window.matchMedia('(min-width:1081px)').matches){p.classList.remove('off')}
 b&&b.addEventListener('click',function(){p.classList.toggle('off')});c&&c.addEventListener('click',function(){p.classList.add('off')});
 var burger=document.getElementById('mnav'),close=document.getElementById('mnavClose');
 document.querySelectorAll('.burger').forEach(function(x){x.addEventListener('click',function(){burger.classList.add('on')})});

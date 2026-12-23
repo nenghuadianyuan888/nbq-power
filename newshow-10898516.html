@@ -39,6 +39,7 @@
     <li><a href="/about.html" >关于我们</a></li>
     <li><a href="/contact.html" >联系我们</a></li>
   </ul>
+  <button class="burger" id="burgerBtn" aria-label="menu"><span></span><span></span><span></span></button>
   <div class="hd-cta">
     <a class="lang-sw" href="https://nbq.nhpwr.com/en/" style="margin-right:12px;font-size:13px;font-weight:600;color:#5b6b7c;border:1px solid #d7e0ea;border-radius:16px;padding:4px 10px;white-space:nowrap">EN</a>
     <div class="hd-tel"><span>服务热线</span><b>0531-68684888</b></div>
@@ -48,6 +49,7 @@
 <div class="mnav" id="mnav">
   <div class="mnav-h"><b>能华机电</b><button id="mnavClose" aria-label="close">✕</button></div>
   <a href="/">首页</a><a href="/products.html">产品中心</a>
+  <a class="sub" href="/products.html#cat-comm">通信电源</a><a class="sub" href="/products.html#cat-inv">逆变器</a><a class="sub" href="/products.html#cat-conv">直流变换器</a><a class="sub" href="/products.html#cat-ups">UPS/EPS 电源系统</a><a class="sub" href="/products.html#cat-custom">定制电源</a>
   <a href="/news.html">资讯中心</a><a href="/about.html">关于我们</a>
   <a href="/contact.html">联系我们</a>
   <div class="mnav-tel">0531-68684888<br>18766446695</div>
@@ -64,7 +66,7 @@
 <span style="font-size:14px;"><span style="font-size:18px;">通信电源柜</span>是5G基站、数据中心、机房基建的核心心脏，承担着稳压供电、电力调度、安全防护的关键职能，其稳定性直接决定通信网络的运行质量。通信行业全天候不间断运行的特性，注定电源设备零容错、低故障、长寿命的硬性要求。当下国内电源设备市场鱼龙混杂，大量厂商以低价抢占市场，产品存在能效虚标、做工粗糙、防护不足、工况适配差等诸多问题，投入使用后频繁出现断电、发热、故障停机等隐患，不仅拉高运维成本，更会造成通信中断、数据丢失等重大工程事故。因此，工程项目选型的核心从来不是低价择优，而是甄选技术过硬、品控严苛、服务完善的可靠供应商。深耕通信电源领域多年的能华机电电源，以技术创新为核心、以精工品质为根基、以长效服务为支撑，诠释了可靠通信电源柜供应商的行业标准，为各类通信基建项目保驾护航。</span>
 </p>
 <p style="text-align:center;text-indent:2em;">
-<img align="" alt="哪家供应商提供可靠通信电源柜？" height="500" src="/images/6aafe0f35d94.jpg" title="哪家供应商提供可靠通信电源柜？" width="500"/>
+<img align="" alt="哪家供应商提供可靠通信电源柜？" src="/images/6aafe0f35d94.jpg" title="哪家供应商提供可靠通信电源柜？"/>
 </p>
 <p style="text-indent:2em;">
 <span style="font-size:14px;">严苛品控与扎实工艺，是可靠供应商的立身之本，筑牢设备稳定运行根基。通信电源柜的可靠性，始于生产源头的选材与工艺，优质设备从来不是后期修补而来，而是精工制造而成。劣质供应商为压缩生产成本，普遍存在选材偷工、工艺简化、检测缺失等问题，采用杂牌元器件、单薄柜体、劣质密封材料，生产过程无标准化流程管控，出厂无完整老化测试，产品自带故障隐患，无法适配长期不间断运行工况。真正可靠的供应商，必然坚守全流程品控体系，从源头杜绝产品缺陷。能华机电电源始终秉持“品质为先”的生产理念，建立标准化、规范化的生产管控体系，严选品牌核心元器件与加厚优质柜体材质，杜绝一切劣质原辅材料进场。在生产环节，依托自动化生产设备与成熟装配工艺，规范每一道焊接、接线、组装工序，规避虚焊、接触不良、结构松动等工艺问题；在质检环节，严格执行满载老化测试、高低温测试、防水防尘测试、电压波动测试等多重检测流程，所有产品出厂100%核验性能，确保每一台通信电源柜都具备稳压精准、散热高效、结构稳固、耐候性强的核心特质，从生产端保障设备长效稳定运行。</span>
@@ -131,7 +133,7 @@
   <div class="bottom"><span>© 2026 济南能华机电设备有限公司 · nbq.nhpwr.com</span><span>济南市高新区联合财富广场1号楼1506</span></div>
 </div></footer>
 <div class="float-cs">
-  <div class="cs-panel" id="csPanel">
+  <div class="cs-panel off" id="csPanel">
     <button class="cs-close" id="csClose" aria-label="close">✕</button>
     <div class="cs-head"><b>扫码加微信</b><span>18766446695</span></div>
     <div class="cs-body"><div class="qr"><img src="/assets/wechat-qr.jpg" alt="WeChat QR"></div>
@@ -146,6 +148,7 @@
 </div>
 <script>
 (function(){var b=document.getElementById('csBtn'),p=document.getElementById('csPanel'),c=document.getElementById('csClose');
+if(p&&window.matchMedia&&window.matchMedia('(min-width:1081px)').matches){p.classList.remove('off')}
 b&&b.addEventListener('click',function(){p.classList.toggle('off')});c&&c.addEventListener('click',function(){p.classList.add('off')});
 var burger=document.getElementById('mnav'),close=document.getElementById('mnavClose');
 document.querySelectorAll('.burger').forEach(function(x){x.addEventListener('click',function(){burger.classList.add('on')})});

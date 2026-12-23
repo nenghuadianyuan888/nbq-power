@@ -39,6 +39,7 @@
     <li><a href="/about.html" >关于我们</a></li>
     <li><a href="/contact.html" >联系我们</a></li>
   </ul>
+  <button class="burger" id="burgerBtn" aria-label="menu"><span></span><span></span><span></span></button>
   <div class="hd-cta">
     <a class="lang-sw" href="https://nbq.nhpwr.com/en/" style="margin-right:12px;font-size:13px;font-weight:600;color:#5b6b7c;border:1px solid #d7e0ea;border-radius:16px;padding:4px 10px;white-space:nowrap">EN</a>
     <div class="hd-tel"><span>服务热线</span><b>0531-68684888</b></div>
@@ -48,6 +49,7 @@
 <div class="mnav" id="mnav">
   <div class="mnav-h"><b>能华机电</b><button id="mnavClose" aria-label="close">✕</button></div>
   <a href="/">首页</a><a href="/products.html">产品中心</a>
+  <a class="sub" href="/products.html#cat-comm">通信电源</a><a class="sub" href="/products.html#cat-inv">逆变器</a><a class="sub" href="/products.html#cat-conv">直流变换器</a><a class="sub" href="/products.html#cat-ups">UPS/EPS 电源系统</a><a class="sub" href="/products.html#cat-custom">定制电源</a>
   <a href="/news.html">资讯中心</a><a href="/about.html">关于我们</a>
   <a href="/contact.html">联系我们</a>
   <div class="mnav-tel">0531-68684888<br>18766446695</div>
@@ -64,7 +66,7 @@
 <span style="font-size:14px;">在5G基站、通信机房、传输接入网等基础设施中，-<span style="font-size:14px;">48V直流通信电源</span>是保障通信网络不间断运行的核心底层设备。很多工程现场的故障、调试争议，根源都来自对两个参数的混淆：输入侧的工频使用频率，和输出侧的直流工作电压。二者分属不同电域，定义、约束逻辑完全不同，极易形成认知分歧。济南能华机电设备有限公司深耕通信电源研发制造多年，在大量基站、机房项目落地过程中，持续面对由频率、电压参数混淆引发的选型、运维难题，也在实践中探索出化解二者分歧的技术路径。</span>
 </p>
 <p style="text-align:center;text-indent:2em;">
-<img align="" alt="48v通信电源使用頻率和工作电压中间分歧" height="375" src="/images/9a108f9d45c6.jpg" title="48v通信电源使用頻率和工作电压中间分歧" width="500"/>
+<img align="" alt="48v通信电源使用頻率和工作电压中间分歧" src="/images/9a108f9d45c6.jpg" title="48v通信电源使用頻率和工作电压中间分歧"/>
 </p>
 <p style="text-indent:2em;">
 <span style="font-size:14px;"><span style="font-size:18px;">48V通信电源</span>本质是高频开关整流系统，交流市电作为输入能源，额定工频为50Hz，设备允许的输入频率范围一般为45Hz～66Hz。这个使用频率，描述的是前端交流电网的交变周期，属于电源输入端的电网特性参数。而**工作电压**指整流模块输出的直流母线电压，标称值-48V，实际运行区间为40V～57V，浮充状态通常维持在53.5V左右，属于输出侧直流负载供电参数。从原理上看，频率是交流电的时间变化特征，直流本身不存在频率概念。这是二者最根本的分歧点：交流输入有频率，直流输出无频率；频率影响整流模块的电网适配能力，直流电压决定蓄电池充放电状态与后端通信设备能否正常工作。在工程沟通中，不少用户会简单将二者绑定，误认为频率波动会直接等同直流电压漂移，这是最常见的认知误区。</span>
@@ -125,7 +127,7 @@
   <div class="bottom"><span>© 2026 济南能华机电设备有限公司 · nbq.nhpwr.com</span><span>济南市高新区联合财富广场1号楼1506</span></div>
 </div></footer>
 <div class="float-cs">
-  <div class="cs-panel" id="csPanel">
+  <div class="cs-panel off" id="csPanel">
     <button class="cs-close" id="csClose" aria-label="close">✕</button>
     <div class="cs-head"><b>扫码加微信</b><span>18766446695</span></div>
     <div class="cs-body"><div class="qr"><img src="/assets/wechat-qr.jpg" alt="WeChat QR"></div>
@@ -140,6 +142,7 @@
 </div>
 <script>
 (function(){var b=document.getElementById('csBtn'),p=document.getElementById('csPanel'),c=document.getElementById('csClose');
+if(p&&window.matchMedia&&window.matchMedia('(min-width:1081px)').matches){p.classList.remove('off')}
 b&&b.addEventListener('click',function(){p.classList.toggle('off')});c&&c.addEventListener('click',function(){p.classList.add('off')});
 var burger=document.getElementById('mnav'),close=document.getElementById('mnavClose');
 document.querySelectorAll('.burger').forEach(function(x){x.addEventListener('click',function(){burger.classList.add('on')})});

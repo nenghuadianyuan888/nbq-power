@@ -39,6 +39,7 @@
     <li><a href="/about.html" >关于我们</a></li>
     <li><a href="/contact.html" >联系我们</a></li>
   </ul>
+  <button class="burger" id="burgerBtn" aria-label="menu"><span></span><span></span><span></span></button>
   <div class="hd-cta">
     <a class="lang-sw" href="https://nbq.nhpwr.com/en/" style="margin-right:12px;font-size:13px;font-weight:600;color:#5b6b7c;border:1px solid #d7e0ea;border-radius:16px;padding:4px 10px;white-space:nowrap">EN</a>
     <div class="hd-tel"><span>服务热线</span><b>0531-68684888</b></div>
@@ -48,6 +49,7 @@
 <div class="mnav" id="mnav">
   <div class="mnav-h"><b>能华机电</b><button id="mnavClose" aria-label="close">✕</button></div>
   <a href="/">首页</a><a href="/products.html">产品中心</a>
+  <a class="sub" href="/products.html#cat-comm">通信电源</a><a class="sub" href="/products.html#cat-inv">逆变器</a><a class="sub" href="/products.html#cat-conv">直流变换器</a><a class="sub" href="/products.html#cat-ups">UPS/EPS 电源系统</a><a class="sub" href="/products.html#cat-custom">定制电源</a>
   <a href="/news.html">资讯中心</a><a href="/about.html">关于我们</a>
   <a href="/contact.html">联系我们</a>
   <div class="mnav-tel">0531-68684888<br>18766446695</div>
@@ -64,7 +66,7 @@
 <span style="font-size:14px;">在户外照明、工控设备、安防监控、新能源配套等诸多领域，<span style="font-size:18px;">48V逆变电源</span>是保障设备正常启停、稳定运行的核心动力枢纽。它承担着电压转换、电力稳压、动力输出的关键职能，电源功率的充足与否，直接决定整套设备系统的运行状态与使用寿命。当下行业中，部分采购与施工方为压缩成本，盲目选配小功率、虚标功率的48V逆变电源，忽视设备实际负载需求，蕞终引发一系列设备故障与安全问题。事实证明，48V逆变电源功率不足，绝非简单的供电偏弱问题，而是会引发连锁式设备损耗、故障停机、安全隐患的核心症结。深耕电源研发生产领域的能华机电电源，始终坚持功率实标、足料足配，杜绝虚标减配、功率缩水，以足额稳定的电源品质，从源头规避功率不足带来的各类行业痛点。</span>
 </p>
 <p style="text-align:center;text-indent:2em;">
-<img align="" alt="48V逆变电源功率不足会导致什么后果" height="267" src="/images/9f77f2728251.jpg" title="48V逆变电源功率不足会导致什么后果" width="500"/>
+<img align="" alt="48V逆变电源功率不足会导致什么后果" src="/images/9f77f2728251.jpg" title="48V逆变电源功率不足会导致什么后果"/>
 </p>
 <p style="text-indent:2em;">
 <span style="font-size:14px;">48V逆变电源功率不足，首要后果便是设备带载乏力，导致整套系统运行失常、功能瘫痪。任何电气设备的启动与运行，都需要电源提供匹配的额定功率支撑，尤其是LED照明、工控电机、监控设备等负载，启动瞬间会产生瞬时峰值功率，对电源输出能力有着严苛要求。当逆变电源功率储备不足时，无法承载设备正常启动负荷，会直接出现设备启动困难、反复启停、带载无力等现象。以户外照明系统为例，功率不足的48V逆变电源无法稳定带动灯具满负荷工作，会出现灯光频闪、亮度衰减、明暗交替等问题，彻底破坏照明效果；在工控设备场景中，功率缺失会导致设备转速不稳、运行卡顿、程序中断，直接影响生产施工进度。许多工程设备频繁停机、功能失效的根源，并非设备本体故障，而是逆变电源功率配置不足，动力输出无法匹配负载需求。能华机电电源始终坚持按需匹配、足额功率输出，精准适配48V全系应用场景，保障设备启动顺畅、运行稳定，彻底杜绝带载乏力问题。</span>
@@ -131,7 +133,7 @@
   <div class="bottom"><span>© 2026 济南能华机电设备有限公司 · nbq.nhpwr.com</span><span>济南市高新区联合财富广场1号楼1506</span></div>
 </div></footer>
 <div class="float-cs">
-  <div class="cs-panel" id="csPanel">
+  <div class="cs-panel off" id="csPanel">
     <button class="cs-close" id="csClose" aria-label="close">✕</button>
     <div class="cs-head"><b>扫码加微信</b><span>18766446695</span></div>
     <div class="cs-body"><div class="qr"><img src="/assets/wechat-qr.jpg" alt="WeChat QR"></div>
@@ -146,6 +148,7 @@
 </div>
 <script>
 (function(){var b=document.getElementById('csBtn'),p=document.getElementById('csPanel'),c=document.getElementById('csClose');
+if(p&&window.matchMedia&&window.matchMedia('(min-width:1081px)').matches){p.classList.remove('off')}
 b&&b.addEventListener('click',function(){p.classList.toggle('off')});c&&c.addEventListener('click',function(){p.classList.add('off')});
 var burger=document.getElementById('mnav'),close=document.getElementById('mnavClose');
 document.querySelectorAll('.burger').forEach(function(x){x.addEventListener('click',function(){burger.classList.add('on')})});

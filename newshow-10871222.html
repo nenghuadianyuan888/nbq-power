@@ -39,6 +39,7 @@
     <li><a href="/about.html" >关于我们</a></li>
     <li><a href="/contact.html" >联系我们</a></li>
   </ul>
+  <button class="burger" id="burgerBtn" aria-label="menu"><span></span><span></span><span></span></button>
   <div class="hd-cta">
     <a class="lang-sw" href="https://nbq.nhpwr.com/en/" style="margin-right:12px;font-size:13px;font-weight:600;color:#5b6b7c;border:1px solid #d7e0ea;border-radius:16px;padding:4px 10px;white-space:nowrap">EN</a>
     <div class="hd-tel"><span>服务热线</span><b>0531-68684888</b></div>
@@ -48,6 +49,7 @@
 <div class="mnav" id="mnav">
   <div class="mnav-h"><b>能华机电</b><button id="mnavClose" aria-label="close">✕</button></div>
   <a href="/">首页</a><a href="/products.html">产品中心</a>
+  <a class="sub" href="/products.html#cat-comm">通信电源</a><a class="sub" href="/products.html#cat-inv">逆变器</a><a class="sub" href="/products.html#cat-conv">直流变换器</a><a class="sub" href="/products.html#cat-ups">UPS/EPS 电源系统</a><a class="sub" href="/products.html#cat-custom">定制电源</a>
   <a href="/news.html">资讯中心</a><a href="/about.html">关于我们</a>
   <a href="/contact.html">联系我们</a>
   <div class="mnav-tel">0531-68684888<br>18766446695</div>
@@ -64,7 +66,7 @@
 <span style="font-size:14px;">数字化时代飞速迭代，数据中心已然成为数字经济的核心基础设施，承载着云计算、大数据、网络通信、云端存储等核心业务，是各行各业数字化运转的“数字心脏”。数据中心设备密集、业务全天候不间断运行，对供电系统的稳定性、安全性、持续性有着近乎严苛的标准，供电的细微波动、瞬时中断，都可能引发数据丢失、设备宕机、网络瘫痪，造成难以估量的经济损失。在众多供电体系中，<span style="font-size:18px;">48V通信电源系统</span>凭借安全低压、稳压精准、运行稳定、适配性强、续航可靠的核心优势，成为数据中心基础供电的核心标配系统，是保障数据中心长效平稳运行的关键基石。深耕电力五金配套加工领域的能华机电电源深知，电源系统的稳定依托优质硬件配套支撑，始终以精工五金配件为48V通信电源系统保驾护航，筑牢数据中心供电安全防线。</span>
 </p>
 <p style="text-align:center;text-indent:2em;">
-<img align="" alt="48v通信电源系统对数据中心的重要性" height="500" src="/images/94aadc8435ca.jpg" title="48v通信电源系统对数据中心的重要性" width="500"/>
+<img align="" alt="48v通信电源系统对数据中心的重要性" src="/images/94aadc8435ca.jpg" title="48v通信电源系统对数据中心的重要性"/>
 </p>
 <p style="text-indent:2em;">
 <span style="font-size:14px;">48V通信电源系统是数据中心持续运行的动力根基，构筑起不间断供电的核心屏障。数据中心核心设备多为通信传输、服务器、交换机等精密弱电设备，对供电电压、电流的稳定性要求极高，无法承受高压波动与瞬时断电冲击。48V直流通信电源系统采用低压直流供电模式，摒弃交流电波动大、干扰强的弊端，能够持续输出平稳纯净的电压，适配数据中心各类精密设备的运行需求，从根源上避免电压不稳引发的设备频闪、重启、数据紊乱等问题。同时，该系统搭配蓄电池组形成一体化备用供电体系，在市电中断、电网波动等突发状况下，可实现无缝切换、不间断供电，保障核心设备持续运转，为数据备份、系统关停、故障检修争取宝贵时间，彻底杜绝突发断电带来的运营事故。可以说，48V通信电源系统的稳定输出，是数据中心全年无休、平稳运转的前置保障，没有可靠的48V供电体系，数据中心的数字化运营便无从谈起。</span>
@@ -119,7 +121,7 @@
   <div class="bottom"><span>© 2026 济南能华机电设备有限公司 · nbq.nhpwr.com</span><span>济南市高新区联合财富广场1号楼1506</span></div>
 </div></footer>
 <div class="float-cs">
-  <div class="cs-panel" id="csPanel">
+  <div class="cs-panel off" id="csPanel">
     <button class="cs-close" id="csClose" aria-label="close">✕</button>
     <div class="cs-head"><b>扫码加微信</b><span>18766446695</span></div>
     <div class="cs-body"><div class="qr"><img src="/assets/wechat-qr.jpg" alt="WeChat QR"></div>
@@ -134,6 +136,7 @@
 </div>
 <script>
 (function(){var b=document.getElementById('csBtn'),p=document.getElementById('csPanel'),c=document.getElementById('csClose');
+if(p&&window.matchMedia&&window.matchMedia('(min-width:1081px)').matches){p.classList.remove('off')}
 b&&b.addEventListener('click',function(){p.classList.toggle('off')});c&&c.addEventListener('click',function(){p.classList.add('off')});
 var burger=document.getElementById('mnav'),close=document.getElementById('mnavClose');
 document.querySelectorAll('.burger').forEach(function(x){x.addEventListener('click',function(){burger.classList.add('on')})});

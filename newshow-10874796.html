@@ -39,6 +39,7 @@
     <li><a href="/about.html" >关于我们</a></li>
     <li><a href="/contact.html" >联系我们</a></li>
   </ul>
+  <button class="burger" id="burgerBtn" aria-label="menu"><span></span><span></span><span></span></button>
   <div class="hd-cta">
     <a class="lang-sw" href="https://nbq.nhpwr.com/en/" style="margin-right:12px;font-size:13px;font-weight:600;color:#5b6b7c;border:1px solid #d7e0ea;border-radius:16px;padding:4px 10px;white-space:nowrap">EN</a>
     <div class="hd-tel"><span>服务热线</span><b>0531-68684888</b></div>
@@ -48,6 +49,7 @@
 <div class="mnav" id="mnav">
   <div class="mnav-h"><b>能华机电</b><button id="mnavClose" aria-label="close">✕</button></div>
   <a href="/">首页</a><a href="/products.html">产品中心</a>
+  <a class="sub" href="/products.html#cat-comm">通信电源</a><a class="sub" href="/products.html#cat-inv">逆变器</a><a class="sub" href="/products.html#cat-conv">直流变换器</a><a class="sub" href="/products.html#cat-ups">UPS/EPS 电源系统</a><a class="sub" href="/products.html#cat-custom">定制电源</a>
   <a href="/news.html">资讯中心</a><a href="/about.html">关于我们</a>
   <a href="/contact.html">联系我们</a>
   <div class="mnav-tel">0531-68684888<br>18766446695</div>
@@ -64,7 +66,7 @@
 <span style="font-size:14px;"><span style="font-size:18px;">逆变电源</span>作为电力转换、设备稳压、能源调度的核心电力设备，广泛应用于工业生产、新能源配套、安防通讯、户外供电等诸多领域，其运行稳定性直接关系整套电力系统的安全与效率。在设备运维与故障检修过程中，逆变电源故障类型繁杂，线路老化、元件损耗、参数失衡、负载异常、环境干扰等问题，往往呈现出相似的故障表象，仅凭经验判断、仪器单点检测极易出现误判、漏判，拖延检修进度、增加运维成本。相较于复杂的电路拆解、繁琐的参数测算，比较尝试法是逆变电源生产、运维、检修中蕞高效、蕞实用的故障溯源手段之一。作为深耕逆变电源研发生产与售后运维的专注企业，能华机电电源立足大量设备实测与故障检修案例，深刻印证：比较尝试法以直观比对、变量试错、实证溯源为核心，能够快速剥离干扰因素、锁定故障根源，是适配逆变电源复杂故障排查的科学路径，更是行业提质增效的核心实操方法。</span>
 </p>
 <p style="text-align:center;text-indent:2em;">
-<img align="" alt="逆变电源生产厂家查寻逆变电源故障源流的实用办法：相比较尝试" height="500" src="/images/a731ccdb832d.jpg" title="逆变电源生产厂家查寻逆变电源故障源流的实用办法：相比较尝试" width="500"/>
+<img align="" alt="逆变电源生产厂家查寻逆变电源故障源流的实用办法：相比较尝试" src="/images/a731ccdb832d.jpg" title="逆变电源生产厂家查寻逆变电源故障源流的实用办法：相比较尝试"/>
 </p>
 <p style="text-indent:2em;">
 <span style="font-size:14px;">比较尝试法的核心价值，在于打破单一检测的局限性，以对照思维快速甄别假性故障与真实病灶。逆变电源故障往往存在“表象同质化、根源差异化”的特点，无输出电压、波形失真、设备过载、频繁跳闸、高温告警等常见故障，成因包罗万象。以设备无输出故障为例，既可能是直流输入电压异常、接线虚接、保险管熔断等外部线路问题，也可能是IGBT功率器件损坏、控制芯片失效、PWM信号失真等内部电路故障，单纯依靠仪器数值检测，难以快速区分故障层级。而比较尝试法通过变量替换、同源比对、分区试测的逻辑，可快速剥离无关变量：将故障设备接入正常电源输入进行试机，比对原有供电环境与新环境的运行状态，即可排查输入电源故障；将疑似故障模块替换为完好配件，比对设备运行差异，便能精准锁定故障元件。能华机电电源在设备出厂检测与售后检修中，始终将比较尝试法作为基础排查手段，有效规避单一检测的片面性，快速区分环境故障、线路故障、元件故障与程序故障，大幅提升故障溯源准确率。</span>
@@ -119,7 +121,7 @@
   <div class="bottom"><span>© 2026 济南能华机电设备有限公司 · nbq.nhpwr.com</span><span>济南市高新区联合财富广场1号楼1506</span></div>
 </div></footer>
 <div class="float-cs">
-  <div class="cs-panel" id="csPanel">
+  <div class="cs-panel off" id="csPanel">
     <button class="cs-close" id="csClose" aria-label="close">✕</button>
     <div class="cs-head"><b>扫码加微信</b><span>18766446695</span></div>
     <div class="cs-body"><div class="qr"><img src="/assets/wechat-qr.jpg" alt="WeChat QR"></div>
@@ -134,6 +136,7 @@
 </div>
 <script>
 (function(){var b=document.getElementById('csBtn'),p=document.getElementById('csPanel'),c=document.getElementById('csClose');
+if(p&&window.matchMedia&&window.matchMedia('(min-width:1081px)').matches){p.classList.remove('off')}
 b&&b.addEventListener('click',function(){p.classList.toggle('off')});c&&c.addEventListener('click',function(){p.classList.add('off')});
 var burger=document.getElementById('mnav'),close=document.getElementById('mnavClose');
 document.querySelectorAll('.burger').forEach(function(x){x.addEventListener('click',function(){burger.classList.add('on')})});

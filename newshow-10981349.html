@@ -39,6 +39,7 @@
     <li><a href="/about.html" >关于我们</a></li>
     <li><a href="/contact.html" >联系我们</a></li>
   </ul>
+  <button class="burger" id="burgerBtn" aria-label="menu"><span></span><span></span><span></span></button>
   <div class="hd-cta">
     <a class="lang-sw" href="https://nbq.nhpwr.com/en/" style="margin-right:12px;font-size:13px;font-weight:600;color:#5b6b7c;border:1px solid #d7e0ea;border-radius:16px;padding:4px 10px;white-space:nowrap">EN</a>
     <div class="hd-tel"><span>服务热线</span><b>0531-68684888</b></div>
@@ -48,6 +49,7 @@
 <div class="mnav" id="mnav">
   <div class="mnav-h"><b>能华机电</b><button id="mnavClose" aria-label="close">✕</button></div>
   <a href="/">首页</a><a href="/products.html">产品中心</a>
+  <a class="sub" href="/products.html#cat-comm">通信电源</a><a class="sub" href="/products.html#cat-inv">逆变器</a><a class="sub" href="/products.html#cat-conv">直流变换器</a><a class="sub" href="/products.html#cat-ups">UPS/EPS 电源系统</a><a class="sub" href="/products.html#cat-custom">定制电源</a>
   <a href="/news.html">资讯中心</a><a href="/about.html">关于我们</a>
   <a href="/contact.html">联系我们</a>
   <div class="mnav-tel">0531-68684888<br>18766446695</div>
@@ -64,7 +66,7 @@
 <span style="font-size:14px;">通信行业持续向着高集成、高可靠、低能耗方向演进，供电系统作为通信设备的 “心脏”，其性能直接决定基站、机房等通信设施能否稳定运行。传统整流器曾经在通信供电领域发挥重要作用，但随着通信业务不断扩容，老旧产品效率偏低、体积笨重、调控能力弱等短板日益凸显。通信开关电源凭借高效节能、小型轻量化、智能可控等优势，逐步成为传统整流器的主流升级替代方案。能华机电电源深耕通信电源领域多年，见证了这场供电技术的迭代变革，以自研<span style="font-size:18px;">通信开关电源</span>产品，为各类通信站点提供稳定可靠的供电解决方案。</span>
 </p>
 <p style="text-align:center;text-indent:2em;">
-<img align="" alt="通信开关电源是传统整流器的升级替代产品" height="298" src="/images/3bcf4d2281b4.jpg" title="通信开关电源是传统整流器的升级替代产品" width="500"/>
+<img align="" alt="通信开关电源是传统整流器的升级替代产品" src="/images/3bcf4d2281b4.jpg" title="通信开关电源是传统整流器的升级替代产品"/>
 </p>
 <p style="text-indent:2em;">
 <span style="font-size:14px;">传统整流器多采用线性稳压原理，技术路线成熟，但固有缺陷难以克服。这类设备电能转换效率低，运行过程中产生大量热能，不仅造成能源浪费，还需要配套更强的散热设施；设备整体体积大、重量重，占用机房宝贵空间，搬运与安装不便。同时传统整流器稳压调节响应速度慢，输出调节精度有限，电网波动时容易出现电压偏移，对精密通信设备形成潜在威胁，而且缺少智能化监测与远程管理能力，故障只能依靠人工现场巡检排查，运维成本居高不下。在当下 5G 基站、边缘机房大规模部署的背景下，通信站点数量激增、站点环境复杂，传统整流器已经难以适配现代通信网络的发展需求，产品升级替换成为行业必然趋势。</span>
@@ -125,7 +127,7 @@
   <div class="bottom"><span>© 2026 济南能华机电设备有限公司 · nbq.nhpwr.com</span><span>济南市高新区联合财富广场1号楼1506</span></div>
 </div></footer>
 <div class="float-cs">
-  <div class="cs-panel" id="csPanel">
+  <div class="cs-panel off" id="csPanel">
     <button class="cs-close" id="csClose" aria-label="close">✕</button>
     <div class="cs-head"><b>扫码加微信</b><span>18766446695</span></div>
     <div class="cs-body"><div class="qr"><img src="/assets/wechat-qr.jpg" alt="WeChat QR"></div>
@@ -140,6 +142,7 @@
 </div>
 <script>
 (function(){var b=document.getElementById('csBtn'),p=document.getElementById('csPanel'),c=document.getElementById('csClose');
+if(p&&window.matchMedia&&window.matchMedia('(min-width:1081px)').matches){p.classList.remove('off')}
 b&&b.addEventListener('click',function(){p.classList.toggle('off')});c&&c.addEventListener('click',function(){p.classList.add('off')});
 var burger=document.getElementById('mnav'),close=document.getElementById('mnavClose');
 document.querySelectorAll('.burger').forEach(function(x){x.addEventListener('click',function(){burger.classList.add('on')})});

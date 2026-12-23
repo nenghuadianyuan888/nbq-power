@@ -39,6 +39,7 @@
     <li><a href="/about.html" >关于我们</a></li>
     <li><a href="/contact.html" >联系我们</a></li>
   </ul>
+  <button class="burger" id="burgerBtn" aria-label="menu"><span></span><span></span><span></span></button>
   <div class="hd-cta">
     <a class="lang-sw" href="https://nbq.nhpwr.com/en/" style="margin-right:12px;font-size:13px;font-weight:600;color:#5b6b7c;border:1px solid #d7e0ea;border-radius:16px;padding:4px 10px;white-space:nowrap">EN</a>
     <div class="hd-tel"><span>服务热线</span><b>0531-68684888</b></div>
@@ -48,6 +49,7 @@
 <div class="mnav" id="mnav">
   <div class="mnav-h"><b>能华机电</b><button id="mnavClose" aria-label="close">✕</button></div>
   <a href="/">首页</a><a href="/products.html">产品中心</a>
+  <a class="sub" href="/products.html#cat-comm">通信电源</a><a class="sub" href="/products.html#cat-inv">逆变器</a><a class="sub" href="/products.html#cat-conv">直流变换器</a><a class="sub" href="/products.html#cat-ups">UPS/EPS 电源系统</a><a class="sub" href="/products.html#cat-custom">定制电源</a>
   <a href="/news.html">资讯中心</a><a href="/about.html">关于我们</a>
   <a href="/contact.html">联系我们</a>
   <div class="mnav-tel">0531-68684888<br>18766446695</div>
@@ -64,7 +66,7 @@
 <span style="font-size:14px;"><span style="font-size:18px;">通信电源柜</span>是通信基站、机房系统的核心动力枢纽，承载着电力转换、稳压输出、应急储电的关键职能，其恒温稳定运行是通信网络全天候畅通的重要前提。过热是通信电源柜蕞频发、蕞隐蔽、危害蕞大的故障类型之一，不同于突发断电、模块报错等显性故障，温度异常往往循序渐进、隐蔽累积，初期难以被察觉，却会持续侵蚀设备性能、加速部件老化。轻则导致电源模块降容、电池续航衰减、运维故障报警，重则引发模块烧毁、线路短路、电池热失控，甚至诱发机房起火、网络全域瘫痪等重大安全事故。在通信运维常态化、精细化的行业背景下，深究电源柜过热故障的核心成因，建立系统化防控运维体系，是保障供电系统长效稳定的关键。深耕通信电源设备研发与工程运维领域，能华机电电源立足大量一线项目实操经验，深刻认知电源柜过热故障的多重诱因，坚持溯源治本、精准防控，以标准化运维方案规避高温隐患，筑牢通信供电安全防线。</span>
 </p>
 <p style="text-align:center;text-indent:2em;">
-<img align="" alt="为什么通信电源柜会发生过热故障？" height="500" src="/images/94aadc8435ca.jpg" title="为什么通信电源柜会发生过热故障？" width="500"/>
+<img align="" alt="为什么通信电源柜会发生过热故障？" src="/images/94aadc8435ca.jpg" title="为什么通信电源柜会发生过热故障？"/>
 </p>
 <p style="text-indent:2em;">
 <span style="font-size:14px;">设备负载超标、长期超负荷运行，是通信电源柜过热故障的核心内因。电力设备的发热原理源于功率损耗与负载过载，通信电源柜的整流模块、输出线路、接线端子均有额定承载上限，一旦突破负载阈值，设备必然持续发热、温度骤升。当下诸多老旧机房、扩容改造项目中，普遍存在设备超负载运行问题：部分机房后期新增通信设备，未同步升级电源柜容量，导致电源模块长期满负荷、超负荷工作，内部芯片与功率器件损耗激增，产生大量余热且无法及时散出；部分运维人员不合理配置供电负载，单组模块承载过多后端设备，造成负载分配不均，局部模块长期高负荷运转，温度持续偏高。长期过载运行不仅会引发瞬时过热报警，更会造成器件长久性老化、绝缘层老化开裂，形成恶性循环。能华机电电源在工程设计与运维服务中，始终坚持科学负载配比原则，前期精准核算设备总功率，合理分配模块负载，杜绝超负荷、偏载运行，从设备运行根源上规避过热隐患。</span>
@@ -125,7 +127,7 @@
   <div class="bottom"><span>© 2026 济南能华机电设备有限公司 · nbq.nhpwr.com</span><span>济南市高新区联合财富广场1号楼1506</span></div>
 </div></footer>
 <div class="float-cs">
-  <div class="cs-panel" id="csPanel">
+  <div class="cs-panel off" id="csPanel">
     <button class="cs-close" id="csClose" aria-label="close">✕</button>
     <div class="cs-head"><b>扫码加微信</b><span>18766446695</span></div>
     <div class="cs-body"><div class="qr"><img src="/assets/wechat-qr.jpg" alt="WeChat QR"></div>
@@ -140,6 +142,7 @@
 </div>
 <script>
 (function(){var b=document.getElementById('csBtn'),p=document.getElementById('csPanel'),c=document.getElementById('csClose');
+if(p&&window.matchMedia&&window.matchMedia('(min-width:1081px)').matches){p.classList.remove('off')}
 b&&b.addEventListener('click',function(){p.classList.toggle('off')});c&&c.addEventListener('click',function(){p.classList.add('off')});
 var burger=document.getElementById('mnav'),close=document.getElementById('mnavClose');
 document.querySelectorAll('.burger').forEach(function(x){x.addEventListener('click',function(){burger.classList.add('on')})});

@@ -39,6 +39,7 @@
     <li><a href="/about.html" >关于我们</a></li>
     <li><a href="/contact.html" >联系我们</a></li>
   </ul>
+  <button class="burger" id="burgerBtn" aria-label="menu"><span></span><span></span><span></span></button>
   <div class="hd-cta">
     <a class="lang-sw" href="https://nbq.nhpwr.com/en/" style="margin-right:12px;font-size:13px;font-weight:600;color:#5b6b7c;border:1px solid #d7e0ea;border-radius:16px;padding:4px 10px;white-space:nowrap">EN</a>
     <div class="hd-tel"><span>服务热线</span><b>0531-68684888</b></div>
@@ -48,6 +49,7 @@
 <div class="mnav" id="mnav">
   <div class="mnav-h"><b>能华机电</b><button id="mnavClose" aria-label="close">✕</button></div>
   <a href="/">首页</a><a href="/products.html">产品中心</a>
+  <a class="sub" href="/products.html#cat-comm">通信电源</a><a class="sub" href="/products.html#cat-inv">逆变器</a><a class="sub" href="/products.html#cat-conv">直流变换器</a><a class="sub" href="/products.html#cat-ups">UPS/EPS 电源系统</a><a class="sub" href="/products.html#cat-custom">定制电源</a>
   <a href="/news.html">资讯中心</a><a href="/about.html">关于我们</a>
   <a href="/contact.html">联系我们</a>
   <div class="mnav-tel">0531-68684888<br>18766446695</div>
@@ -64,7 +66,7 @@
 <span style="font-size:14px;"><span style="font-size:18px;">嵌入式通信电源</span>是为通信行业量身定制的专用供电设备，依托标准化48V直流输出、负极接地架构、高稳定低纹波、冗余备份与远程智能监控等核心优势，精准适配基站、交换机、光传输设备、通信机柜等常规通信设备，是现代通信网络稳定运行的核心供电载体。但专用化的产品属性，注定其存在明确的应用边界，并非通用型供电设备。在工程实操中，不少项目因盲目套用嵌入式通信电源、忽视设备供电适配性，出现供电不足、设备损毁、系统紊乱、安全隐患频发等问题。精准界定嵌入式通信电源的适用与禁用场景，厘清各类设备的供电适配逻辑，是电源选型规范化、工程运维长效化的关键。深耕通信电源研发与工程适配领域的能华机电电源，始终秉持“适配为先、边界明晰、科学选型”的核心原则，依托专注技术积淀，明确嵌入式通信电源的应用禁区，规避错配乱象，为各类用电场景提供精准、安全、长效的供电解决方案。</span>
 </p>
 <p style="text-align:center;text-indent:2em;">
-<img align="" alt="哪些设备不适合使用嵌入式通信电源" height="267" src="/images/56f11b67545d.jpg" title="哪些设备不适合使用嵌入式通信电源" width="500"/>
+<img align="" alt="哪些设备不适合使用嵌入式通信电源" src="/images/56f11b67545d.jpg" title="哪些设备不适合使用嵌入式通信电源"/>
 </p>
 <p style="text-indent:2em;">
 <span style="font-size:14px;">大功率冲击型动力设备，是嵌入式通信电源首要的不适用场景。嵌入式通信电源主打平稳持续供电，额定输出功率恒定、过载余量有限，核心设计目标是保障弱电通信设备的低波动、高稳定供电，无法承载大功率、强冲击的负载工况。工业电机、大功率空压机、动力泵组、大型制冷设备等动力类设备，启动瞬间会产生数倍于额定功率的冲击电流，运行过程中负载波动剧烈、瞬时功耗峰值极高。此类设备若强行搭配嵌入式通信电源，瞬间冲击负载会直接突破电源额定承载上限，触发过流、过载保护，导致电源频繁跳闸、停机断电，长期强制运行还会造成电源功率模块击穿、元器件烧毁，不仅无法保障动力设备正常运转，更会彻底损毁通信电源系统。能华机电电源在长期工程实践中明确，嵌入式通信电源的负载体系需以平稳弱电负载为核心，严禁接入各类冲击型动力负载，从选型源头杜绝过载损毁风险。</span>
@@ -137,7 +139,7 @@
   <div class="bottom"><span>© 2026 济南能华机电设备有限公司 · nbq.nhpwr.com</span><span>济南市高新区联合财富广场1号楼1506</span></div>
 </div></footer>
 <div class="float-cs">
-  <div class="cs-panel" id="csPanel">
+  <div class="cs-panel off" id="csPanel">
     <button class="cs-close" id="csClose" aria-label="close">✕</button>
     <div class="cs-head"><b>扫码加微信</b><span>18766446695</span></div>
     <div class="cs-body"><div class="qr"><img src="/assets/wechat-qr.jpg" alt="WeChat QR"></div>
@@ -152,6 +154,7 @@
 </div>
 <script>
 (function(){var b=document.getElementById('csBtn'),p=document.getElementById('csPanel'),c=document.getElementById('csClose');
+if(p&&window.matchMedia&&window.matchMedia('(min-width:1081px)').matches){p.classList.remove('off')}
 b&&b.addEventListener('click',function(){p.classList.toggle('off')});c&&c.addEventListener('click',function(){p.classList.add('off')});
 var burger=document.getElementById('mnav'),close=document.getElementById('mnavClose');
 document.querySelectorAll('.burger').forEach(function(x){x.addEventListener('click',function(){burger.classList.add('on')})});

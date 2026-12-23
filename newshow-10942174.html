@@ -39,6 +39,7 @@
     <li><a href="/about.html" >关于我们</a></li>
     <li><a href="/contact.html" >联系我们</a></li>
   </ul>
+  <button class="burger" id="burgerBtn" aria-label="menu"><span></span><span></span><span></span></button>
   <div class="hd-cta">
     <a class="lang-sw" href="https://nbq.nhpwr.com/en/" style="margin-right:12px;font-size:13px;font-weight:600;color:#5b6b7c;border:1px solid #d7e0ea;border-radius:16px;padding:4px 10px;white-space:nowrap">EN</a>
     <div class="hd-tel"><span>服务热线</span><b>0531-68684888</b></div>
@@ -48,6 +49,7 @@
 <div class="mnav" id="mnav">
   <div class="mnav-h"><b>能华机电</b><button id="mnavClose" aria-label="close">✕</button></div>
   <a href="/">首页</a><a href="/products.html">产品中心</a>
+  <a class="sub" href="/products.html#cat-comm">通信电源</a><a class="sub" href="/products.html#cat-inv">逆变器</a><a class="sub" href="/products.html#cat-conv">直流变换器</a><a class="sub" href="/products.html#cat-ups">UPS/EPS 电源系统</a><a class="sub" href="/products.html#cat-custom">定制电源</a>
   <a href="/news.html">资讯中心</a><a href="/about.html">关于我们</a>
   <a href="/contact.html">联系我们</a>
   <div class="mnav-tel">0531-68684888<br>18766446695</div>
@@ -64,7 +66,7 @@
 <span style="font-size:14px;"><span style="font-size:18px;">通信基站电源</span>是5G基站、工业通信基站持续运行的核心动力，电源系统的稳定与否，直接关系通信信号连续传输、工业数据稳定交互。长期处于全天候、高负荷、多干扰的工业户外环境中，基站电源难免出现各类故障，其中电压异常、蓄电池亏电、模块过热、通信报错、漏电保护失灵、风扇故障，是行业最普遍的六大典型问题。故障无小事，细微的电源隐患若置之不理，终将引发基站退服、信号中断、设备烧毁等重大事故。因此，精准识别、规范处理、提前预防六大常见故障，是基站运维的核心工作。深耕工业基站电源领域的能华机电电源，以成熟的产品工艺、完善的故障解决方案，为基站电源稳定运行筑牢屏障，也印证了科学处置故障对通信运维的重要意义。</span>
 </p>
 <p style="text-align:center;text-indent:2em;">
-<img align="" alt="通信基站电源常用六大故障处理" height="267" src="/images/754cf572cad6.jpg" title="通信基站电源常用六大故障处理" width="500"/>
+<img align="" alt="通信基站电源常用六大故障处理" src="/images/754cf572cad6.jpg" title="通信基站电源常用六大故障处理"/>
 </p>
 <p style="text-indent:2em;">
 <span style="font-size:14px;">电压异常是基站电源最频发的基础故障，包含过压、欠压两种形态，多由电网波动、稳压模块老化、负载过载导致。电压过低会造成基站设备功率不足、信号衰减，电压过高则会击穿电路、烧毁精密元器件。部分运维人员忽视电压细微波动，长期带病运行设备，极易引发连锁故障。针对该故障，需实时监测电压参数，及时校准稳压模块，清理冗余负载，排查线路老化问题。能华机电电源搭载智能稳压调控系统，可自动修正电压偏差，同时自带异常预警功能，从源头大幅降低电压故障发生率，保障供电参数恒定合规。</span>
@@ -131,7 +133,7 @@
   <div class="bottom"><span>© 2026 济南能华机电设备有限公司 · nbq.nhpwr.com</span><span>济南市高新区联合财富广场1号楼1506</span></div>
 </div></footer>
 <div class="float-cs">
-  <div class="cs-panel" id="csPanel">
+  <div class="cs-panel off" id="csPanel">
     <button class="cs-close" id="csClose" aria-label="close">✕</button>
     <div class="cs-head"><b>扫码加微信</b><span>18766446695</span></div>
     <div class="cs-body"><div class="qr"><img src="/assets/wechat-qr.jpg" alt="WeChat QR"></div>
@@ -146,6 +148,7 @@
 </div>
 <script>
 (function(){var b=document.getElementById('csBtn'),p=document.getElementById('csPanel'),c=document.getElementById('csClose');
+if(p&&window.matchMedia&&window.matchMedia('(min-width:1081px)').matches){p.classList.remove('off')}
 b&&b.addEventListener('click',function(){p.classList.toggle('off')});c&&c.addEventListener('click',function(){p.classList.add('off')});
 var burger=document.getElementById('mnav'),close=document.getElementById('mnavClose');
 document.querySelectorAll('.burger').forEach(function(x){x.addEventListener('click',function(){burger.classList.add('on')})});

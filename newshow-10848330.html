@@ -39,6 +39,7 @@
     <li><a href="/about.html" >关于我们</a></li>
     <li><a href="/contact.html" >联系我们</a></li>
   </ul>
+  <button class="burger" id="burgerBtn" aria-label="menu"><span></span><span></span><span></span></button>
   <div class="hd-cta">
     <a class="lang-sw" href="https://nbq.nhpwr.com/en/" style="margin-right:12px;font-size:13px;font-weight:600;color:#5b6b7c;border:1px solid #d7e0ea;border-radius:16px;padding:4px 10px;white-space:nowrap">EN</a>
     <div class="hd-tel"><span>服务热线</span><b>0531-68684888</b></div>
@@ -48,6 +49,7 @@
 <div class="mnav" id="mnav">
   <div class="mnav-h"><b>能华机电</b><button id="mnavClose" aria-label="close">✕</button></div>
   <a href="/">首页</a><a href="/products.html">产品中心</a>
+  <a class="sub" href="/products.html#cat-comm">通信电源</a><a class="sub" href="/products.html#cat-inv">逆变器</a><a class="sub" href="/products.html#cat-conv">直流变换器</a><a class="sub" href="/products.html#cat-ups">UPS/EPS 电源系统</a><a class="sub" href="/products.html#cat-custom">定制电源</a>
   <a href="/news.html">资讯中心</a><a href="/about.html">关于我们</a>
   <a href="/contact.html">联系我们</a>
   <div class="mnav-tel">0531-68684888<br>18766446695</div>
@@ -64,7 +66,7 @@
 <span style="font-size:14px;"><span style="font-size:18px;">高频开关电源</span>凭借转换效率高、体积小巧、稳压精准、适配性广的优势，成为工控设备、安防监控、户外照明、新能源系统的核心供电设备。电源是整套电气设备的动力源头，而接线工艺则是保障电力传输、设备稳定运行的第一道关卡。很多人将电源故障、设备烧毁、电路隐患归咎于产品质量问题，实则大量电气故障的根源，皆来自不规范的接线操作。忽视接线标准、随意乱接、错接、虚接，不仅会让高频开关电源无法发挥优良性能，更会诱发设备损坏、短路起火、漏电跳闸等多重风险。由此可见，标准化、规范化的接线操作，是用好高频开关电源、保障电气系统安全长效运行的核心前提。深耕开关电源研发与工艺落地的能华机电电源，始终倡导标准化接线准则，以专注工艺指导与高品质产品，从安装源头规避接线隐患，为各类用电场景筑牢安全供电根基。</span>
 </p>
 <p style="text-align:center;text-indent:2em;">
-<img align="" alt="高频开关电源怎么接线" height="298" src="/images/c51b3e23a42d.jpg" title="高频开关电源怎么接线" width="500"/>
+<img align="" alt="高频开关电源怎么接线" src="/images/c51b3e23a42d.jpg" title="高频开关电源怎么接线"/>
 </p>
 <p style="text-indent:2em;">
 <span style="font-size:14px;">规范接线是保障高频开关电源稳定工作的基础前提，是杜绝设备功能失效的首要关键。高频开关电源拥有精密的电路结构与稳压调控系统，对输入输出线路的匹配性、规范性有着严苛要求。正规接线有着清晰的逻辑准则，分清零火线、区分输入输出、紧固接线端子、杜绝混接错接，才能让电源正常完成电压转换、恒压恒流输出。反观非规范接线，输入端零火接反、强弱电混接、输出正负极错乱，会直接导致电源无法启动、工作异常、稳压失效，出现电压漂移、电流不稳、设备频闪卡顿等问题。部分施工人员仅凭经验操作，敷衍接线、线路虚接、端子松动，使得线路接触电阻过大，电源带载能力大幅下降，无法满足设备正常工作需求。能华机电电源在产品设计中严格区分输入输出端口、清晰标识正负极与零火接口，配套标准化接线说明，引导施工人员规范操作，从安装源头保障电源稳定输出，让设备适配蕞佳供电工况。</span>
@@ -125,7 +127,7 @@
   <div class="bottom"><span>© 2026 济南能华机电设备有限公司 · nbq.nhpwr.com</span><span>济南市高新区联合财富广场1号楼1506</span></div>
 </div></footer>
 <div class="float-cs">
-  <div class="cs-panel" id="csPanel">
+  <div class="cs-panel off" id="csPanel">
     <button class="cs-close" id="csClose" aria-label="close">✕</button>
     <div class="cs-head"><b>扫码加微信</b><span>18766446695</span></div>
     <div class="cs-body"><div class="qr"><img src="/assets/wechat-qr.jpg" alt="WeChat QR"></div>
@@ -140,6 +142,7 @@
 </div>
 <script>
 (function(){var b=document.getElementById('csBtn'),p=document.getElementById('csPanel'),c=document.getElementById('csClose');
+if(p&&window.matchMedia&&window.matchMedia('(min-width:1081px)').matches){p.classList.remove('off')}
 b&&b.addEventListener('click',function(){p.classList.toggle('off')});c&&c.addEventListener('click',function(){p.classList.add('off')});
 var burger=document.getElementById('mnav'),close=document.getElementById('mnavClose');
 document.querySelectorAll('.burger').forEach(function(x){x.addEventListener('click',function(){burger.classList.add('on')})});

@@ -39,6 +39,7 @@
     <li><a href="/about.html" >关于我们</a></li>
     <li><a href="/contact.html" >联系我们</a></li>
   </ul>
+  <button class="burger" id="burgerBtn" aria-label="menu"><span></span><span></span><span></span></button>
   <div class="hd-cta">
     <a class="lang-sw" href="https://nbq.nhpwr.com/en/" style="margin-right:12px;font-size:13px;font-weight:600;color:#5b6b7c;border:1px solid #d7e0ea;border-radius:16px;padding:4px 10px;white-space:nowrap">EN</a>
     <div class="hd-tel"><span>服务热线</span><b>0531-68684888</b></div>
@@ -48,6 +49,7 @@
 <div class="mnav" id="mnav">
   <div class="mnav-h"><b>能华机电</b><button id="mnavClose" aria-label="close">✕</button></div>
   <a href="/">首页</a><a href="/products.html">产品中心</a>
+  <a class="sub" href="/products.html#cat-comm">通信电源</a><a class="sub" href="/products.html#cat-inv">逆变器</a><a class="sub" href="/products.html#cat-conv">直流变换器</a><a class="sub" href="/products.html#cat-ups">UPS/EPS 电源系统</a><a class="sub" href="/products.html#cat-custom">定制电源</a>
   <a href="/news.html">资讯中心</a><a href="/about.html">关于我们</a>
   <a href="/contact.html">联系我们</a>
   <div class="mnav-tel">0531-68684888<br>18766446695</div>
@@ -64,7 +66,7 @@
 <span style="font-size:14px;">电力的稳定输出，是工业生产、照明运维、智能设备运行的核心基石。在户外照明、智慧园区、储能供电、通信配套等诸多场景中，<span style="font-size:18px;">48V逆变电源</span>凭借适配性强、安全性高、稳定性佳的优势，成为电能转换与供电保障的核心设备。供电质量的核心要义，在于电压与电流的恒定可控，唯有规避电压漂移、电流波动、谐波干扰等问题，才能保障用电设备长效平稳运行。深耕照明供电领域多年的宇阳森泰照明，依托成熟的研发技术与严苛的工艺标准，精准攻克48V逆变电源供电不稳的行业难题，通过多重技术架构与智能调控机制，实现电压、电流的动态恒定输出，为各类照明及配套用电场景筑牢电力保障防线。</span>
 </p>
 <p style="text-align:center;text-indent:2em;">
-<img align="" alt="48V逆变电源是如何保持电压电流稳定的呢" height="310" src="/images/dd5da6e6e3cf.jpg" title="48V逆变电源是如何保持电压电流稳定的呢" width="500"/>
+<img align="" alt="48V逆变电源是如何保持电压电流稳定的呢" src="/images/dd5da6e6e3cf.jpg" title="48V逆变电源是如何保持电压电流稳定的呢"/>
 </p>
 <p style="text-indent:2em;">
 <span style="font-size:14px;">48V逆变电源的稳压稳流，本质是一套“精准采集、智能调控、闭环修正、滤波净化”的系统化技术体系，并非单一硬件的简单作用，而是多模块协同运作、动态制衡的科技成果。从电力转换逻辑来看，48V逆变电源的核心工作是将蓄电池、光伏储能等设备输出的直流电，转换为可供设备使用的交流电，而储能设备供电过程中，极易受电量衰减、环境温度、负载变化影响，出现电压起伏、电流波动等问题，这也是供电不稳定的核心诱因。针对这一行业痛点，宇阳森泰照明在48V逆变电源产品研发中，构建了全流程智能调控系统，从源头规避电力波动隐患。</span>
@@ -131,7 +133,7 @@
   <div class="bottom"><span>© 2026 济南能华机电设备有限公司 · nbq.nhpwr.com</span><span>济南市高新区联合财富广场1号楼1506</span></div>
 </div></footer>
 <div class="float-cs">
-  <div class="cs-panel" id="csPanel">
+  <div class="cs-panel off" id="csPanel">
     <button class="cs-close" id="csClose" aria-label="close">✕</button>
     <div class="cs-head"><b>扫码加微信</b><span>18766446695</span></div>
     <div class="cs-body"><div class="qr"><img src="/assets/wechat-qr.jpg" alt="WeChat QR"></div>
@@ -146,6 +148,7 @@
 </div>
 <script>
 (function(){var b=document.getElementById('csBtn'),p=document.getElementById('csPanel'),c=document.getElementById('csClose');
+if(p&&window.matchMedia&&window.matchMedia('(min-width:1081px)').matches){p.classList.remove('off')}
 b&&b.addEventListener('click',function(){p.classList.toggle('off')});c&&c.addEventListener('click',function(){p.classList.add('off')});
 var burger=document.getElementById('mnav'),close=document.getElementById('mnavClose');
 document.querySelectorAll('.burger').forEach(function(x){x.addEventListener('click',function(){burger.classList.add('on')})});

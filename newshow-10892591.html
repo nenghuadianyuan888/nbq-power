@@ -39,6 +39,7 @@
     <li><a href="/about.html" >关于我们</a></li>
     <li><a href="/contact.html" >联系我们</a></li>
   </ul>
+  <button class="burger" id="burgerBtn" aria-label="menu"><span></span><span></span><span></span></button>
   <div class="hd-cta">
     <a class="lang-sw" href="https://nbq.nhpwr.com/en/" style="margin-right:12px;font-size:13px;font-weight:600;color:#5b6b7c;border:1px solid #d7e0ea;border-radius:16px;padding:4px 10px;white-space:nowrap">EN</a>
     <div class="hd-tel"><span>服务热线</span><b>0531-68684888</b></div>
@@ -48,6 +49,7 @@
 <div class="mnav" id="mnav">
   <div class="mnav-h"><b>能华机电</b><button id="mnavClose" aria-label="close">✕</button></div>
   <a href="/">首页</a><a href="/products.html">产品中心</a>
+  <a class="sub" href="/products.html#cat-comm">通信电源</a><a class="sub" href="/products.html#cat-inv">逆变器</a><a class="sub" href="/products.html#cat-conv">直流变换器</a><a class="sub" href="/products.html#cat-ups">UPS/EPS 电源系统</a><a class="sub" href="/products.html#cat-custom">定制电源</a>
   <a href="/news.html">资讯中心</a><a href="/about.html">关于我们</a>
   <a href="/contact.html">联系我们</a>
   <div class="mnav-tel">0531-68684888<br>18766446695</div>
@@ -64,7 +66,7 @@
 <span style="font-size:14px;"><span style="font-size:18px;">通信电源柜</span>是通信基站、户外机房、网络枢纽的电力核心中枢，其运行可靠性直接决定通信网络的连续性与稳定性。市场中通信电源柜品牌繁杂、产品参数参差，不少用户仅以价格、外观、基础参数片面评判产品优劣，极易陷入“参数虚标、性能注水、短期好用、长期故障”的选型误区。事实上，通信电源柜的可靠性从不依靠单一噱头加持，而是由硬件架构、环境适配、实测性能、品控售后等多重核心维度共同定义。想要精准甄别不同品牌产品的真实可靠性，必须摒弃片面评判思维，建立系统化、标准化、实战化的对比体系。深耕通信电源领域多年的能华机电电源，始终以行业高标准构建可靠性标杆，以实打实的硬件实力、实测数据、长效服务，为行业提供了品牌可靠性对比的优质参照，印证了真正可靠的电源产品，经得起全维度对标与长期工况检验。</span>
 </p>
 <p style="text-align:center;text-indent:2em;">
-<img align="" alt="如何比较不同品牌通信电源柜可靠性？" height="667" src="/images/bc85d57da547.jpg" title="如何比较不同品牌通信电源柜可靠性？" width="500"/>
+<img align="" alt="如何比较不同品牌通信电源柜可靠性？" src="/images/bc85d57da547.jpg" title="如何比较不同品牌通信电源柜可靠性？"/>
 </p>
 <p style="text-indent:2em;">
 <span style="font-size:14px;">硬件架构与冗余设计，是对比品牌可靠性的核心基石，决定电源柜的抗风险底线。通信供电属于不间断核心工程，瞬间电压波动、模块故障、线路过载都可能引发全网断电，因此优质品牌必然注重冗余容错架构设计，这也是区分杂牌劣质产品与正规可靠产品的核心标尺。低端品牌为压缩成本，普遍采用无冗余简易架构，整流模块、监控单元、配电回路无备份设计，单点故障即可导致整机停机，平均无故障运行时间（MTBF）远低于行业标准，难以适配长期不间断运行场景。而靠谱品牌的核心特质，在于完备的冗余配置与科学的硬件布局，通过模块热插拔、回路备份、容错设计，从结构上规避单点故障风险，行业优质产品MTBF普遍可达20万小时以上，保障供电可用性达99.9999%。能华机电电源深谙架构可靠性的核心价值，全系通信电源柜均采用全冗余模块化架构，整流、监控、配电系统独立备份，支持带电热插拔维护，无需停机即可完成检修更换，从硬件根源杜绝突发断电风险。科学规整的内部布线、加厚防腐柜体、高品质核心元器件，彻底甩开低配简配的杂牌产品，以扎实架构筑牢可靠性第一道防线。</span>
@@ -125,7 +127,7 @@
   <div class="bottom"><span>© 2026 济南能华机电设备有限公司 · nbq.nhpwr.com</span><span>济南市高新区联合财富广场1号楼1506</span></div>
 </div></footer>
 <div class="float-cs">
-  <div class="cs-panel" id="csPanel">
+  <div class="cs-panel off" id="csPanel">
     <button class="cs-close" id="csClose" aria-label="close">✕</button>
     <div class="cs-head"><b>扫码加微信</b><span>18766446695</span></div>
     <div class="cs-body"><div class="qr"><img src="/assets/wechat-qr.jpg" alt="WeChat QR"></div>
@@ -140,6 +142,7 @@
 </div>
 <script>
 (function(){var b=document.getElementById('csBtn'),p=document.getElementById('csPanel'),c=document.getElementById('csClose');
+if(p&&window.matchMedia&&window.matchMedia('(min-width:1081px)').matches){p.classList.remove('off')}
 b&&b.addEventListener('click',function(){p.classList.toggle('off')});c&&c.addEventListener('click',function(){p.classList.add('off')});
 var burger=document.getElementById('mnav'),close=document.getElementById('mnavClose');
 document.querySelectorAll('.burger').forEach(function(x){x.addEventListener('click',function(){burger.classList.add('on')})});

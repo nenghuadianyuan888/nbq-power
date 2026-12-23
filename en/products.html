@@ -38,6 +38,7 @@
     <li><a href="/en/about.html" >About</a></li>
     <li><a href="/en/contact.html" >Contact</a></li>
   </ul>
+  <button class="burger" id="burgerBtn" aria-label="menu"><span></span><span></span><span></span></button>
   <div class="hd-cta">
     <a class="lang-sw" href="https://nbq.nhpwr.com/en/" style="margin-right:12px;font-size:13px;font-weight:600;color:#5b6b7c;border:1px solid #d7e0ea;border-radius:16px;padding:4px 10px;white-space:nowrap">中文</a>
     <div class="hd-tel"><span>Hotline</span><b>+86-531-68684888</b></div>
@@ -47,6 +48,7 @@
 <div class="mnav" id="mnav">
   <div class="mnav-h"><b>Nenghua</b><button id="mnavClose" aria-label="close">✕</button></div>
   <a href="/en/">Home</a><a href="/en/products.html">Products</a>
+  <a class="sub" href="/en/products.html#cat-comm">Communication Power Supplies</a><a class="sub" href="/en/products.html#cat-inv">Inverters</a><a class="sub" href="/en/products.html#cat-conv">DC-DC Converters</a><a class="sub" href="/en/products.html#cat-ups">UPS / EPS Power Systems</a><a class="sub" href="/en/products.html#cat-custom">Custom Power Supplies</a>
   <a href="/en/news.html">News</a><a href="/en/about.html">About</a>
   <a href="/en/contact.html">Contact</a>
   <div class="mnav-tel">+86-531-68684888<br>+8618766446695</div>
@@ -1275,7 +1277,7 @@
   <div class="bottom"><span>© 2026 Jinan Nenghua Electromechanical Equipment Co., Ltd. · nbq.nhpwr.com</span><span>Room 1506, Building 1, Lianhe Caifu Plaza, High-tech Zone, Jinan, Shandong, China</span></div>
 </div></footer>
 <div class="float-cs">
-  <div class="cs-panel" id="csPanel">
+  <div class="cs-panel off" id="csPanel">
     <button class="cs-close" id="csClose" aria-label="close">✕</button>
     <div class="cs-head"><b>Scan to add WeChat</b><span>+8618766446695</span></div>
     <div class="cs-body"><div class="qr"><img src="/assets/wechat-qr.jpg" alt="WeChat QR"></div>
@@ -1290,6 +1292,7 @@
 </div>
 <script>
 (function(){var b=document.getElementById('csBtn'),p=document.getElementById('csPanel'),c=document.getElementById('csClose');
+if(p&&window.matchMedia&&window.matchMedia('(min-width:1081px)').matches){p.classList.remove('off')}
 b&&b.addEventListener('click',function(){p.classList.toggle('off')});c&&c.addEventListener('click',function(){p.classList.add('off')});
 var burger=document.getElementById('mnav'),close=document.getElementById('mnavClose');
 document.querySelectorAll('.burger').forEach(function(x){x.addEventListener('click',function(){burger.classList.add('on')})});

@@ -39,6 +39,7 @@
     <li><a href="/about.html" >关于我们</a></li>
     <li><a href="/contact.html" >联系我们</a></li>
   </ul>
+  <button class="burger" id="burgerBtn" aria-label="menu"><span></span><span></span><span></span></button>
   <div class="hd-cta">
     <a class="lang-sw" href="https://nbq.nhpwr.com/en/" style="margin-right:12px;font-size:13px;font-weight:600;color:#5b6b7c;border:1px solid #d7e0ea;border-radius:16px;padding:4px 10px;white-space:nowrap">EN</a>
     <div class="hd-tel"><span>服务热线</span><b>0531-68684888</b></div>
@@ -48,6 +49,7 @@
 <div class="mnav" id="mnav">
   <div class="mnav-h"><b>能华机电</b><button id="mnavClose" aria-label="close">✕</button></div>
   <a href="/">首页</a><a href="/products.html">产品中心</a>
+  <a class="sub" href="/products.html#cat-comm">通信电源</a><a class="sub" href="/products.html#cat-inv">逆变器</a><a class="sub" href="/products.html#cat-conv">直流变换器</a><a class="sub" href="/products.html#cat-ups">UPS/EPS 电源系统</a><a class="sub" href="/products.html#cat-custom">定制电源</a>
   <a href="/news.html">资讯中心</a><a href="/about.html">关于我们</a>
   <a href="/contact.html">联系我们</a>
   <div class="mnav-tel">0531-68684888<br>18766446695</div>
@@ -64,7 +66,7 @@
 <span style="font-size:14px;">通信基站是现代数字网络体系的核心基础设施，而基站电源作为基站设备的“心脏”，承担着持续供电、稳压护机、断电续航的核心职能，其运行稳定性直接决定通信网络的通畅性、安全性与长效性。基站电源长期处于户外露天、机房密闭、温差多变、电网波动的复杂工况中，极易出现线路老化、参数偏移、设备损耗、电池衰减等隐性故障。若无常态化、标准化的日常巡检，微小隐患将逐步演变为电源宕机、供电中断、基站退服等重大问题，造成区域网络瘫痪、通信服务中断，带来极大的经济损失与社会影响。日常巡检绝非简单的设备查看，而是一套全方位、精细化、预防性的运维体系，精准覆盖设备运行的核心关键项目。深耕基站电源研发、生产与配套运维服务领域的能华机电电源始终认为，常态化精细化巡检是规避基站电源故障、延长设备使用寿命、保障通信网络稳定运行的核心手段，明确巡检核心项目、落实标准化巡检流程，是通信运维工作的重中之重。</span>
 </p>
 <p style="text-align:center;text-indent:2em;">
-<img align="" alt="基站电源的日常巡检应该检查哪些项目？" height="500" src="/images/02020928d4f0.jpg" title="基站电源的日常巡检应该检查哪些项目？" width="500"/>
+<img align="" alt="基站电源的日常巡检应该检查哪些项目？" src="/images/02020928d4f0.jpg" title="基站电源的日常巡检应该检查哪些项目？"/>
 </p>
 <p style="text-indent:2em;">
 <span style="font-size:14px;">电气运行参数巡检是基站电源巡检的核心根基，是精准判断设备运行状态、排查隐性故障的首要项目。参数是电源运行状态的直观数据体现，电压、电流、频率、负载率、稳压精度等核心参数的异常波动，是设备故障的前置预警信号。日常巡检中，运维人员需精准核查交流输入电压、直流输出电压是否处于设备标准区间，杜绝高压击穿、低压宕机等问题；严格检测负载电流配比，核查电源实际负载率是否贴合设计标准，避免长期过载运行导致的设备过热、元件烧毁、供电不稳等隐患。同时，需实时监测电源稳压精度与波纹系数，确保电源输出电流纯净稳定，杜绝参数偏移引发的基站主设备信号干扰、芯片损耗、运行卡顿等问题。多数基站电源隐性故障，初期均无直观故障表象，仅通过参数细微偏差体现，仅凭肉眼观察无法察觉。常态化参数巡检，能够以数据为依据，提前预判设备老化、性能衰减、电路异常等问题，实现故障前置预防。能华机电电源始终坚持“数据化运维、精准化巡检”的服务理念，旗下全系基站电源设备均标注标准化参数阈值，配套专注巡检参数对照表，为运维人员精准核验设备运行状态提供清晰依据，从源头规避参数异常引发的各类运行故障。</span>
@@ -140,7 +142,7 @@
   <div class="bottom"><span>© 2026 济南能华机电设备有限公司 · nbq.nhpwr.com</span><span>济南市高新区联合财富广场1号楼1506</span></div>
 </div></footer>
 <div class="float-cs">
-  <div class="cs-panel" id="csPanel">
+  <div class="cs-panel off" id="csPanel">
     <button class="cs-close" id="csClose" aria-label="close">✕</button>
     <div class="cs-head"><b>扫码加微信</b><span>18766446695</span></div>
     <div class="cs-body"><div class="qr"><img src="/assets/wechat-qr.jpg" alt="WeChat QR"></div>
@@ -155,6 +157,7 @@
 </div>
 <script>
 (function(){var b=document.getElementById('csBtn'),p=document.getElementById('csPanel'),c=document.getElementById('csClose');
+if(p&&window.matchMedia&&window.matchMedia('(min-width:1081px)').matches){p.classList.remove('off')}
 b&&b.addEventListener('click',function(){p.classList.toggle('off')});c&&c.addEventListener('click',function(){p.classList.add('off')});
 var burger=document.getElementById('mnav'),close=document.getElementById('mnavClose');
 document.querySelectorAll('.burger').forEach(function(x){x.addEventListener('click',function(){burger.classList.add('on')})});

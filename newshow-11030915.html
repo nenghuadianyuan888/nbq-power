@@ -39,6 +39,7 @@
     <li><a href="/about.html" >关于我们</a></li>
     <li><a href="/contact.html" >联系我们</a></li>
   </ul>
+  <button class="burger" id="burgerBtn" aria-label="menu"><span></span><span></span><span></span></button>
   <div class="hd-cta">
     <a class="lang-sw" href="https://nbq.nhpwr.com/en/" style="margin-right:12px;font-size:13px;font-weight:600;color:#5b6b7c;border:1px solid #d7e0ea;border-radius:16px;padding:4px 10px;white-space:nowrap">EN</a>
     <div class="hd-tel"><span>服务热线</span><b>0531-68684888</b></div>
@@ -48,6 +49,7 @@
 <div class="mnav" id="mnav">
   <div class="mnav-h"><b>能华机电</b><button id="mnavClose" aria-label="close">✕</button></div>
   <a href="/">首页</a><a href="/products.html">产品中心</a>
+  <a class="sub" href="/products.html#cat-comm">通信电源</a><a class="sub" href="/products.html#cat-inv">逆变器</a><a class="sub" href="/products.html#cat-conv">直流变换器</a><a class="sub" href="/products.html#cat-ups">UPS/EPS 电源系统</a><a class="sub" href="/products.html#cat-custom">定制电源</a>
   <a href="/news.html">资讯中心</a><a href="/about.html">关于我们</a>
   <a href="/contact.html">联系我们</a>
   <div class="mnav-tel">0531-68684888<br>18766446695</div>
@@ -64,7 +66,7 @@
 <span style="font-size:14px;"><span style="font-size:18px;">嵌入式直流通信电源</span>是通信基站、边缘机房、传输设备的核心供电单元，长期 7×24 小时不间断运行，工作环境跨度极大，市电波动、高温积尘、雷击浪涌、电池老化、布线干扰等因素，都容易诱发各类供电异常。一旦电源故障，轻则出现信号误码、监控失联，重则直接造成通信业务中断。正视嵌入式直流通信电源运行中的典型问题，从设计、制造、现场运维三个维度建立系统化解决思路，是保障通信网络稳定运行的关键。能华机电电源深耕嵌入式直流通信电源研发制造，在大量项目落地和故障复盘的基础上，形成一套兼顾源头预防、快速排查、长效管控的问题治理方案。</span>
 </p>
 <p style="text-align:center;text-indent:2em;">
-<img align="" alt="如何解决嵌入式直流通信电源常见的几种问题" height="298" src="/images/7e03cda0001c.jpg" title="如何解决嵌入式直流通信电源常见的几种问题" width="500"/>
+<img align="" alt="如何解决嵌入式直流通信电源常见的几种问题" src="/images/7e03cda0001c.jpg" title="如何解决嵌入式直流通信电源常见的几种问题"/>
 </p>
 <p style="text-indent:2em;">
 <span style="font-size:14px;">模块并联均流失衡，是多模块嵌入式直流电源系统蕞常见的难点问题。嵌入式电源普遍采用 N+1 冗余并联架构，依靠均流机制让各整流模块分摊负载；均流误差超标，会出现部分模块重载、部分模块轻载，重载模块加速老化、频繁触发过温保护，系统冗余能力大幅下降。究其根源，既有硬件层面均流信号线接触不良、接线顺序错乱、模块地址配置冲突，也有软件环路参数不匹配、模块批次器件离散度偏大、输出母线阻抗不一致等因素。解决该问题不能只依靠现场临时调参，需要分层施策：在产品研发阶段，能华机电电源优化数字均流算法，提升全负载区间均流精度，降低对外部均流线路的依赖；生产环节严格执行模块配对测试，控制器件一致性；现场安装时规范均流总线、紧固端子，统一模块地址；运维巡检定期比对各模块输出电流，对偏差超标的模块及时隔离核验，避免长期偏载运行埋下隐患。</span>
@@ -143,7 +145,7 @@
   <div class="bottom"><span>© 2026 济南能华机电设备有限公司 · nbq.nhpwr.com</span><span>济南市高新区联合财富广场1号楼1506</span></div>
 </div></footer>
 <div class="float-cs">
-  <div class="cs-panel" id="csPanel">
+  <div class="cs-panel off" id="csPanel">
     <button class="cs-close" id="csClose" aria-label="close">✕</button>
     <div class="cs-head"><b>扫码加微信</b><span>18766446695</span></div>
     <div class="cs-body"><div class="qr"><img src="/assets/wechat-qr.jpg" alt="WeChat QR"></div>
@@ -158,6 +160,7 @@
 </div>
 <script>
 (function(){var b=document.getElementById('csBtn'),p=document.getElementById('csPanel'),c=document.getElementById('csClose');
+if(p&&window.matchMedia&&window.matchMedia('(min-width:1081px)').matches){p.classList.remove('off')}
 b&&b.addEventListener('click',function(){p.classList.toggle('off')});c&&c.addEventListener('click',function(){p.classList.add('off')});
 var burger=document.getElementById('mnav'),close=document.getElementById('mnavClose');
 document.querySelectorAll('.burger').forEach(function(x){x.addEventListener('click',function(){burger.classList.add('on')})});

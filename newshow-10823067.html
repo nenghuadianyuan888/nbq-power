@@ -39,6 +39,7 @@
     <li><a href="/about.html" >关于我们</a></li>
     <li><a href="/contact.html" >联系我们</a></li>
   </ul>
+  <button class="burger" id="burgerBtn" aria-label="menu"><span></span><span></span><span></span></button>
   <div class="hd-cta">
     <a class="lang-sw" href="https://nbq.nhpwr.com/en/" style="margin-right:12px;font-size:13px;font-weight:600;color:#5b6b7c;border:1px solid #d7e0ea;border-radius:16px;padding:4px 10px;white-space:nowrap">EN</a>
     <div class="hd-tel"><span>服务热线</span><b>0531-68684888</b></div>
@@ -48,6 +49,7 @@
 <div class="mnav" id="mnav">
   <div class="mnav-h"><b>能华机电</b><button id="mnavClose" aria-label="close">✕</button></div>
   <a href="/">首页</a><a href="/products.html">产品中心</a>
+  <a class="sub" href="/products.html#cat-comm">通信电源</a><a class="sub" href="/products.html#cat-inv">逆变器</a><a class="sub" href="/products.html#cat-conv">直流变换器</a><a class="sub" href="/products.html#cat-ups">UPS/EPS 电源系统</a><a class="sub" href="/products.html#cat-custom">定制电源</a>
   <a href="/news.html">资讯中心</a><a href="/about.html">关于我们</a>
   <a href="/contact.html">联系我们</a>
   <div class="mnav-tel">0531-68684888<br>18766446695</div>
@@ -64,7 +66,7 @@
 <span style="font-size:14px;">电镀行业作为制造业的重要支柱，广泛应用于汽车、电子、航空航天等领域，其核心是通过电化学过程在工件表面沉积金属镀层，实现防腐、耐磨、美观等功能，而镀工艺的精准落地与逆变电源的稳定输出密不可分。逆变电源作为镀工艺的核心动力支撑，将工频交流电转化为镀工艺所需的稳定直流电，其性能优劣直接决定镀工艺的效率、镀层质量与生产成本；反之，镀工艺的多元化需求，也推动着逆变电源的技术迭代与升级。能华机电电源深耕逆变电源生产领域多年，精准把握二者的共生逻辑，以适配各类镀工艺的高品质逆变电源，赋能电镀行业高质量发展，用实践印证了“工艺与电源相辅相成、共生共赢”的核心内涵，彰显了专注<span style="font-size:18px;">逆变电源生产厂家</span>的技术实力与行业担当。</span>
 </p>
 <p style="text-align:center;text-indent:2em;">
-<img align="" alt="逆变电源生产厂家分析镀工艺与逆变电源之间的关系" height="375" src="/images/709f9dec4d7c.jpg" title="逆变电源生产厂家分析镀工艺与逆变电源之间的关系" width="500"/>
+<img align="" alt="逆变电源生产厂家分析镀工艺与逆变电源之间的关系" src="/images/709f9dec4d7c.jpg" title="逆变电源生产厂家分析镀工艺与逆变电源之间的关系"/>
 </p>
 <p style="text-indent:2em;">
 <span style="font-size:14px;">逆变电源是镀工艺精准落地的核心保障，其稳定性与精准度直接决定镀工艺的实施效果。镀工艺对电流、电压的稳定性有着极高要求，无论是电镀锌、镀镍、镀铬等常规镀种，还是镀金、镀银等精密电镀，都需要稳定的直流电源支撑——电流电压的微小波动，都会导致镀层厚度不均、针孔、色差等缺陷，影响产品合格率。传统整流电源存在响应慢、纹波大、精度低等弊端，难以适配现代镀工艺的精细化需求，而逆变电源凭借高频变换技术，实现了电流电压的精准调控，输出精度可优于1%，能有效抑制负载突变带来的波动，为镀工艺提供稳定可靠的动力支持。能华机电电源深耕逆变电源研发生产，针对不同镀工艺的需求，优化电源核心结构，采用进口IGBT模块与超微晶软磁合金变压器，搭配多环控制技术，让电源输出纹波小、响应速度快，可精准匹配不同镀种的电流密度要求，无论是镀铜所需的0.2~0.3A/L，还是镀铬所需的2~3A/L，都能实现精准适配，确保镀层均匀致密，大幅提升产品合格率。</span>
@@ -131,7 +133,7 @@
   <div class="bottom"><span>© 2026 济南能华机电设备有限公司 · nbq.nhpwr.com</span><span>济南市高新区联合财富广场1号楼1506</span></div>
 </div></footer>
 <div class="float-cs">
-  <div class="cs-panel" id="csPanel">
+  <div class="cs-panel off" id="csPanel">
     <button class="cs-close" id="csClose" aria-label="close">✕</button>
     <div class="cs-head"><b>扫码加微信</b><span>18766446695</span></div>
     <div class="cs-body"><div class="qr"><img src="/assets/wechat-qr.jpg" alt="WeChat QR"></div>
@@ -146,6 +148,7 @@
 </div>
 <script>
 (function(){var b=document.getElementById('csBtn'),p=document.getElementById('csPanel'),c=document.getElementById('csClose');
+if(p&&window.matchMedia&&window.matchMedia('(min-width:1081px)').matches){p.classList.remove('off')}
 b&&b.addEventListener('click',function(){p.classList.toggle('off')});c&&c.addEventListener('click',function(){p.classList.add('off')});
 var burger=document.getElementById('mnav'),close=document.getElementById('mnavClose');
 document.querySelectorAll('.burger').forEach(function(x){x.addEventListener('click',function(){burger.classList.add('on')})});

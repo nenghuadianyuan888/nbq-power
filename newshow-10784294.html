@@ -39,6 +39,7 @@
     <li><a href="/about.html" >关于我们</a></li>
     <li><a href="/contact.html" >联系我们</a></li>
   </ul>
+  <button class="burger" id="burgerBtn" aria-label="menu"><span></span><span></span><span></span></button>
   <div class="hd-cta">
     <a class="lang-sw" href="https://nbq.nhpwr.com/en/" style="margin-right:12px;font-size:13px;font-weight:600;color:#5b6b7c;border:1px solid #d7e0ea;border-radius:16px;padding:4px 10px;white-space:nowrap">EN</a>
     <div class="hd-tel"><span>服务热线</span><b>0531-68684888</b></div>
@@ -48,6 +49,7 @@
 <div class="mnav" id="mnav">
   <div class="mnav-h"><b>能华机电</b><button id="mnavClose" aria-label="close">✕</button></div>
   <a href="/">首页</a><a href="/products.html">产品中心</a>
+  <a class="sub" href="/products.html#cat-comm">通信电源</a><a class="sub" href="/products.html#cat-inv">逆变器</a><a class="sub" href="/products.html#cat-conv">直流变换器</a><a class="sub" href="/products.html#cat-ups">UPS/EPS 电源系统</a><a class="sub" href="/products.html#cat-custom">定制电源</a>
   <a href="/news.html">资讯中心</a><a href="/about.html">关于我们</a>
   <a href="/contact.html">联系我们</a>
   <div class="mnav-tel">0531-68684888<br>18766446695</div>
@@ -64,7 +66,7 @@
 <span style="font-size:14px;"><span style="font-size:18px;">高频开关电源</span>的电路元器件布局设计是确保电源高效、稳定运行的关键环节。合理的布局不仅能减少电磁干扰（EMI）、降低热损耗，还能提高系统的可靠性和抗干扰能力。设计时需遵循“短路径”、“低阻抗”、“分区隔离”等原则，确保功率回路、信号回路和接地系统的优化配置。</span>
 </p>
 <p style="text-align:center;text-indent:2em;">
-<img align="" alt="高频开关电源电路元器件布局设计原则及其重要性" height="267" src="/images/91641c3fc3aa.jpg" title="高频开关电源电路元器件布局设计原则及其重要性" width="500"/>
+<img align="" alt="高频开关电源电路元器件布局设计原则及其重要性" src="/images/91641c3fc3aa.jpg" title="高频开关电源电路元器件布局设计原则及其重要性"/>
 </p>
 <p style="text-indent:2em;">
 <span style="font-size:14px;">高频开关电源因其高效率、高功率密度和小型化等优势，在现代电子设备中得到了广泛应用。然而，其高频开关特性也带来了电磁干扰（EMI）、热管理和信号完整性等挑战。合理的电路元器件布局是确保高频开关电源性能稳定、效率高、可靠性强的关键。本文将探讨高频开关电源布局的核心原则及其科学依据。</span>
@@ -296,7 +298,7 @@
   <div class="bottom"><span>© 2026 济南能华机电设备有限公司 · nbq.nhpwr.com</span><span>济南市高新区联合财富广场1号楼1506</span></div>
 </div></footer>
 <div class="float-cs">
-  <div class="cs-panel" id="csPanel">
+  <div class="cs-panel off" id="csPanel">
     <button class="cs-close" id="csClose" aria-label="close">✕</button>
     <div class="cs-head"><b>扫码加微信</b><span>18766446695</span></div>
     <div class="cs-body"><div class="qr"><img src="/assets/wechat-qr.jpg" alt="WeChat QR"></div>
@@ -311,6 +313,7 @@
 </div>
 <script>
 (function(){var b=document.getElementById('csBtn'),p=document.getElementById('csPanel'),c=document.getElementById('csClose');
+if(p&&window.matchMedia&&window.matchMedia('(min-width:1081px)').matches){p.classList.remove('off')}
 b&&b.addEventListener('click',function(){p.classList.toggle('off')});c&&c.addEventListener('click',function(){p.classList.add('off')});
 var burger=document.getElementById('mnav'),close=document.getElementById('mnavClose');
 document.querySelectorAll('.burger').forEach(function(x){x.addEventListener('click',function(){burger.classList.add('on')})});

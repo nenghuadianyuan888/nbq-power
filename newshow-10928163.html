@@ -39,6 +39,7 @@
     <li><a href="/about.html" >关于我们</a></li>
     <li><a href="/contact.html" >联系我们</a></li>
   </ul>
+  <button class="burger" id="burgerBtn" aria-label="menu"><span></span><span></span><span></span></button>
   <div class="hd-cta">
     <a class="lang-sw" href="https://nbq.nhpwr.com/en/" style="margin-right:12px;font-size:13px;font-weight:600;color:#5b6b7c;border:1px solid #d7e0ea;border-radius:16px;padding:4px 10px;white-space:nowrap">EN</a>
     <div class="hd-tel"><span>服务热线</span><b>0531-68684888</b></div>
@@ -48,6 +49,7 @@
 <div class="mnav" id="mnav">
   <div class="mnav-h"><b>能华机电</b><button id="mnavClose" aria-label="close">✕</button></div>
   <a href="/">首页</a><a href="/products.html">产品中心</a>
+  <a class="sub" href="/products.html#cat-comm">通信电源</a><a class="sub" href="/products.html#cat-inv">逆变器</a><a class="sub" href="/products.html#cat-conv">直流变换器</a><a class="sub" href="/products.html#cat-ups">UPS/EPS 电源系统</a><a class="sub" href="/products.html#cat-custom">定制电源</a>
   <a href="/news.html">资讯中心</a><a href="/about.html">关于我们</a>
   <a href="/contact.html">联系我们</a>
   <div class="mnav-tel">0531-68684888<br>18766446695</div>
@@ -64,7 +66,7 @@
 <span style="font-size:14px;">在数字通信网络高速发展的当下，基站运维、机房枢纽、应急通信、专网设备等核心场景，早已形成全天候、不间断、高精密的运行体系。<span style="font-size:18px;">通信逆变电源</span>作为交直流转换、应急备电、稳压供能的核心设备，是保障通信设备零宕机、信号零中断的“电力后盾”。不同于普通民用逆变电源，通信工况负载复杂、环境严苛、容错率极低，电源的选型绝非简单的功率对标与参数堆砌，而是一场兼顾工况、性能、稳定性、耐久性的精准匹配。当下行业中诸多通信供电故障、设备损耗、运维成本激增等问题，根源大多不在于设备品质缺陷，而在于选型失准、匹配不当。深耕通信电源领域多年的能华机电电源始终坚持，通信逆变电源的核心价值，始于品质、忠于适配，唯有科学选型、精准匹配，才能让电源性能与通信工况深度契合，筑牢通信供电的长效根基。</span>
 </p>
 <p style="text-align:center;text-indent:2em;">
-<img align="" alt="通信逆变电源的选择与匹配" height="310" src="/images/dd5da6e6e3cf.jpg" title="通信逆变电源的选择与匹配" width="500"/>
+<img align="" alt="通信逆变电源的选择与匹配" src="/images/dd5da6e6e3cf.jpg" title="通信逆变电源的选择与匹配"/>
 </p>
 <p style="text-indent:2em;">
 <span style="font-size:14px;">科学选型是通信供电稳定的前提，摒弃盲目对标，立足实际工况是选型核心准则。不少通信工程在电源采购中，陷入“唯功率论”“唯低价论”的误区，单纯依据设备功率匹配电源参数，或是一味追求低成本选型，忽略通信场景的特殊性。通信设备多为感性、容性混合负载，瞬时启动电流大、负载波动频繁，且户外基站、野外通信站点常年面临高温、高湿、温差剧变、电网波动等复杂环境。若仅以基础功率为选型标准，容易出现电源负载冗余不足、带载能力虚标、工况适配性差等问题，长期运行下会引发电压不稳、波形畸变、频繁保护停机等故障，轻则加速通信设备老化，重则造成信号中断、数据丢失，影响通信网络正常运转。真正专业的选型逻辑，需要结合场景工况、负载特性、运行环境、备电需求综合研判，这也是能华机电电源始终坚守的选型服务理念，拒绝粗放式参数匹配，以场景化、定制化选型思路规避适配隐患。</span>
@@ -125,7 +127,7 @@
   <div class="bottom"><span>© 2026 济南能华机电设备有限公司 · nbq.nhpwr.com</span><span>济南市高新区联合财富广场1号楼1506</span></div>
 </div></footer>
 <div class="float-cs">
-  <div class="cs-panel" id="csPanel">
+  <div class="cs-panel off" id="csPanel">
     <button class="cs-close" id="csClose" aria-label="close">✕</button>
     <div class="cs-head"><b>扫码加微信</b><span>18766446695</span></div>
     <div class="cs-body"><div class="qr"><img src="/assets/wechat-qr.jpg" alt="WeChat QR"></div>
@@ -140,6 +142,7 @@
 </div>
 <script>
 (function(){var b=document.getElementById('csBtn'),p=document.getElementById('csPanel'),c=document.getElementById('csClose');
+if(p&&window.matchMedia&&window.matchMedia('(min-width:1081px)').matches){p.classList.remove('off')}
 b&&b.addEventListener('click',function(){p.classList.toggle('off')});c&&c.addEventListener('click',function(){p.classList.add('off')});
 var burger=document.getElementById('mnav'),close=document.getElementById('mnavClose');
 document.querySelectorAll('.burger').forEach(function(x){x.addEventListener('click',function(){burger.classList.add('on')})});

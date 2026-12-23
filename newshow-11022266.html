@@ -39,6 +39,7 @@
     <li><a href="/about.html" >关于我们</a></li>
     <li><a href="/contact.html" >联系我们</a></li>
   </ul>
+  <button class="burger" id="burgerBtn" aria-label="menu"><span></span><span></span><span></span></button>
   <div class="hd-cta">
     <a class="lang-sw" href="https://nbq.nhpwr.com/en/" style="margin-right:12px;font-size:13px;font-weight:600;color:#5b6b7c;border:1px solid #d7e0ea;border-radius:16px;padding:4px 10px;white-space:nowrap">EN</a>
     <div class="hd-tel"><span>服务热线</span><b>0531-68684888</b></div>
@@ -48,6 +49,7 @@
 <div class="mnav" id="mnav">
   <div class="mnav-h"><b>能华机电</b><button id="mnavClose" aria-label="close">✕</button></div>
   <a href="/">首页</a><a href="/products.html">产品中心</a>
+  <a class="sub" href="/products.html#cat-comm">通信电源</a><a class="sub" href="/products.html#cat-inv">逆变器</a><a class="sub" href="/products.html#cat-conv">直流变换器</a><a class="sub" href="/products.html#cat-ups">UPS/EPS 电源系统</a><a class="sub" href="/products.html#cat-custom">定制电源</a>
   <a href="/news.html">资讯中心</a><a href="/about.html">关于我们</a>
   <a href="/contact.html">联系我们</a>
   <div class="mnav-tel">0531-68684888<br>18766446695</div>
@@ -64,7 +66,7 @@
 <span style="font-size:14px;">在5G基站、机房传输设备、边缘算力节点的供电体系中，-48V直流通信电源是公认的行业标准供电心脏，承担市电整流、蓄电池管理、负载持续供电的核心职能。市电波动、高温凝露、电网浪涌、蓄电池老化等风险，都直接考验这套电源系统的稳定性。很多项目选型时只片面对比单价，忽视架构匹配、冗余能力、环境适应性与长期运维成本，为后期基站断网、设备损坏埋下隐患。如何科学、正确地挑选<span style="font-size:18px;">48V通信电源</span>，已经成为通信工程建设中不可忽视的课题。能华机电电源深耕通信高频开关电源研发制造，立足通信行业标准与现场工况，为行业厘清48V通信电源选型的核心逻辑：选型不是简单核对参数清单，而是以可靠性为核心，兼顾负载匹配、冗余架构、防护散热、智能管控与长期服务能力的系统性判断。</span>
 </p>
 <p style="text-align:center;text-indent:2em;">
-<img align="" alt="谈论如何选择正确的48v通信电源" height="500" src="/images/de08cfbab892.jpg" title="谈论如何选择正确的48v通信电源" width="500"/>
+<img align="" alt="谈论如何选择正确的48v通信电源" src="/images/de08cfbab892.jpg" title="谈论如何选择正确的48v通信电源"/>
 </p>
 <p style="text-indent:2em;">
 <span style="font-size:14px;">正确选型的第一要义，是立足真实负载，做好功率容量核算与系统架构匹配。通信电源的根本任务是稳定承载后端通信设备，容量预估偏差是选型蕞常见的误区。不少工程仅按照当前设备额定功率选配电源，不留余量，忽略5G射频单元瞬时冲击功耗、后期扩容新增设备、高温降额运行等客观因素，电源长期满负荷运行，加速器件老化，故障概率大幅上升。选型之初，必须完整统计稳态负载、峰值冲击电流，预留合理功率冗余，兼顾N+1/N+2冗余配置需求。同时要分清系统形态：嵌入式小电源适合一体化机柜、微基站；大容量电源系统适用于核心机房、汇聚站点。能华机电电源48V通信整流模块支持标准化并联均流，模块功率规格丰富，适配微站、室外柜、中心机房等不同场景，可根据负载规模灵活组合，既不造成资源闲置浪费，也不会出现供电能力不足的窘境。除功率之外，电压调节范围、功率因数、谐波指标同样不能轻视，优质48V整流模块具备宽交流输入范围，适配偏远地区电压不稳、发电机供电等复杂电网环境，高功率因数设计减少谐波污染，保护前端配电和蓄电池组。</span>
@@ -137,7 +139,7 @@
   <div class="bottom"><span>© 2026 济南能华机电设备有限公司 · nbq.nhpwr.com</span><span>济南市高新区联合财富广场1号楼1506</span></div>
 </div></footer>
 <div class="float-cs">
-  <div class="cs-panel" id="csPanel">
+  <div class="cs-panel off" id="csPanel">
     <button class="cs-close" id="csClose" aria-label="close">✕</button>
     <div class="cs-head"><b>扫码加微信</b><span>18766446695</span></div>
     <div class="cs-body"><div class="qr"><img src="/assets/wechat-qr.jpg" alt="WeChat QR"></div>
@@ -152,6 +154,7 @@
 </div>
 <script>
 (function(){var b=document.getElementById('csBtn'),p=document.getElementById('csPanel'),c=document.getElementById('csClose');
+if(p&&window.matchMedia&&window.matchMedia('(min-width:1081px)').matches){p.classList.remove('off')}
 b&&b.addEventListener('click',function(){p.classList.toggle('off')});c&&c.addEventListener('click',function(){p.classList.add('off')});
 var burger=document.getElementById('mnav'),close=document.getElementById('mnavClose');
 document.querySelectorAll('.burger').forEach(function(x){x.addEventListener('click',function(){burger.classList.add('on')})});

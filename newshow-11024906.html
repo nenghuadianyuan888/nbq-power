@@ -39,6 +39,7 @@
     <li><a href="/about.html" >关于我们</a></li>
     <li><a href="/contact.html" >联系我们</a></li>
   </ul>
+  <button class="burger" id="burgerBtn" aria-label="menu"><span></span><span></span><span></span></button>
   <div class="hd-cta">
     <a class="lang-sw" href="https://nbq.nhpwr.com/en/" style="margin-right:12px;font-size:13px;font-weight:600;color:#5b6b7c;border:1px solid #d7e0ea;border-radius:16px;padding:4px 10px;white-space:nowrap">EN</a>
     <div class="hd-tel"><span>服务热线</span><b>0531-68684888</b></div>
@@ -48,6 +49,7 @@
 <div class="mnav" id="mnav">
   <div class="mnav-h"><b>能华机电</b><button id="mnavClose" aria-label="close">✕</button></div>
   <a href="/">首页</a><a href="/products.html">产品中心</a>
+  <a class="sub" href="/products.html#cat-comm">通信电源</a><a class="sub" href="/products.html#cat-inv">逆变器</a><a class="sub" href="/products.html#cat-conv">直流变换器</a><a class="sub" href="/products.html#cat-ups">UPS/EPS 电源系统</a><a class="sub" href="/products.html#cat-custom">定制电源</a>
   <a href="/news.html">资讯中心</a><a href="/about.html">关于我们</a>
   <a href="/contact.html">联系我们</a>
   <div class="mnav-tel">0531-68684888<br>18766446695</div>
@@ -64,7 +66,7 @@
 <span style="font-size:14px;"><span style="font-size:18px;">嵌入式直流通信电源</span>是5G基站、机房、电力配电站核心供电单元，整机内部并非依靠单一稳压电路实现输出稳定，而是由主功率稳压回路、辅助电源稳压支路、板载小信号稳压电路协同构成分级稳压体系。不同稳压拓扑各司其职，兼顾大功率变换、低噪声采样、保护控制等需求，任何一路稳压电路参数失配，都会造成输出漂移、纹波超标、保护误触发，直接威胁通信设备供电安全。能华机电电源在嵌入式直流通信电源研发中，坚持分级稳压架构设计思路，结合通信行业-48V供电标准，对各类稳压电路的拓扑选型、环路补偿、工况适配做精细化调校，在紧凑的嵌入式模块空间内实现高效率、高稳定度的直流供电。</span>
 </p>
 <p style="text-align:center;text-indent:2em;">
-<img align="" alt="嵌入式直流通信电源内部各个稳压电路的设计和应用" height="500" src="/images/02020928d4f0.jpg" title="嵌入式直流通信电源内部各个稳压电路的设计和应用" width="500"/>
+<img align="" alt="嵌入式直流通信电源内部各个稳压电路的设计和应用" src="/images/02020928d4f0.jpg" title="嵌入式直流通信电源内部各个稳压电路的设计和应用"/>
 </p>
 <p style="text-indent:2em;">
 <span style="font-size:14px;">主功率级稳压电路，是嵌入式直流通信电源的核心骨架，承担市电整流后向-48V主母线稳压输出的重任。通信嵌入式电源主流采用高频隔离开关稳压拓扑，以反激、正激、全桥、LLC谐振变换器为主，依靠PWM或者数字DPWM闭环稳压。其稳压原理是通过采样输出母线电压，与基准电压做误差比较，控制器动态调节功率管导通占空比，抵消输入电压波动、负载突变带来的电压变化。该类稳压电路优势明显，功率转换效率高，适合几十安至上百安的大功率输出，能够适配蓄电池浮充、均充、放电三种模式下的电压自动调整。通信场景对动态响应要求严苛：市电波动、负载突增突减时，稳压环路必须快速收敛，抑制电压过冲与跌落。环路补偿网络是主稳压电路设计难点，补偿参数不当，轻则稳态精度变差、纹波变大，重则环路振荡，模块间歇告警甚至停机。能华机电电源的嵌入式直流电源主稳压环路采用数字控制方案，可根据输入、负载、温度动态调整补偿参数，在36V～75V宽输入区间内，保证-48V母线稳压精度满足通信标准，适配电池充放电全过程的电压变化。</span>
@@ -137,7 +139,7 @@
   <div class="bottom"><span>© 2026 济南能华机电设备有限公司 · nbq.nhpwr.com</span><span>济南市高新区联合财富广场1号楼1506</span></div>
 </div></footer>
 <div class="float-cs">
-  <div class="cs-panel" id="csPanel">
+  <div class="cs-panel off" id="csPanel">
     <button class="cs-close" id="csClose" aria-label="close">✕</button>
     <div class="cs-head"><b>扫码加微信</b><span>18766446695</span></div>
     <div class="cs-body"><div class="qr"><img src="/assets/wechat-qr.jpg" alt="WeChat QR"></div>
@@ -152,6 +154,7 @@
 </div>
 <script>
 (function(){var b=document.getElementById('csBtn'),p=document.getElementById('csPanel'),c=document.getElementById('csClose');
+if(p&&window.matchMedia&&window.matchMedia('(min-width:1081px)').matches){p.classList.remove('off')}
 b&&b.addEventListener('click',function(){p.classList.toggle('off')});c&&c.addEventListener('click',function(){p.classList.add('off')});
 var burger=document.getElementById('mnav'),close=document.getElementById('mnavClose');
 document.querySelectorAll('.burger').forEach(function(x){x.addEventListener('click',function(){burger.classList.add('on')})});

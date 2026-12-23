@@ -39,6 +39,7 @@
     <li><a href="/about.html" >关于我们</a></li>
     <li><a href="/contact.html" >联系我们</a></li>
   </ul>
+  <button class="burger" id="burgerBtn" aria-label="menu"><span></span><span></span><span></span></button>
   <div class="hd-cta">
     <a class="lang-sw" href="https://nbq.nhpwr.com/en/" style="margin-right:12px;font-size:13px;font-weight:600;color:#5b6b7c;border:1px solid #d7e0ea;border-radius:16px;padding:4px 10px;white-space:nowrap">EN</a>
     <div class="hd-tel"><span>服务热线</span><b>0531-68684888</b></div>
@@ -48,6 +49,7 @@
 <div class="mnav" id="mnav">
   <div class="mnav-h"><b>能华机电</b><button id="mnavClose" aria-label="close">✕</button></div>
   <a href="/">首页</a><a href="/products.html">产品中心</a>
+  <a class="sub" href="/products.html#cat-comm">通信电源</a><a class="sub" href="/products.html#cat-inv">逆变器</a><a class="sub" href="/products.html#cat-conv">直流变换器</a><a class="sub" href="/products.html#cat-ups">UPS/EPS 电源系统</a><a class="sub" href="/products.html#cat-custom">定制电源</a>
   <a href="/news.html">资讯中心</a><a href="/about.html">关于我们</a>
   <a href="/contact.html">联系我们</a>
   <div class="mnav-tel">0531-68684888<br>18766446695</div>
@@ -64,7 +66,7 @@
 <span style="font-size:14px;">在现代通信基站、机房数据设备、智能亮化系统与工业自控场景中，<span style="font-size:18px;">48V通信电源</span>是不可或缺的核心供电基石。通信设备对供电品质有着极致要求，电压波动、杂波干扰、供电不稳，都会造成信号传输异常、设备死机、硬件烧毁等严重故障。稳压是48V通信电源蕞核心、蕞基础、蕞关键的功能，也是其区别于普通开关电源的核心特质。很多人仅知其稳压好用，却不知其稳压运行的底层逻辑与技术精髓。深耕通信电源研发、生产与技术迭代的能华机电电源，依托多年工程技术沉淀，深度拆解48V通信稳压电源的完整工作机制，阐释其如何实现高精度、不间断、抗干扰的稳压输出，印证其在通信与工业领域的不可替代价值。</span>
 </p>
 <p style="text-align:center;text-indent:2em;">
-<img align="" alt="48v通信电源详解稳压电源是怎样工作的" height="667" src="/images/bc85d57da547.jpg" title="48v通信电源详解稳压电源是怎样工作的" width="500"/>
+<img align="" alt="48v通信电源详解稳压电源是怎样工作的" src="/images/bc85d57da547.jpg" title="48v通信电源详解稳压电源是怎样工作的"/>
 </p>
 <p style="text-indent:2em;">
 <span style="font-size:14px;">48V通信稳压电源的核心工作逻辑，是依托闭环负反馈控制系统，实现动态纠偏、恒定输出。普通开关电源无精准反馈机制，输入电压波动、负载大小变化时，输出电压会随之升降，供电稳定性极差。而专注48V通信稳压电源的核心原理，在于“采样—对比—校正—输出”的闭环运行体系，这也是其稳压功能的底层支撑。电源工作时，内置高精度电压采样电路会实时采集输出端电压信号，将模拟电压数据传输至主控芯片，芯片将实时采样值与内部基准电压值进行高速比对。当电网输入电压偏高、或负载减小导致输出电压高于48V额定值时，主控芯片即刻调节开关管导通占空比，降低能量传输，拉低输出电压；当输入电压偏低、或负载增大导致输出压降时，芯片自动加大导通占空比，提升能量补给，抬高输出电压。毫秒级的动态调节循环，让电源无论面对电网波动、负载动态变化，始终将输出电压牢牢锁定在标准48V区间，实现高精度稳压输出。</span>
@@ -131,7 +133,7 @@
   <div class="bottom"><span>© 2026 济南能华机电设备有限公司 · nbq.nhpwr.com</span><span>济南市高新区联合财富广场1号楼1506</span></div>
 </div></footer>
 <div class="float-cs">
-  <div class="cs-panel" id="csPanel">
+  <div class="cs-panel off" id="csPanel">
     <button class="cs-close" id="csClose" aria-label="close">✕</button>
     <div class="cs-head"><b>扫码加微信</b><span>18766446695</span></div>
     <div class="cs-body"><div class="qr"><img src="/assets/wechat-qr.jpg" alt="WeChat QR"></div>
@@ -146,6 +148,7 @@
 </div>
 <script>
 (function(){var b=document.getElementById('csBtn'),p=document.getElementById('csPanel'),c=document.getElementById('csClose');
+if(p&&window.matchMedia&&window.matchMedia('(min-width:1081px)').matches){p.classList.remove('off')}
 b&&b.addEventListener('click',function(){p.classList.toggle('off')});c&&c.addEventListener('click',function(){p.classList.add('off')});
 var burger=document.getElementById('mnav'),close=document.getElementById('mnavClose');
 document.querySelectorAll('.burger').forEach(function(x){x.addEventListener('click',function(){burger.classList.add('on')})});

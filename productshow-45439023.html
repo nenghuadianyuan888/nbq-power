@@ -39,6 +39,7 @@
     <li><a href="/about.html" >关于我们</a></li>
     <li><a href="/contact.html" >联系我们</a></li>
   </ul>
+  <button class="burger" id="burgerBtn" aria-label="menu"><span></span><span></span><span></span></button>
   <div class="hd-cta">
     <a class="lang-sw" href="https://nbq.nhpwr.com/en/" style="margin-right:12px;font-size:13px;font-weight:600;color:#5b6b7c;border:1px solid #d7e0ea;border-radius:16px;padding:4px 10px;white-space:nowrap">EN</a>
     <div class="hd-tel"><span>服务热线</span><b>0531-68684888</b></div>
@@ -48,6 +49,7 @@
 <div class="mnav" id="mnav">
   <div class="mnav-h"><b>能华机电</b><button id="mnavClose" aria-label="close">✕</button></div>
   <a href="/">首页</a><a href="/products.html">产品中心</a>
+  <a class="sub" href="/products.html#cat-comm">通信电源</a><a class="sub" href="/products.html#cat-inv">逆变器</a><a class="sub" href="/products.html#cat-conv">直流变换器</a><a class="sub" href="/products.html#cat-ups">UPS/EPS 电源系统</a><a class="sub" href="/products.html#cat-custom">定制电源</a>
   <a href="/news.html">资讯中心</a><a href="/about.html">关于我们</a>
   <a href="/contact.html">联系我们</a>
   <div class="mnav-tel">0531-68684888<br>18766446695</div>
@@ -96,10 +98,10 @@ DC220V转DC48VDC/DC电力通信电源转换器采用无损伤热插拔技术，�
 <p> 模块的工作温度范围宽，环境适应能力 </p>
 <p> 无损伤热插拔，在线维护，方便快捷 </p>
 <p>
-<img align="" alt="" height="375" src="/images/b765e8e5b26e.jpg" width="750"/>
+<img align="" alt="" src="/images/b765e8e5b26e.jpg"/>
 </p>
 <p> 二、DC220V转DC48VDC/DC电力通信电源转换器输入特性 </p>
-<table border="0" bordercolor="#337FE5" class="ke-zeroborder" style="width:750px;">
+<div class="table-wrap"><table border="0" bordercolor="#337FE5" class="ke-zeroborder" style="width:750px;">
 <tbody>
 <tr>
 <td style="background-color:#337FE5;">
@@ -157,9 +159,9 @@ DC220V转DC48VDC/DC电力通信电源转换器采用无损伤热插拔技术，�
 </td>
 </tr>
 </tbody>
-</table> <p> 三、DC220V转DC48VDC/DC电力通信电源转换器技术特点 </p>
+</table></div> <p> 三、DC220V转DC48VDC/DC电力通信电源转换器技术特点 </p>
 <p> 1、基本输出特性 </p>
-<table border="0" class="ke-zeroborder" style="width:750px;">
+<div class="table-wrap"><table border="0" class="ke-zeroborder" style="width:750px;">
 <tbody>
 <tr>
 <td style="background-color:#337FE5;">
@@ -208,7 +210,7 @@ DC220V转DC48VDC/DC电力通信电源转换器采用无损伤热插拔技术，�
 </td>
 </tr>
 </tbody>
-</table> <p> 备注：纹波测试需在额定输入/输出，且在输出端加并0.1uF薄膜电容和10uF/50V高频电解电容各一个，示波器带宽为20MHｚ进行测量。 </p>
+</table></div> <p> 备注：纹波测试需在额定输入/输出，且在输出端加并0.1uF薄膜电容和10uF/50V高频电解电容各一个，示波器带宽为20MHｚ进行测量。 </p>
 </blockquote>
 <p> 220V转48V直流变换器的具体技术参数，可向我司业务人员咨询。我司生产的220V转48V直流变换器质量稳定可靠，交货响应速度迅速；能华机电公司定能 成为您合作供应商。
 </p></p>
@@ -249,7 +251,7 @@ DC220V转DC48VDC/DC电力通信电源转换器采用无损伤热插拔技术，�
   <div class="bottom"><span>© 2026 济南能华机电设备有限公司 · nbq.nhpwr.com</span><span>济南市高新区联合财富广场1号楼1506</span></div>
 </div></footer>
 <div class="float-cs">
-  <div class="cs-panel" id="csPanel">
+  <div class="cs-panel off" id="csPanel">
     <button class="cs-close" id="csClose" aria-label="close">✕</button>
     <div class="cs-head"><b>扫码加微信</b><span>18766446695</span></div>
     <div class="cs-body"><div class="qr"><img src="/assets/wechat-qr.jpg" alt="WeChat QR"></div>
@@ -264,6 +266,7 @@ DC220V转DC48VDC/DC电力通信电源转换器采用无损伤热插拔技术，�
 </div>
 <script>
 (function(){var b=document.getElementById('csBtn'),p=document.getElementById('csPanel'),c=document.getElementById('csClose');
+if(p&&window.matchMedia&&window.matchMedia('(min-width:1081px)').matches){p.classList.remove('off')}
 b&&b.addEventListener('click',function(){p.classList.toggle('off')});c&&c.addEventListener('click',function(){p.classList.add('off')});
 var burger=document.getElementById('mnav'),close=document.getElementById('mnavClose');
 document.querySelectorAll('.burger').forEach(function(x){x.addEventListener('click',function(){burger.classList.add('on')})});

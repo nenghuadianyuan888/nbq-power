@@ -39,6 +39,7 @@
     <li><a href="/about.html" >关于我们</a></li>
     <li><a href="/contact.html" >联系我们</a></li>
   </ul>
+  <button class="burger" id="burgerBtn" aria-label="menu"><span></span><span></span><span></span></button>
   <div class="hd-cta">
     <a class="lang-sw" href="https://nbq.nhpwr.com/en/" style="margin-right:12px;font-size:13px;font-weight:600;color:#5b6b7c;border:1px solid #d7e0ea;border-radius:16px;padding:4px 10px;white-space:nowrap">EN</a>
     <div class="hd-tel"><span>服务热线</span><b>0531-68684888</b></div>
@@ -48,6 +49,7 @@
 <div class="mnav" id="mnav">
   <div class="mnav-h"><b>能华机电</b><button id="mnavClose" aria-label="close">✕</button></div>
   <a href="/">首页</a><a href="/products.html">产品中心</a>
+  <a class="sub" href="/products.html#cat-comm">通信电源</a><a class="sub" href="/products.html#cat-inv">逆变器</a><a class="sub" href="/products.html#cat-conv">直流变换器</a><a class="sub" href="/products.html#cat-ups">UPS/EPS 电源系统</a><a class="sub" href="/products.html#cat-custom">定制电源</a>
   <a href="/news.html">资讯中心</a><a href="/about.html">关于我们</a>
   <a href="/contact.html">联系我们</a>
   <div class="mnav-tel">0531-68684888<br>18766446695</div>
@@ -64,7 +66,7 @@
 <span style="font-size:14px;"><span style="font-size:18px;">电力逆变电源</span>是电力系统、新能源电站、工业机房及智能配电工程的核心设备，承担着交直流电能转换、稳压供电、应急保障的关键职能。随着新能源电力体系不断升级，集中式与分布式两大逆变电源方案成为工程主流选型，二者架构不同、性能各异、适配场景悬殊。工程应用中，不少项目因选型偏差，出现能耗偏高、稳定性不足、运维困难、供电容错率低等问题。由此可见，明晰两类逆变电源的性能差异、扬长避短精准选型，是保障电力系统高效、稳定、长效运行的关键。深耕电力电源研发制造多年的能华机电电源，立足各类电力工程实操场景，深耕两种逆变方案的技术迭代与落地应用，以专注产品适配不同供电场景需求，为电力系统稳定运行保驾护航。</span>
 </p>
 <p style="text-align:center;text-indent:2em;">
-<img align="" alt="集中式与分布式电力逆变电源性能比较" height="374" src="/images/5c626baf40bd.jpg" title="集中式与分布式电力逆变电源性能比较" width="500"/>
+<img align="" alt="集中式与分布式电力逆变电源性能比较" src="/images/5c626baf40bd.jpg" title="集中式与分布式电力逆变电源性能比较"/>
 </p>
 <p style="text-indent:2em;">
 <span style="font-size:14px;">从整体运行效率与规模化适配性能来看，集中式逆变电源具备集约化、高效率、低成本的显著优势，适配大型集中供电场景。集中式逆变电源采用单机大功率集成架构，单台设备可承载兆瓦级负荷，电路集成度高、功率损耗低，规模化运行时整体转换效率可达行业高位。其核心优势在于集约化管控，整套系统统一完成电能转换、稳压调控与并网输出，设备集成度高、配套辅机少，能够有效减少线路损耗与设备冗余能耗。在大型荒漠光伏电站、集中式储能电站、大型厂区集中配电等大功率、统一负荷场景中，集中式逆变电源可发挥极致性能，实现规模化高效供电。同时，其整机采购与单瓦运维成本更低，规模化落地经济效益突出。能华机电电源优化集中式逆变电源的功率模块与散热结构，进一步降低满载损耗，保障大型电力项目长期高效稳定运行。</span>
@@ -113,7 +115,7 @@
   <div class="bottom"><span>© 2026 济南能华机电设备有限公司 · nbq.nhpwr.com</span><span>济南市高新区联合财富广场1号楼1506</span></div>
 </div></footer>
 <div class="float-cs">
-  <div class="cs-panel" id="csPanel">
+  <div class="cs-panel off" id="csPanel">
     <button class="cs-close" id="csClose" aria-label="close">✕</button>
     <div class="cs-head"><b>扫码加微信</b><span>18766446695</span></div>
     <div class="cs-body"><div class="qr"><img src="/assets/wechat-qr.jpg" alt="WeChat QR"></div>
@@ -128,6 +130,7 @@
 </div>
 <script>
 (function(){var b=document.getElementById('csBtn'),p=document.getElementById('csPanel'),c=document.getElementById('csClose');
+if(p&&window.matchMedia&&window.matchMedia('(min-width:1081px)').matches){p.classList.remove('off')}
 b&&b.addEventListener('click',function(){p.classList.toggle('off')});c&&c.addEventListener('click',function(){p.classList.add('off')});
 var burger=document.getElementById('mnav'),close=document.getElementById('mnavClose');
 document.querySelectorAll('.burger').forEach(function(x){x.addEventListener('click',function(){burger.classList.add('on')})});

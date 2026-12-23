@@ -39,6 +39,7 @@
     <li><a href="/about.html" >关于我们</a></li>
     <li><a href="/contact.html" >联系我们</a></li>
   </ul>
+  <button class="burger" id="burgerBtn" aria-label="menu"><span></span><span></span><span></span></button>
   <div class="hd-cta">
     <a class="lang-sw" href="https://nbq.nhpwr.com/en/" style="margin-right:12px;font-size:13px;font-weight:600;color:#5b6b7c;border:1px solid #d7e0ea;border-radius:16px;padding:4px 10px;white-space:nowrap">EN</a>
     <div class="hd-tel"><span>服务热线</span><b>0531-68684888</b></div>
@@ -48,6 +49,7 @@
 <div class="mnav" id="mnav">
   <div class="mnav-h"><b>能华机电</b><button id="mnavClose" aria-label="close">✕</button></div>
   <a href="/">首页</a><a href="/products.html">产品中心</a>
+  <a class="sub" href="/products.html#cat-comm">通信电源</a><a class="sub" href="/products.html#cat-inv">逆变器</a><a class="sub" href="/products.html#cat-conv">直流变换器</a><a class="sub" href="/products.html#cat-ups">UPS/EPS 电源系统</a><a class="sub" href="/products.html#cat-custom">定制电源</a>
   <a href="/news.html">资讯中心</a><a href="/about.html">关于我们</a>
   <a href="/contact.html">联系我们</a>
   <div class="mnav-tel">0531-68684888<br>18766446695</div>
@@ -64,7 +66,7 @@
 <span style="font-size:14px;">现代通信网络的全域覆盖，离不开大量部署于露天环境的基站、智慧交通、城市安防、物联网终端等基础设施。相较于室内恒温恒湿、环境稳定的运行条件，室外设备常年直面日晒雨淋、酷暑严寒、沙尘侵蚀、雷电干扰等复杂工况，对供电载体的防护能力、环境适配性、供电稳定性有着更为严苛的专属要求。<span style="font-size:18px;">通信电源柜</span>作为户外通信设备的供电核心与安全屏障，绝非普通室内机柜可替代，盲目选用通用型机柜极易出现柜体锈蚀、进水短路、温控失效、供电中断等故障，直接造成通信信号瘫痪、设备损毁、安防失灵等严重问题。由此可见，唯有符合室外专属工况标准的一体化防护型通信电源柜，才能胜任户外长期运行需求。深耕户外电源设备领域的能华机电电源，精准把握室外场景核心痛点，打造高防护、宽温域、强稳定、智能化的室外专用通信电源柜，成为各类户外通信基础设施长效运行的坚实保障。</span>
 </p>
 <p style="text-align:center;text-indent:2em;">
-<img align="" alt="哪种通信电源柜适合室外使用？" height="500" src="/images/6aafe0f35d94.jpg" title="哪种通信电源柜适合室外使用？" width="500"/>
+<img align="" alt="哪种通信电源柜适合室外使用？" src="/images/6aafe0f35d94.jpg" title="哪种通信电源柜适合室外使用？"/>
 </p>
 <p style="text-indent:2em;">
 <span style="font-size:14px;">工况差异决定设备标准，普通室内通信电源柜先天存在性能短板，完全不适配室外复杂环境。室内机柜依托机房密闭环境，无需应对极端天气与粉尘侵蚀，设计重心仅聚焦于基础配电与空间收纳，防护等级、材质工艺、温控能力均存在明显局限。从核心性能来看，普通机柜防护等级普遍低于IP55，无法抵御暴雨喷淋、沙尘堆积，户外使用极易出现水汽渗入、粉尘积堵问题，造成电路短路、元器件腐蚀老化；在环境耐受层面，室内机柜无宽温适配设计，仅能在常温区间运行，面对夏季户外高温暴晒、冬季极寒低温，极易出现电源模块停机、电池衰减加速、设备启停异常等故障；同时，普通机柜缺乏专注防雷、抗电磁干扰设计，户外雷雨天气与户外复杂电磁环境下，电压浪涌、电磁干扰频发，极易击穿精密供电元件，引发供电故障。此外，室内机柜无智能散热、恒温调控结构，密闭暴晒环境会形成柜内积热，加速设备老化，大幅缩短使用寿命。事实证明，通用室内机柜的设计逻辑与室外工况完全相悖，强行户外使用只会陷入“高故障、高损耗、高运维”的恶性循环，绝非户外场景的可行之选。</span>
@@ -137,7 +139,7 @@
   <div class="bottom"><span>© 2026 济南能华机电设备有限公司 · nbq.nhpwr.com</span><span>济南市高新区联合财富广场1号楼1506</span></div>
 </div></footer>
 <div class="float-cs">
-  <div class="cs-panel" id="csPanel">
+  <div class="cs-panel off" id="csPanel">
     <button class="cs-close" id="csClose" aria-label="close">✕</button>
     <div class="cs-head"><b>扫码加微信</b><span>18766446695</span></div>
     <div class="cs-body"><div class="qr"><img src="/assets/wechat-qr.jpg" alt="WeChat QR"></div>
@@ -152,6 +154,7 @@
 </div>
 <script>
 (function(){var b=document.getElementById('csBtn'),p=document.getElementById('csPanel'),c=document.getElementById('csClose');
+if(p&&window.matchMedia&&window.matchMedia('(min-width:1081px)').matches){p.classList.remove('off')}
 b&&b.addEventListener('click',function(){p.classList.toggle('off')});c&&c.addEventListener('click',function(){p.classList.add('off')});
 var burger=document.getElementById('mnav'),close=document.getElementById('mnavClose');
 document.querySelectorAll('.burger').forEach(function(x){x.addEventListener('click',function(){burger.classList.add('on')})});

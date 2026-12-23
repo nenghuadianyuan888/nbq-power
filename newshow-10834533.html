@@ -39,6 +39,7 @@
     <li><a href="/about.html" >关于我们</a></li>
     <li><a href="/contact.html" >联系我们</a></li>
   </ul>
+  <button class="burger" id="burgerBtn" aria-label="menu"><span></span><span></span><span></span></button>
   <div class="hd-cta">
     <a class="lang-sw" href="https://nbq.nhpwr.com/en/" style="margin-right:12px;font-size:13px;font-weight:600;color:#5b6b7c;border:1px solid #d7e0ea;border-radius:16px;padding:4px 10px;white-space:nowrap">EN</a>
     <div class="hd-tel"><span>服务热线</span><b>0531-68684888</b></div>
@@ -48,6 +49,7 @@
 <div class="mnav" id="mnav">
   <div class="mnav-h"><b>能华机电</b><button id="mnavClose" aria-label="close">✕</button></div>
   <a href="/">首页</a><a href="/products.html">产品中心</a>
+  <a class="sub" href="/products.html#cat-comm">通信电源</a><a class="sub" href="/products.html#cat-inv">逆变器</a><a class="sub" href="/products.html#cat-conv">直流变换器</a><a class="sub" href="/products.html#cat-ups">UPS/EPS 电源系统</a><a class="sub" href="/products.html#cat-custom">定制电源</a>
   <a href="/news.html">资讯中心</a><a href="/about.html">关于我们</a>
   <a href="/contact.html">联系我们</a>
   <div class="mnav-tel">0531-68684888<br>18766446695</div>
@@ -64,7 +66,7 @@
 <span style="font-size:14px;">在数字经济深度渗透、通信网络全域延伸，<span style="font-size:18px;">通信逆变电源</span>作为支撑通信系统稳定运转的核心电力设备，其适配性直接决定通信场景的运行效能与安全保障。随着通信技术向5G化、智能化、场景化迭代，单一规格的电源产品已无法满足多元场景需求，标准化与非标准化通信逆变电源并行发展、各展所长，成为行业发展的必然趋势。二者并非对立关系，而是基于不同场景需求的差异化选择，共同构成通信逆变电源产业的完整生态。作为深耕电源领域、专注集成电源解决方案的企业，能华机电凭借多年研发与实践深刻诠释：唯有精准把握两种类型电源的核心特质，立足场景、双向发力，才能实现技术价值与应用需求的同频共振，为通信产业高质量发展筑牢电力根基。</span>
 </p>
 <p style="text-align:center;text-indent:2em;">
-<img align="" alt="通信逆变电源分为标准化和非标准化两种" height="375" src="/images/56d03357424f.jpg" title="通信逆变电源分为标准化和非标准化两种" width="500"/>
+<img align="" alt="通信逆变电源分为标准化和非标准化两种" src="/images/56d03357424f.jpg" title="通信逆变电源分为标准化和非标准化两种"/>
 </p>
 <p style="text-indent:2em;">
 <span style="font-size:14px;">标准化通信逆变电源，以规范为核心、以高效为优势，成为通用通信场景的最优解，彰显产业规模化发展的底气。标准化通信逆变电源是遵循行业统一标准、采用固定规格参数生产的通用型产品，其核心价值在于“规范、高效、低成本”，完美适配需求相对统一的常规通信场景。按照行业标准研发生产，确保了产品的兼容性与互换性，不同厂家的标准化产品可相互替换，大幅降低了通信运营商的采购、安装与运维成本；规模化生产模式让产品研发与制造成本得到有效控制，价格更具竞争力，同时质量管控更易落地，故障率更低，能够满足大多数通用通信场景的基础电力需求。在常规通信基站、小型数据中心等场景中，标准化通信逆变电源凭借稳定的性能、便捷的运维，成为应用最广泛的选择，为通信网络的规模化部署提供了高效支撑。能华机电深耕标准化产品研发，严格遵循行业标准，打造的标准化通信逆变电源系列，涵盖铁塔专用机架式、48V储能正弦波等多个常规规格，转换效率可达95%以上，具备宽电压输入、强抗干扰等优势，适配全国多数通用通信场景，凭借稳定的品质与亲民的性价比，成为众多通信运营商的优选合作伙伴。</span>
@@ -125,7 +127,7 @@
   <div class="bottom"><span>© 2026 济南能华机电设备有限公司 · nbq.nhpwr.com</span><span>济南市高新区联合财富广场1号楼1506</span></div>
 </div></footer>
 <div class="float-cs">
-  <div class="cs-panel" id="csPanel">
+  <div class="cs-panel off" id="csPanel">
     <button class="cs-close" id="csClose" aria-label="close">✕</button>
     <div class="cs-head"><b>扫码加微信</b><span>18766446695</span></div>
     <div class="cs-body"><div class="qr"><img src="/assets/wechat-qr.jpg" alt="WeChat QR"></div>
@@ -140,6 +142,7 @@
 </div>
 <script>
 (function(){var b=document.getElementById('csBtn'),p=document.getElementById('csPanel'),c=document.getElementById('csClose');
+if(p&&window.matchMedia&&window.matchMedia('(min-width:1081px)').matches){p.classList.remove('off')}
 b&&b.addEventListener('click',function(){p.classList.toggle('off')});c&&c.addEventListener('click',function(){p.classList.add('off')});
 var burger=document.getElementById('mnav'),close=document.getElementById('mnavClose');
 document.querySelectorAll('.burger').forEach(function(x){x.addEventListener('click',function(){burger.classList.add('on')})});

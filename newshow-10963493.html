@@ -39,6 +39,7 @@
     <li><a href="/about.html" >关于我们</a></li>
     <li><a href="/contact.html" >联系我们</a></li>
   </ul>
+  <button class="burger" id="burgerBtn" aria-label="menu"><span></span><span></span><span></span></button>
   <div class="hd-cta">
     <a class="lang-sw" href="https://nbq.nhpwr.com/en/" style="margin-right:12px;font-size:13px;font-weight:600;color:#5b6b7c;border:1px solid #d7e0ea;border-radius:16px;padding:4px 10px;white-space:nowrap">EN</a>
     <div class="hd-tel"><span>服务热线</span><b>0531-68684888</b></div>
@@ -48,6 +49,7 @@
 <div class="mnav" id="mnav">
   <div class="mnav-h"><b>能华机电</b><button id="mnavClose" aria-label="close">✕</button></div>
   <a href="/">首页</a><a href="/products.html">产品中心</a>
+  <a class="sub" href="/products.html#cat-comm">通信电源</a><a class="sub" href="/products.html#cat-inv">逆变器</a><a class="sub" href="/products.html#cat-conv">直流变换器</a><a class="sub" href="/products.html#cat-ups">UPS/EPS 电源系统</a><a class="sub" href="/products.html#cat-custom">定制电源</a>
   <a href="/news.html">资讯中心</a><a href="/about.html">关于我们</a>
   <a href="/contact.html">联系我们</a>
   <div class="mnav-tel">0531-68684888<br>18766446695</div>
@@ -64,7 +66,7 @@
 <span style="font-size:14px;">通信网络是数字时代的基础设施，基站、机房、传输节点时刻不能断电。市电波动、停电、电网浪涌干扰，都有可能造成通信业务中断。在线式工频<span style="font-size:18px;">通信逆变电源</span>，作为通信系统里重要的电能转换与不间断供电设备，承担着把通信直流蓄电池的电能转化为纯净交流电的重任，为空调、监控、服务器、测试仪器等交流负载提供持续可靠电力保障。能华机电电源深耕通信电源领域，在大量机房与基站项目实践中看到，很多工程人员容易混淆工频与高频逆变的差异，对在线式工频通信逆变电源的价值理解片面，只有理清其原理、特性与适用边界，才能真正发挥它在通信供电系统中的核心作用。</span>
 </p>
 <p style="text-align:center;text-indent:2em;">
-<img align="" alt="读懂在线式工频通信逆变电源，筑牢通信基础设施供电根基" height="375" src="/images/56d03357424f.jpg" title="读懂在线式工频通信逆变电源，筑牢通信基础设施供电根基" width="500"/>
+<img align="" alt="读懂在线式工频通信逆变电源，筑牢通信基础设施供电根基" src="/images/56d03357424f.jpg" title="读懂在线式工频通信逆变电源，筑牢通信基础设施供电根基"/>
 </p>
 <p style="text-indent:2em;">
 <span style="font-size:14px;">在线式工频通信逆变电源，核心在于 “在线双变换架构” 与 “工频隔离变压器” 两大关键特征，这也是区别于普通后备式逆变器、高频逆变电源的根本所在。所谓在线式，代表无论市电是否正常，后端负载始终经过逆变器变换供电，市电经过整流变为直流，再由逆变器重新逆变成标准正弦交流电输出；市电异常中断时，系统无缝切换，由通信蓄电池组提供直流能源继续逆变输出，切换过程几乎无断电间隙，保障负载持续运行。工频隔离变压器是整机的核心部件，以 50Hz 电网工频工作，实现电气隔离、电压变换、滤波抗干扰多重功能，隔离电网侧的浪涌、尖峰、谐波干扰，避免干扰传导至通信设备，同时也规避直流分量窜入交流回路带来的安全隐患。能华机电电源在线式工频通信逆变电源，采用 DSP 数字化控制与 SPWM 逆变技术，输出低失真纯正弦波，适配通信行业严苛用电标准，为无人值守通信站点提供稳定电能输出。</span>
@@ -125,7 +127,7 @@
   <div class="bottom"><span>© 2026 济南能华机电设备有限公司 · nbq.nhpwr.com</span><span>济南市高新区联合财富广场1号楼1506</span></div>
 </div></footer>
 <div class="float-cs">
-  <div class="cs-panel" id="csPanel">
+  <div class="cs-panel off" id="csPanel">
     <button class="cs-close" id="csClose" aria-label="close">✕</button>
     <div class="cs-head"><b>扫码加微信</b><span>18766446695</span></div>
     <div class="cs-body"><div class="qr"><img src="/assets/wechat-qr.jpg" alt="WeChat QR"></div>
@@ -140,6 +142,7 @@
 </div>
 <script>
 (function(){var b=document.getElementById('csBtn'),p=document.getElementById('csPanel'),c=document.getElementById('csClose');
+if(p&&window.matchMedia&&window.matchMedia('(min-width:1081px)').matches){p.classList.remove('off')}
 b&&b.addEventListener('click',function(){p.classList.toggle('off')});c&&c.addEventListener('click',function(){p.classList.add('off')});
 var burger=document.getElementById('mnav'),close=document.getElementById('mnavClose');
 document.querySelectorAll('.burger').forEach(function(x){x.addEventListener('click',function(){burger.classList.add('on')})});

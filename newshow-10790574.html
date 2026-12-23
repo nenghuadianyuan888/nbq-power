@@ -39,6 +39,7 @@
     <li><a href="/about.html" >关于我们</a></li>
     <li><a href="/contact.html" >联系我们</a></li>
   </ul>
+  <button class="burger" id="burgerBtn" aria-label="menu"><span></span><span></span><span></span></button>
   <div class="hd-cta">
     <a class="lang-sw" href="https://nbq.nhpwr.com/en/" style="margin-right:12px;font-size:13px;font-weight:600;color:#5b6b7c;border:1px solid #d7e0ea;border-radius:16px;padding:4px 10px;white-space:nowrap">EN</a>
     <div class="hd-tel"><span>服务热线</span><b>0531-68684888</b></div>
@@ -48,6 +49,7 @@
 <div class="mnav" id="mnav">
   <div class="mnav-h"><b>能华机电</b><button id="mnavClose" aria-label="close">✕</button></div>
   <a href="/">首页</a><a href="/products.html">产品中心</a>
+  <a class="sub" href="/products.html#cat-comm">通信电源</a><a class="sub" href="/products.html#cat-inv">逆变器</a><a class="sub" href="/products.html#cat-conv">直流变换器</a><a class="sub" href="/products.html#cat-ups">UPS/EPS 电源系统</a><a class="sub" href="/products.html#cat-custom">定制电源</a>
   <a href="/news.html">资讯中心</a><a href="/about.html">关于我们</a>
   <a href="/contact.html">联系我们</a>
   <div class="mnav-tel">0531-68684888<br>18766446695</div>
@@ -64,7 +66,7 @@
 <span style="font-size:14px;">在5G、边缘计算快速发展的当下，<span style="font-size:18px;">嵌入式通信电源</span>作为通信设备的“隐形心脏”，直接嵌入设备机框或主板，为交换机、路由器、基站等设备提供稳定供电，其选型的科学性直接决定通信系统的稳定性、节能性与使用寿命。初次选择嵌入式通信电源时，许多用户易陷入“只看价格、忽视核心需求”的误区，导致设备运行故障频发、维护成本攀升。济南能华机电设备有限公司深耕电力照明与通信配套领域多年，凭借丰富的研发生产经验与对行业需求的深刻洞察，明确了初次选型需重点考量的核心问题，既为用户提供专注指引，也彰显了企业坚守品质、赋能行业的责任担当。</span>
 </p>
 <p style="text-align:center;text-indent:2em;">
-<img align="" alt="初次选择嵌入式通信电源需要考虑哪些问题" height="500" src="/images/31204257fb85.jpg" title="初次选择嵌入式通信电源需要考虑哪些问题" width="500"/>
+<img align="" alt="初次选择嵌入式通信电源需要考虑哪些问题" src="/images/31204257fb85.jpg" title="初次选择嵌入式通信电源需要考虑哪些问题"/>
 </p>
 <p style="text-indent:2em;">
 <span style="font-size:14px;">初次选择嵌入式通信电源，首要考量核心参数适配性，这是确保电源与设备协同运行的基础，也是能华机电电源始终强调的选型原则。嵌入式通信电源的核心参数直接决定其适配能力，其中输入范围、输出功率、效率与功率密度是关键。输入范围越宽，越能适应电网波动，避免因电压不稳导致设备停机，尤其适合户外基站、工业通信等复杂供电环境；输出功率需预留20%-30%余量，既能应对负载峰值，也为未来设备扩容预留空间，避免功率不足导致的电源过载损坏；效率与功率密度则直接关系到节能效果与安装空间，高效电源（效率≥95%）可大幅降低能耗，高功率密度设计则能节省机柜空间，契合数据中心、边缘节点等空间宝贵的场景需求。能华机电电源在配套通信电源研发中，严格遵循参数适配原则，其嵌入式通信电源系列均采用宽电压输入设计，输出功率按需定制，效率蕞高可达97%，功率密度远超行业平均水平，完满适配各类通信设备的供电需求，为用户初次选型提供了可靠参考。</span>
@@ -131,7 +133,7 @@
   <div class="bottom"><span>© 2026 济南能华机电设备有限公司 · nbq.nhpwr.com</span><span>济南市高新区联合财富广场1号楼1506</span></div>
 </div></footer>
 <div class="float-cs">
-  <div class="cs-panel" id="csPanel">
+  <div class="cs-panel off" id="csPanel">
     <button class="cs-close" id="csClose" aria-label="close">✕</button>
     <div class="cs-head"><b>扫码加微信</b><span>18766446695</span></div>
     <div class="cs-body"><div class="qr"><img src="/assets/wechat-qr.jpg" alt="WeChat QR"></div>
@@ -146,6 +148,7 @@
 </div>
 <script>
 (function(){var b=document.getElementById('csBtn'),p=document.getElementById('csPanel'),c=document.getElementById('csClose');
+if(p&&window.matchMedia&&window.matchMedia('(min-width:1081px)').matches){p.classList.remove('off')}
 b&&b.addEventListener('click',function(){p.classList.toggle('off')});c&&c.addEventListener('click',function(){p.classList.add('off')});
 var burger=document.getElementById('mnav'),close=document.getElementById('mnavClose');
 document.querySelectorAll('.burger').forEach(function(x){x.addEventListener('click',function(){burger.classList.add('on')})});

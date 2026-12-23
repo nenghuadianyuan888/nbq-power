@@ -39,6 +39,7 @@
     <li><a href="/about.html" >关于我们</a></li>
     <li><a href="/contact.html" >联系我们</a></li>
   </ul>
+  <button class="burger" id="burgerBtn" aria-label="menu"><span></span><span></span><span></span></button>
   <div class="hd-cta">
     <a class="lang-sw" href="https://nbq.nhpwr.com/en/" style="margin-right:12px;font-size:13px;font-weight:600;color:#5b6b7c;border:1px solid #d7e0ea;border-radius:16px;padding:4px 10px;white-space:nowrap">EN</a>
     <div class="hd-tel"><span>服务热线</span><b>0531-68684888</b></div>
@@ -48,6 +49,7 @@
 <div class="mnav" id="mnav">
   <div class="mnav-h"><b>能华机电</b><button id="mnavClose" aria-label="close">✕</button></div>
   <a href="/">首页</a><a href="/products.html">产品中心</a>
+  <a class="sub" href="/products.html#cat-comm">通信电源</a><a class="sub" href="/products.html#cat-inv">逆变器</a><a class="sub" href="/products.html#cat-conv">直流变换器</a><a class="sub" href="/products.html#cat-ups">UPS/EPS 电源系统</a><a class="sub" href="/products.html#cat-custom">定制电源</a>
   <a href="/news.html">资讯中心</a><a href="/about.html">关于我们</a>
   <a href="/contact.html">联系我们</a>
   <div class="mnav-tel">0531-68684888<br>18766446695</div>
@@ -64,7 +66,7 @@
 <span style="font-size:14px;">通信网络是数字时代的基础设施，而<span style="font-size:18px;">嵌入式直流通信电源</span>，则是通信基站、机房传输设备、边缘算力节点的 “动力心脏”。区别于普通工业电源，它嵌入机架、紧凑集成、长期不间断运行，一旦品质失稳，会直接造成通信断链、业务中断，对网络可靠性形成致命冲击。梳理嵌入式直流通信电源的品质目标，厘清其底层根本品质要求，是电源制造企业立身之本，也是能华机电电源深耕通信供电赛道多年，始终恪守的技术准则与质量信仰。</span>
 </p>
 <p style="text-align:center;text-indent:2em;">
-<img align="" alt="嵌入式直流通信电源的品质目标根本品质请求形式总结" height="500" src="/images/acc6190b0ae9.jpg" title="嵌入式直流通信电源的品质目标根本品质请求形式总结" width="500"/>
+<img align="" alt="嵌入式直流通信电源的品质目标根本品质请求形式总结" src="/images/acc6190b0ae9.jpg" title="嵌入式直流通信电源的品质目标根本品质请求形式总结"/>
 </p>
 <p style="text-indent:2em;">
 <span style="font-size:14px;">嵌入式直流通信电源的核心品质目标，一言以蔽之，就是在复杂多变的现场工况下，持续稳定、安全可控、高效节能、易维可靠，支撑通信系统实现高可用供电。通信行业对供电可用性有着严苛标准，追求近乎不间断的供电保障，这一定位决定了嵌入式直流通信电源不能只满足基础电气输出，而要构建一套覆盖性能、安全、环境、智能、寿命的完整品质体系。品质目标不是纸面参数的堆砌，而是面向现场应用的承诺：宽幅市电波动、高低温机柜环境、雷击浪涌、负载突变、电池充放电切换等各类异常场景下，电源都能够稳定输出合格直流电能，故障可隔离、风险不扩散、运维可感知，兼顾长期运行的经济性与全生命周期价值。围绕这一总目标，能华机电电源在产品研发、器件选型、电路验证、整机测试各环节，把品质目标拆解为可落地、可检验、可追溯的技术要求，让品质从理念转化为产品的固有属性。</span>
@@ -149,7 +151,7 @@
   <div class="bottom"><span>© 2026 济南能华机电设备有限公司 · nbq.nhpwr.com</span><span>济南市高新区联合财富广场1号楼1506</span></div>
 </div></footer>
 <div class="float-cs">
-  <div class="cs-panel" id="csPanel">
+  <div class="cs-panel off" id="csPanel">
     <button class="cs-close" id="csClose" aria-label="close">✕</button>
     <div class="cs-head"><b>扫码加微信</b><span>18766446695</span></div>
     <div class="cs-body"><div class="qr"><img src="/assets/wechat-qr.jpg" alt="WeChat QR"></div>
@@ -164,6 +166,7 @@
 </div>
 <script>
 (function(){var b=document.getElementById('csBtn'),p=document.getElementById('csPanel'),c=document.getElementById('csClose');
+if(p&&window.matchMedia&&window.matchMedia('(min-width:1081px)').matches){p.classList.remove('off')}
 b&&b.addEventListener('click',function(){p.classList.toggle('off')});c&&c.addEventListener('click',function(){p.classList.add('off')});
 var burger=document.getElementById('mnav'),close=document.getElementById('mnavClose');
 document.querySelectorAll('.burger').forEach(function(x){x.addEventListener('click',function(){burger.classList.add('on')})});

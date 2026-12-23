@@ -39,6 +39,7 @@
     <li><a href="/about.html" >关于我们</a></li>
     <li><a href="/contact.html" >联系我们</a></li>
   </ul>
+  <button class="burger" id="burgerBtn" aria-label="menu"><span></span><span></span><span></span></button>
   <div class="hd-cta">
     <a class="lang-sw" href="https://nbq.nhpwr.com/en/" style="margin-right:12px;font-size:13px;font-weight:600;color:#5b6b7c;border:1px solid #d7e0ea;border-radius:16px;padding:4px 10px;white-space:nowrap">EN</a>
     <div class="hd-tel"><span>服务热线</span><b>0531-68684888</b></div>
@@ -48,6 +49,7 @@
 <div class="mnav" id="mnav">
   <div class="mnav-h"><b>能华机电</b><button id="mnavClose" aria-label="close">✕</button></div>
   <a href="/">首页</a><a href="/products.html">产品中心</a>
+  <a class="sub" href="/products.html#cat-comm">通信电源</a><a class="sub" href="/products.html#cat-inv">逆变器</a><a class="sub" href="/products.html#cat-conv">直流变换器</a><a class="sub" href="/products.html#cat-ups">UPS/EPS 电源系统</a><a class="sub" href="/products.html#cat-custom">定制电源</a>
   <a href="/news.html">资讯中心</a><a href="/about.html">关于我们</a>
   <a href="/contact.html">联系我们</a>
   <div class="mnav-tel">0531-68684888<br>18766446695</div>
@@ -64,7 +66,7 @@
 <span style="font-size:14px;"><span style="font-size:18px;">嵌入式直流通信电源</span>是机房、基站、电力站点里主流的供电单元，体积紧凑、适配机柜安装，以稳定的-48V直流输出为通信设备保驾护航。在一些特殊工程场景，单一模块电压无法满足负载需求，工程师会采用多台嵌入式直流通信电源串联的方式抬升总输出电压。但串联绝非简单的首尾相接，它打破了单机出厂时的电位、隔离、保护边界，稍有疏忽便会出现分压失衡、器件击穿、保护紊乱甚至整机烧毁。能华机电电源深耕嵌入式直流通信电源研发，在方案落地、现场调试中总结标准化串联应用准则，提醒行业从业者正视串联工况的特殊性，守住供电系统稳定与安全的底线。</span>
 </p>
 <p style="text-align:center;text-indent:2em;">
-<img align="" alt="嵌入式直流通信电源在串联时必须要掌握的注意事项" height="500" src="/images/756173b79b41.jpg" title="嵌入式直流通信电源在串联时必须要掌握的注意事项" width="500"/>
+<img align="" alt="嵌入式直流通信电源在串联时必须要掌握的注意事项" src="/images/756173b79b41.jpg" title="嵌入式直流通信电源在串联时必须要掌握的注意事项"/>
 </p>
 <p style="text-indent:2em;">
 <span style="font-size:14px;">选型匹配，是串联使用的第一道门槛，也是很多现场故障的源头。嵌入式直流通信电源串联，优先选用**同型号、同批次、同规格**的机型，额定输出电流、输出阻抗、稳压特性必须保持一致，不建议混用不同系列、不同厂商的电源模块。串联回路里，流过每一台电源的电流完全相同，整个系统的允许输出电流，只能等于串联机组中额定电流最小那一台的指标，不能按照多台电源功率叠加来选配负载，否则小容量模块长期过载，快速老化失效。电压精度同样关键，单机之间输出偏差过大，运行时就会出现分压不均，有的模块承受远超标称的电压应力，有的模块长期欠压工作，稳压环路持续拉扯，纹波、噪声同步放大，干扰后端通信传输设备。能华机电电源面向有串联需求的项目，提供特性一致性筛选后的配套模块，从出厂环节控制参数离散度，降低后期分压失衡风险。</span>
@@ -131,7 +133,7 @@
   <div class="bottom"><span>© 2026 济南能华机电设备有限公司 · nbq.nhpwr.com</span><span>济南市高新区联合财富广场1号楼1506</span></div>
 </div></footer>
 <div class="float-cs">
-  <div class="cs-panel" id="csPanel">
+  <div class="cs-panel off" id="csPanel">
     <button class="cs-close" id="csClose" aria-label="close">✕</button>
     <div class="cs-head"><b>扫码加微信</b><span>18766446695</span></div>
     <div class="cs-body"><div class="qr"><img src="/assets/wechat-qr.jpg" alt="WeChat QR"></div>
@@ -146,6 +148,7 @@
 </div>
 <script>
 (function(){var b=document.getElementById('csBtn'),p=document.getElementById('csPanel'),c=document.getElementById('csClose');
+if(p&&window.matchMedia&&window.matchMedia('(min-width:1081px)').matches){p.classList.remove('off')}
 b&&b.addEventListener('click',function(){p.classList.toggle('off')});c&&c.addEventListener('click',function(){p.classList.add('off')});
 var burger=document.getElementById('mnav'),close=document.getElementById('mnavClose');
 document.querySelectorAll('.burger').forEach(function(x){x.addEventListener('click',function(){burger.classList.add('on')})});

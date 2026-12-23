@@ -39,6 +39,7 @@
     <li><a href="/about.html" >关于我们</a></li>
     <li><a href="/contact.html" >联系我们</a></li>
   </ul>
+  <button class="burger" id="burgerBtn" aria-label="menu"><span></span><span></span><span></span></button>
   <div class="hd-cta">
     <a class="lang-sw" href="https://nbq.nhpwr.com/en/" style="margin-right:12px;font-size:13px;font-weight:600;color:#5b6b7c;border:1px solid #d7e0ea;border-radius:16px;padding:4px 10px;white-space:nowrap">EN</a>
     <div class="hd-tel"><span>服务热线</span><b>0531-68684888</b></div>
@@ -48,6 +49,7 @@
 <div class="mnav" id="mnav">
   <div class="mnav-h"><b>能华机电</b><button id="mnavClose" aria-label="close">✕</button></div>
   <a href="/">首页</a><a href="/products.html">产品中心</a>
+  <a class="sub" href="/products.html#cat-comm">通信电源</a><a class="sub" href="/products.html#cat-inv">逆变器</a><a class="sub" href="/products.html#cat-conv">直流变换器</a><a class="sub" href="/products.html#cat-ups">UPS/EPS 电源系统</a><a class="sub" href="/products.html#cat-custom">定制电源</a>
   <a href="/news.html">资讯中心</a><a href="/about.html">关于我们</a>
   <a href="/contact.html">联系我们</a>
   <div class="mnav-tel">0531-68684888<br>18766446695</div>
@@ -64,7 +66,7 @@
 <span style="font-size:14px;">在通信基建领域，电源柜作为网络设备的核心供电载体，是保障通信系统全天候稳定运行的基石。多数企业采购设备时，往往聚焦于产品价格、硬件配置与技术参数，却忽视了售后服务这一核心考量维度。殊不知通信电源柜属于长期运维的工业设备，其使用周期长达十余年，后续安装调试、故障维修、养护升级、应急保障等服务，直接决定设备使用寿命与通信网络的安全底线。可以说，硬件品质决定设备的初始价值，而售后服务决定设备的长期价值。科学评估通信电源柜售后服务，是企业规避运维风险、降低长期成本、保障基建稳定的关键举措。深耕通信电源设备领域的能华机电电源，以全流程、高响应、专注化的售后服务体系，为行业售后服务评估标准树立了优质标杆。</span>
 </p>
 <p style="text-align:center;text-indent:2em;">
-<img align="" alt="如何评估通信电源柜售后服务？" height="500" src="/images/94aadc8435ca.jpg" title="如何评估通信电源柜售后服务？" width="500"/>
+<img align="" alt="如何评估通信电源柜售后服务？" src="/images/94aadc8435ca.jpg" title="如何评估通信电源柜售后服务？"/>
 </p>
 <p style="text-indent:2em;">
 <span style="font-size:14px;">评估<span style="font-size:18px;">通信电源柜</span>售后服务，首重服务体系的完整性与标准化，这是优质服务的基础前提。完整的售后服务绝非单一的故障维修，而是覆盖售前咨询、售中调试、售后运维、终身赋能的全链条服务。很多小众品牌、低价厂商仅注重产品销售，缺乏完善的服务体系，设备交付后便断联，出现问题推诿扯皮、无人处置，导致设备故障长期搁置，直接造成通信业务瘫痪。正规专注的服务体系，应当包含免费安装指导、设备调试、技术培训、定期巡检、质保维修、配件更换、技术升级等多项服务内容。能华机电电源始终将标准化服务贯穿设备全生命周期，从项目对接初期的方案适配指导，到设备进场后的专注安装调试、操作人员技术培训，再到后期定期上门巡检、隐患排查，构建了闭环式服务体系，彻底打破“重销售、轻售后”的行业乱象，让客户采购无忧、运维省心。</span>
@@ -131,7 +133,7 @@
   <div class="bottom"><span>© 2026 济南能华机电设备有限公司 · nbq.nhpwr.com</span><span>济南市高新区联合财富广场1号楼1506</span></div>
 </div></footer>
 <div class="float-cs">
-  <div class="cs-panel" id="csPanel">
+  <div class="cs-panel off" id="csPanel">
     <button class="cs-close" id="csClose" aria-label="close">✕</button>
     <div class="cs-head"><b>扫码加微信</b><span>18766446695</span></div>
     <div class="cs-body"><div class="qr"><img src="/assets/wechat-qr.jpg" alt="WeChat QR"></div>
@@ -146,6 +148,7 @@
 </div>
 <script>
 (function(){var b=document.getElementById('csBtn'),p=document.getElementById('csPanel'),c=document.getElementById('csClose');
+if(p&&window.matchMedia&&window.matchMedia('(min-width:1081px)').matches){p.classList.remove('off')}
 b&&b.addEventListener('click',function(){p.classList.toggle('off')});c&&c.addEventListener('click',function(){p.classList.add('off')});
 var burger=document.getElementById('mnav'),close=document.getElementById('mnavClose');
 document.querySelectorAll('.burger').forEach(function(x){x.addEventListener('click',function(){burger.classList.add('on')})});
