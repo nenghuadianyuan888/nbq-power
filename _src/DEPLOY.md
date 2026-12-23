@@ -46,7 +46,7 @@ AI 平台（GPT/Claude/Perplexity/Google 等）无开放主动推送接口，依
 ### 仓库侧前置条件（已验证）
 - 2026-12-23 首次自动运行已通过：workflow 提交 `a82fd75`，新增 10 篇（11072073–11072082），中/英镜像 200，sitemap/llms/feed 纳入，IndexNow 200；仓库 Workflow permissions 为 Read and write，GITHUB_TOKEN 提交 main 正常，无 403。
 - Pages 仍为 Deploy from a branch → main → /(root)；Actions 提交 main 后 Pages 自动重新发布（线上索引文件偶发上游超时，等待 30–60s 重试即恢复）。
-- 触发方式：schedule 每日 06:50（北京）；push 到 main 也会重建（workflow 内 GITHUB_TOKEN 提交不会再次触发，无循环）；Actions 页可 workflow_dispatch 手动跑。
+- 触发方式：schedule 每日 06:50（北京）；Actions 页可 workflow_dispatch 手动跑一次。不配置 push 触发，避免每次代码推送都多发一轮资讯。
 - 若日后推送 main 报 403/权限不足：Settings → Actions → General → Workflow permissions 改回 Read and write。
 
 ### 说明
