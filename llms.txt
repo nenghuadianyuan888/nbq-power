@@ -41,8 +41,8 @@
 - [通信电源输入AC220V输出DC48V20A](https://nbq.nhpwr.com/productshow-34409015.html)：通信电源DC48V20A 产品性能 本电源为系统电源，具有以下特点及功能： 1、 宽电压输入范围：90～280Vac，适合于全球各国的交流电网输入； 2、 系统
 - [3U嵌入式通信电源48V90A，标准10路输出](https://nbq.nhpwr.com/productshow-34409342.html)：3U嵌入式通信电源48V/90A 系统配置 标准配置 (1) RM4830整流模块3个； (2) RM-A监控模块1个； (3) RMM3U-4890配电部分 
 - [通信系统输入AC220V输出DC48V200A](https://nbq.nhpwr.com/productshow-34409419.html)：DC48V200A嵌入式 电源系统配置 DC48V200A嵌入式 电源 系统由机柜配电、整流模块（最少配 1 个）、监控模块 1 个组成，具体选配模块可参考下表
-- [液晶显示不带监控模块，19英寸1U高4860A](https://nbq.nhpwr.com/productshow-34414361.html)：应各大 营运商要求， 深圳市能华机电电源 技术有限公司最近新开发一款 液晶显示不带监控模块，19英寸1U高4860A 通信电源系统，外观 精美，体积小，数显精确
-- [通信电源系统4860A19英寸3U不含监控模块](https://nbq.nhpwr.com/productshow-34414378.html)：应各大 营运商要求， 深圳市能华机电电源 技术有限公司最近新开发一款 不带监控模块，19英寸3U高4860A通信系统 ，外观 精美，体积小，数显精确。
+- [液晶显示不带监控模块，19英寸1U高4860A](https://nbq.nhpwr.com/productshow-34414361.html)：应各大 营运商要求， 能华机电 技术有限公司最近新开发一款 液晶显示不带监控模块，19英寸1U高4860A 通信电源系统，外观 精美，体积小，数显精确。
+- [通信电源系统4860A19英寸3U不含监控模块](https://nbq.nhpwr.com/productshow-34414378.html)：应各大 营运商要求， 能华机电 技术有限公司最近新开发一款 不带监控模块，19英寸3U高4860A通信系统 ，外观 精美，体积小，数显精确。
 
 ### 逆变器（34）
 - [1U挂墙壁挂逆变器](https://nbq.nhpwr.com/productshow-34332613.html)：为了节约机房空间，我司推出 1U挂墙壁挂逆变器 ，满足部分机房小空间的运用环境， 1U挂墙壁挂逆变器 技术指标： 500VA 直流输入 额定输入电压（ V dc
@@ -53,7 +53,7 @@
 - [1U在线逆变器](https://nbq.nhpwr.com/productshow-34408536.html)：1U在线逆变器 为济南能华机电设备有限公司专业通信运营商集采开发的一款 在线 逆变器 ，是以前老式后备逆变器的升级版，体积小， 在线逆变器 里面预留安放 48V
 - [48V50A通信专用直流转换器](https://nbq.nhpwr.com/productshow-34408974.html)：48V50A通信专用直流转换器 是济南能华机电设备有限公司集多年生产经验，为电力控制、通信及其它需要直流电源场所开发的电源产品。
 - [逆变器输入DC220V输出AC220V 3KVA](https://nbq.nhpwr.com/productshow-34409023.html)：逆变器输入DC220V输出AC220V 3KVA 主要特点  1、 逆变器输入DC220V输出AC220V 3KVA 采用CPU控制，线路简捷、可靠；智能开关
-- [深圳逆变器1KVA DC48V/AC220V](https://nbq.nhpwr.com/productshow-34415190.html)：DC48V通信 逆变器工作原理（逆变器电路图）： DC48V通信 逆变器1000VA逆变器工作原理： 机器主要由共扼滤波器、反灌杂音吸收器、高频升压回路、PWM
+- [济南逆变器1KVA DC48V/AC220V](https://nbq.nhpwr.com/productshow-34415190.html)：DC48V通信 逆变器工作原理（逆变器电路图）： DC48V通信 逆变器1000VA逆变器工作原理： 机器主要由共扼滤波器、反灌杂音吸收器、高频升压回路、PWM
 - [输入DC110V输出AC220V正弦波逆变器](https://nbq.nhpwr.com/productshow-34415566.html)：输入DC110V输出AC220V正弦波逆变器 输入DC110V输出AC220V正弦波逆变器
 - [DC220V正弦波逆变器 输入DC220V输出AC220V 3000W](https://nbq.nhpwr.com/productshow-34418662.html)：DC220V正弦波逆变器 主要特点： 直流220V输入，交流220V输出, 高频逆变器 容量有：500VA,1KVA,1.5KVA,2KVA,3KVA,4KVA
 - [19英寸3U机架嵌入式通信电源系统](https://nbq.nhpwr.com/productshow-34418666.html)：19英寸3U机架嵌入式通信电源系统： 1 、通信电源整流模块采用有源功率因数补偿技术，功率因数值达 0.99 。
@@ -93,18 +93,18 @@
 - [dc24v转dc48v直流转换电源](https://nbq.nhpwr.com/productshow-42058185.html)：dc24v转dc48v直流转换电源 dc24v转dc48v直流转换电源
 - [AC220转DC220电源转换器](https://nbq.nhpwr.com/productshow-42444316.html)：AC220转DC220电源转换器： AC220转DC220电源转换器 是济南能华机电设备有限公司集多年生产经验，为电力控制、通信及其它需要直流电源场所开发的电源
 - [DC48转DC48,20A-100A直流稳压电源](https://nbq.nhpwr.com/productshow-42444431.html)：DC48转DC48,20A-100A直流稳压电源 ： DC48转DC48,20A-100A直流稳压电源 是济南能华机电设备有限公司集多年生产经验，为电力控制、通
-- [供应深圳能华机电dc24v变48v直流转换器](https://nbq.nhpwr.com/productshow-44290713.html)：dc24v变48v直流转换器 技术特点： dc24v变48v直流转换器 是一种具有1 路输出的DC/DC 中功率电源，整个电源采用{zx1}电路设计，结构紧凑、
+- [供应济南能华机电dc24v变48v直流转换器](https://nbq.nhpwr.com/productshow-44290713.html)：dc24v变48v直流转换器 技术特点： dc24v变48v直流转换器 是一种具有1 路输出的DC/DC 中功率电源，整个电源采用{zx1}电路设计，结构紧凑、
 - [48V转24V转换器/直流48v变24v转换器](https://nbq.nhpwr.com/productshow-44290730.html)：48V转24V转换器/直流48v变24v转换器,{zd0}功率可达120A,2U-48S24120 48V转24V转换器/直流48v变24v转换器 是一种具有多
 - [远供局端移动通信RRU输入DC48V转DC280V交换机电源](https://nbq.nhpwr.com/productshow-44614423.html)：远供局端移动通信RRU输入DC48V转DC280V交换机电源 交流输入： 额定输入电压： 220V 交流输入范围： 90--280V 交流输入频率： 45--6
 - [24V通信局供电并联冗余48V转24V直流转换器](https://nbq.nhpwr.com/productshow-45195533.html)：48V转24V直流转换器，24V通信局供电专用 系统配置 标准配置 (1) 48V转24V 整流模块 2 个； (2) 整流模块假面板 1 个 ; (3) SM
-- [太阳能直流稳压电源48V转48V直流变换器](https://nbq.nhpwr.com/productshow-45218037.html)：太阳能直流稳压电源48V转48V直流变换器 1、产品概述 太阳能直流稳压电源48V转48V直流变换器 主要用在直流-直流变换电源系统中，是深圳能华机电电源集多年
-- [直流稳压电源48V转110V直流变换器](https://nbq.nhpwr.com/productshow-45260306.html)：直流稳压电源48V转110V直流变换器 1、产品概述 直流稳压电源48V转110V直流变换器 主要用在直流-直流变换电源系统中，是深圳能华机电电源集多年开发和网
+- [太阳能直流稳压电源48V转48V直流变换器](https://nbq.nhpwr.com/productshow-45218037.html)：太阳能直流稳压电源48V转48V直流变换器 1、产品概述 太阳能直流稳压电源48V转48V直流变换器 主要用在直流-直流变换电源系统中，是能华机电集多年开发和网
+- [直流稳压电源48V转110V直流变换器](https://nbq.nhpwr.com/productshow-45260306.html)：直流稳压电源48V转110V直流变换器 1、产品概述 直流稳压电源48V转110V直流变换器 主要用在直流-直流变换电源系统中，是能华机电集多年开发和网上运行经
 - [DC220V转DC48V直流通信电源](https://nbq.nhpwr.com/productshow-45341572.html)：DC220V转DC48V直流通信电源输入： 额定输入电压：220V 直流输入范围：90--280V 直流输入频率：45--66HZ 功率因素：≥ 0.99 功率
 - [LTE基站RRU交转直模块电源](https://nbq.nhpwr.com/productshow-45345238.html)：LTE基站RRU交转直模块电源是一种具有单路输出的AC/DC（或DC/DC）大功率电源，整个电源采用新电路设计，具有结构紧凑、性能可靠。
 - [5G室外型交转直模块电源](https://nbq.nhpwr.com/productshow-45412479.html)：5G室外型交转直模块电源HQ-1500W是一种具有单路输出的AC/DC（或DC/DC）大功率电源，整个电源采用新电路设计， 具有结构紧凑、性能可靠。
-- [DC220V转DC48VDC/DC电力通信电源转换器](https://nbq.nhpwr.com/productshow-45439023.html)：DC220V转DC48VDC/DC电力通信电源转换器 1、产品概述 DC220V转DC48VDC/DC电力通信电源转换器主要用在直流-直流变换电源系统中，是深圳
+- [DC220V转DC48VDC/DC电力通信电源转换器](https://nbq.nhpwr.com/productshow-45439023.html)：DC220V转DC48VDC/DC电力通信电源转换器 1、产品概述 DC220V转DC48VDC/DC电力通信电源转换器主要用在直流-直流变换电源系统中，是能华
 - [电源转换器DC220转DC48](https://nbq.nhpwr.com/productshow-45484215.html)：电源转换器DC220转DC48技术说明： 1、电源转换器DC220转DC48采用有源功率因数补偿技术，功率因数值达0.99。
-- [直流220V转-48V电源转换器](https://nbq.nhpwr.com/productshow-45501812.html)：直流220V转-48V电源转换器 1、产品概述 直流220V转-48V电源转换器主要用在直流-直流变换电源系统中，是深圳能华机电电源集多年开发和网上运行经验， 
+- [直流220V转-48V电源转换器](https://nbq.nhpwr.com/productshow-45501812.html)：直流220V转-48V电源转换器 1、产品概述 直流220V转-48V电源转换器主要用在直流-直流变换电源系统中，是能华机电集多年开发和网上运行经验， 为满足由
 - [48V转24V直流转换电源](https://nbq.nhpwr.com/productshow-45731261.html)：48V转24V直流转换电源技术特点： 48V转24V直流转换电源是一种具有1 路输出的DC/DC 中功率电源，整个电源采用新电路设计，结构紧凑、性能可靠。
 
 ### UPS/EPS 电源系统（45）
@@ -119,7 +119,7 @@
 - [通信UPS,通信在线逆变器](https://nbq.nhpwr.com/productshow-34408538.html)：通信UPS,通信在线逆变器 工作原理 通信UPS,通信在线逆变器 采用在线双变换结构，主要由交流滤波器，交流升压，直流滤波器，直流反接保护装置，逆变装置，旁路，
 - [锂电池DC48VUPS电源](https://nbq.nhpwr.com/productshow-34408982.html)：1U逆变器 技术指标： 指标 直流输入 额定输入电压（ V dc ） 48V 额定输入电流（ A ） 20.6A 输入直流电压允许范围 工作电压 40V — 5
 - [DC220V转AC220V正弦波逆变器](https://nbq.nhpwr.com/productshow-34409109.html)：DC220V转AC220V逆变器应用领域 电力系统：配套直流屏或交直流一体化电源系统，构成电力UPS交流备电。
-- [华为逆变器专供DC48V正弦波逆变器](https://nbq.nhpwr.com/productshow-34419855.html)：DC48V正弦波逆变器 主要特点： DLN48-3K通信逆变器电源符合国标标准IEC146-4，中华人民共和国标准GB7260，中华人民共和国信息产业部电源维护
+- [DC48V正弦波逆变器成套柜](https://nbq.nhpwr.com/productshow-34419855.html)：DC48V正弦波逆变器 主要特点： DLN48-3K通信逆变器电源符合国标标准IEC146-4，中华人民共和国标准GB7260，中华人民共和国信息产业部电源维护
 - [太阳能离网逆变器](https://nbq.nhpwr.com/productshow-34419860.html)：太阳能离网 逆变器 技术说明： 太阳能离网 逆变器 具有高性能、高可靠性、带载能力强、保护完善、智能充电管理功能的逆变电源， 太阳能离网 逆变器 适用于直流电压
 - [GIE4805S](https://nbq.nhpwr.com/productshow-34430483.html)：GIE4805S技术说明： 1 、 GIE4805S 采用有源功率因数补偿技术，功率因数值达 0.99 。
 - [EPS通信应急电源DC4890A](https://nbq.nhpwr.com/productshow-34430484.html)：EPS4890通信电源系统技术说明： 1 、 EPS4890通信电源系统 采用有源功率因数补偿技术，功率因数值达 0.99 。
@@ -140,7 +140,7 @@
 - [直流屏专用电力ups电源](https://nbq.nhpwr.com/productshow-35194616.html)：电力UPS电源是专为发电厂、变电站等电力行业设计，将自备直流屏的220V、110V直流电逆变成AC 220V/380V 50Hz纯正弦波输出，供DCS、监控系统
 
 ### 定制电源（28）
-- [深圳通信基站电源48V3000W 1U电源](https://nbq.nhpwr.com/productshow-34418628.html)：深圳通信基站电源48V3000W 1U电源： 1 、通信电源整流模块采用有源功率因数补偿技术，功率因数值达 0.99 。
+- [济南通信基站电源48V3000W 1U电源](https://nbq.nhpwr.com/productshow-34418628.html)：济南通信基站电源48V3000W 1U电源： 1 、通信电源整流模块采用有源功率因数补偿技术，功率因数值达 0.99 。
 - [2U机架通信电源嵌入式系统](https://nbq.nhpwr.com/productshow-34418629.html)：2U机架通信电源嵌入式系统： 1 、通信电源整流模块采用有源功率因数补偿技术，功率因数值达 0.99 。
 - [输入AC220V 输出DC48V60A通信电源嵌入式系统](https://nbq.nhpwr.com/productshow-34418647.html)：48V60A通信电源嵌入式系统： 1 、通信电源整流模块采用有源功率因数补偿技术，功率因数值达 0.99 。
 - [开关电源4810 输入AC220V输出DC48V10A](https://nbq.nhpwr.com/productshow-34420420.html)：开关电源4810 output:DC48V10A 产品性能 本电源为系统电源，具有以下特点及功能： 1、 宽电压输入范围：90～280Vac，适合于全球各国的交
