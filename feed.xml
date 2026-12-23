@@ -49,6 +49,56 @@
       <guid>https://nbq.nhpwr.com/newshow-11072072.html</guid>
       <pubDate>2026/12/23</pubDate>
       <description>老旧机房电源改造时，原有电缆截面、空开容量与接地常按旧负荷配置，直接换新电源可能留下隐患。本文说明改造前复核电缆、空开与保护配置的注意事项。</description></item>
+    <item><title>48V逆变电源离网供电的选型要点与负载余量</title>
+      <link>https://nbq.nhpwr.com/newshow-11072073.html</link>
+      <guid>https://nbq.nhpwr.com/newshow-11072073.html</guid>
+      <pubDate>2026/12/23</pubDate>
+      <description>离网场景下逆变器把直流电转为交流负载供电，选型需匹配负载类型、功率余量与电池体系。本文从负载统计、波形要求与余量预留几个方面，说明48V逆变电源的选型要点。</description></item>
+    <item><title>纯正弦波与修正波逆变器的适用负载差异</title>
+      <link>https://nbq.nhpwr.com/newshow-11072074.html</link>
+      <guid>https://nbq.nhpwr.com/newshow-11072074.html</guid>
+      <pubDate>2026/12/23</pubDate>
+      <description>纯正弦波与修正波逆变器在输出波形、适用负载与成本上存在差异。选对波形类型，既能保障设备工作，又能控制投资。本文说明两类波形分别适配哪些负载。</description></item>
+    <item><title>逆变器带电机类负载时启动冲击电流怎么处理</title>
+      <link>https://nbq.nhpwr.com/newshow-11072075.html</link>
+      <guid>https://nbq.nhpwr.com/newshow-11072075.html</guid>
+      <pubDate>2026/12/23</pubDate>
+      <description>电机、风机、水泵等感性负载启动电流远大于额定电流，逆变器选型与配置不当容易过载保护。本文说明电机类负载冲击电流的处理思路与余量预留方法。</description></item>
+    <item><title>逆变电源输出稳压精度与波形失真对精密设备的影响</title>
+      <link>https://nbq.nhpwr.com/newshow-11072076.html</link>
+      <guid>https://nbq.nhpwr.com/newshow-11072076.html</guid>
+      <pubDate>2026/12/23</pubDate>
+      <description>精密仪器、通信与医疗设备对电压稳定性与波形质量敏感，逆变器的稳压精度、失真度直接影响设备运行。本文说明这两项指标对敏感负载的实际影响。</description></item>
+    <item><title>离网逆变器并机扩容的通信与均流要求</title>
+      <link>https://nbq.nhpwr.com/newshow-11072077.html</link>
+      <guid>https://nbq.nhpwr.com/newshow-11072077.html</guid>
+      <pubDate>2026/12/23</pubDate>
+      <description>离网供电容量扩大时，多台逆变器并机扩容可提升总输出功率。并机方案对通信联动、负载均流与参数一致性有明确要求。本文说明逆变器并机扩容的关键要点。</description></item>
+    <item><title>通信逆变器日常开关机顺序与常见告警处理</title>
+      <link>https://nbq.nhpwr.com/newshow-11072078.html</link>
+      <guid>https://nbq.nhpwr.com/newshow-11072078.html</guid>
+      <pubDate>2026/12/23</pubDate>
+      <description>规范的开关机顺序与及时的告警处置，能减少逆变器误动作与故障扩大。本文说明通信逆变器的日常操作顺序、常见告警含义与处理方向。</description></item>
+    <item><title>数据中心逆变电源模块化冗余方案的优势</title>
+      <link>https://nbq.nhpwr.com/newshow-11072079.html</link>
+      <guid>https://nbq.nhpwr.com/newshow-11072079.html</guid>
+      <pubDate>2026/12/23</pubDate>
+      <description>数据中心对供电连续性要求高，模块化逆变电源通过并机冗余提升可用性并便于扩容检修。本文说明模块化逆变方案在数据中心场景下的主要优势。</description></item>
+    <item><title>逆变器在低温与高温环境下的降额使用</title>
+      <link>https://nbq.nhpwr.com/newshow-11072080.html</link>
+      <guid>https://nbq.nhpwr.com/newshow-11072080.html</guid>
+      <pubDate>2026/12/23</pubDate>
+      <description>环境温度偏离标称范围时，逆变器应按工况降额使用，以控制温升、保护器件。本文说明高低温环境下逆变器的降额原则与散热防护要点。</description></item>
+    <item><title>逆变器接线、接地与防雷的安全检查项</title>
+      <link>https://nbq.nhpwr.com/newshow-11072081.html</link>
+      <guid>https://nbq.nhpwr.com/newshow-11072081.html</guid>
+      <pubDate>2026/12/23</pubDate>
+      <description>逆变器接线极性、接地与防雷是供电安全的基础环节，接线错误与接地不良会造成设备损坏或安全隐患。本文列出逆变器投运前的安全检查项。</description></item>
+    <item><title>逆变电源风扇过载、异响与散热风道检查</title>
+      <link>https://nbq.nhpwr.com/newshow-11072082.html</link>
+      <guid>https://nbq.nhpwr.com/newshow-11072082.html</guid>
+      <pubDate>2026/12/23</pubDate>
+      <description>风扇过载、异响与风道堵塞是逆变器过热告警的常见诱因。及时检查散热风道与风机状态，能避免因散热不足造成的故障。本文说明相关检查要点。</description></item>
     <item><title>逆变电源生产厂家质量指标极性实现自动调整的关键</title>
       <link>https://nbq.nhpwr.com/newshow-11072061.html</link>
       <guid>https://nbq.nhpwr.com/newshow-11072061.html</guid>
@@ -198,54 +248,4 @@
       <link>https://nbq.nhpwr.com/newshow-11037728.html</link>
       <guid>https://nbq.nhpwr.com/newshow-11037728.html</guid>
       <pubDate>2026/11/18</pubDate>
-      <description>在5G基站、机房通信设备、远程监控站点的供电架构中，-48V直流通信电源是通信业务稳定运行的根基。通信负载并非恒定不变，射频单元、</description></item>
-    <item><title>嵌入式直流通信电源高频信号对电子设施的影响与电磁兼容方案解析</title>
-      <link>https://nbq.nhpwr.com/newshow-11036960.html</link>
-      <guid>https://nbq.nhpwr.com/newshow-11036960.html</guid>
-      <pubDate>2026/11/16</pubDate>
-      <description>​随着算力下沉、边缘通信设备集成度持续提升，机柜内部空间愈发紧凑，嵌入式直流通信电源、射频单元、高速采集板、交换机、测控终端高密度共存。</description></item>
-    <item><title>通信电源设备稳压特性体现在哪些方面？能华机电电源深度解析稳压性能指标</title>
-      <link>https://nbq.nhpwr.com/newshow-11036961.html</link>
-      <guid>https://nbq.nhpwr.com/newshow-11036961.html</guid>
-      <pubDate>2026/11/16</pubDate>
-      <description>在通信供电系统中，电压失稳带来的隐患隐蔽且影响重大。电压长期偏高，容易加速蓄电池失水老化、板卡芯片耐压损伤；电压持续偏低，</description></item>
-    <item><title>掌握大功率嵌入式通信电源操作知识：规范流程、风险管控与运维实操指南</title>
-      <link>https://nbq.nhpwr.com/newshow-11036962.html</link>
-      <guid>https://nbq.nhpwr.com/newshow-11036962.html</guid>
-      <pubDate>2026/11/16</pubDate>
-      <description>随着通信网络向高密度机柜、大容量边缘站点持续扩容，大功率嵌入式通信电源已经成为机房供电的主流方案。很多运维人员熟悉普通小功率电源操作，</description></item>
-    <item><title>怎样挑选合适的通信开关电源？从需求、参数到可靠性全维度选型指南</title>
-      <link>https://nbq.nhpwr.com/newshow-11035543.html</link>
-      <guid>https://nbq.nhpwr.com/newshow-11035543.html</guid>
-      <pubDate>2026/11/12</pubDate>
-      <description>在5G基站、通信机房、数据传输设备、专网通信、监控通信系统中，通信开关电源是整套设备稳定运行的动力核心。不同于普通消费类电源，</description></item>
-    <item><title>提升通信逆变电源功率密度的主流技术路径，助力机房电源小型化升级</title>
-      <link>https://nbq.nhpwr.com/newshow-11035549.html</link>
-      <guid>https://nbq.nhpwr.com/newshow-11035549.html</guid>
-      <pubDate>2026/11/12</pubDate>
-      <description>随着5G基站、边缘机房、专网通信机柜、储能备电系统持续高密度部署，机房机架空间、承重、散热资源日趋紧张，通信逆变电源正从传统大体积柜式机型，</description></item>
-    <item><title>48V通信电源应用广泛的三大领域，能华机电电源赋能新型基础设施建设</title>
-      <link>https://nbq.nhpwr.com/newshow-11034176.html</link>
-      <guid>https://nbq.nhpwr.com/newshow-11034176.html</guid>
-      <pubDate>2026/11/09</pubDate>
-      <description>在数字新基建高速推进的时代，稳定可靠的直流供电是所有网络设备持续运转的底层根基，而-48V直流供电体系，</description></item>
-    <item><title>拆解48V通信电源：组成结构、工作原理与行业应用，能华机电电源筑牢通信供电底座</title>
-      <link>https://nbq.nhpwr.com/newshow-11034178.html</link>
-      <guid>https://nbq.nhpwr.com/newshow-11034178.html</guid>
-      <pubDate>2026/11/09</pubDate>
-      <description>在数字基础设施持续建设的当下，通信网络、算力节点、电力专网都离不开一套不间断、低扰动的直流供电体系，而-48V通信电源经过多年行业沉淀，</description></item>
-    <item><title>通信电源厂家故障快速检查：运维排查五部曲，能华机电电源降低基站供电宕机风险</title>
-      <link>https://nbq.nhpwr.com/newshow-11034179.html</link>
-      <guid>https://nbq.nhpwr.com/newshow-11034179.html</guid>
-      <pubDate>2026/11/09</pubDate>
-      <description>在5G基站、边缘算力机房、电力调度专网、隧道通信等场景中，大量通信电源设备部署在无人值守环境，高温、潮湿、雷击、电网波动、线缆老化都极易触发电源告警。</description></item>
-    <item><title>通信电源柜厂家科普：通信电源机柜风扇零配件，是供电系统热稳定的关键</title>
-      <link>https://nbq.nhpwr.com/newshow-11033095.html</link>
-      <guid>https://nbq.nhpwr.com/newshow-11033095.html</guid>
-      <pubDate>2026/11/06</pubDate>
-      <description>随着通信网络密度持续提升，通信电源机柜功率不断走高，柜内整流模块、蓄电池、功率器件在满负载运行下持续释放热量。一旦散热链路失效，</description></item>
-    <item><title>通信电源柜厂家科普：科学选型，挑选适配项目的通信电源柜</title>
-      <link>https://nbq.nhpwr.com/newshow-11033097.html</link>
-      <guid>https://nbq.nhpwr.com/newshow-11033097.html</guid>
-      <pubDate>2026/11/06</pubDate>
-      <description>通信业务持续走向高密度、无人化部署，无论是室内核心机房，还是野外户外一体化基站，通信电源柜都需要保持全年不间断稳定运行。它并非简单的柜体搭配整流模块，</description></item></channel></rss>
+      <description>在5G基站、机房通信设备、远程监控站点的供电架构中，-48V直流通信电源是通信业务稳定运行的根基。通信负载并非恒定不变，射频单元、</description></item></channel></rss>

@@ -6458,6 +6458,136 @@
         "8a3f4f772ed6.jpg"
       ],
       "keywords": "通信电源改造复核"
+    },
+    {
+      "id": "11072073",
+      "type": "news",
+      "title": "48V逆变电源离网供电的选型要点与负载余量",
+      "date": "2026/12/23",
+      "cat": "article",
+      "summary": "离网场景下逆变器把直流电转为交流负载供电，选型需匹配负载类型、功率余量与电池体系。本文从负载统计、波形要求与余量预留几个方面，说明48V逆变电源的选型要点。",
+      "body": "<div id=\"newcontent\">\n<p><p style=\"text-indent:2em;\"> 离网场景下逆变器把直流电转为交流负载供电，选型需匹配负载类型、功率余量与电池体系。本文从负载统计、波形要求与余量预留几个方面，说明48V逆变电源的选型要点。 </p>\n<p style=\"text-align:center;text-indent:2em;\">\n<img align=\"\" alt=\"48V逆变电源离网供电的选型要点与负载余量\" height=\"364\" src=\"/images/5eb6ff95b4f4.jpg\" title=\"48V逆变电源离网供电的选型要点与负载余量\" width=\"500\"/>\n</p>\n<h2 style=\"text-indent:2em;\"> 一、统计负载功率与类型 </h2>\n<p style=\"text-indent:2em;\"> 区分照明、电热、电子设备与电机类负载，统计持续功率与启动冲击功率，作为额定容量依据。 </p>\n<p style=\"text-indent:2em;\"> 不同负载对波形与电能质量的敏感程度不同。 </p>\n<h2 style=\"text-indent:2em;\"> 二、波形选择 </h2>\n<p style=\"text-indent:2em;\"> 精密仪器与电机类负载优先纯正弦波机型；普通照明、电热设备可按要求放宽。 </p>\n<p style=\"text-indent:2em;\"> 修正波成本较低，适合对波形要求不高的场合。 </p>\n<h2 style=\"text-indent:2em;\"> 三、预留功率余量 </h2>\n<p style=\"text-indent:2em;\"> 感性负载启动电流大，额定输出应在持续功率基础上预留合理余量，避免长期高负荷运行。 </p>\n<p style=\"text-indent:2em;\"> 余量不足会导致过载保护频繁动作，余量过大则增加成本。 </p>\n<h2 style=\"text-indent:2em;\"> 四、与电池体系匹配 </h2>\n<p style=\"text-indent:2em;\"> 逆变器输入电压应与蓄电池组或直流系统匹配，关注放电电压区间与低压保护。 </p>\n<p style=\"text-indent:2em;\"> 能华机电电源提供48V通信逆变器与成套逆变供电方案，按负载工况配置。 </p>\n</div>",
+      "images": [
+        "5eb6ff95b4f4.jpg"
+      ],
+      "keywords": "48V逆变器选型"
+    },
+    {
+      "id": "11072074",
+      "type": "news",
+      "title": "纯正弦波与修正波逆变器的适用负载差异",
+      "date": "2026/12/23",
+      "cat": "article",
+      "summary": "纯正弦波与修正波逆变器在输出波形、适用负载与成本上存在差异。选对波形类型，既能保障设备工作，又能控制投资。本文说明两类波形分别适配哪些负载。",
+      "body": "<div id=\"newcontent\">\n<p><p style=\"text-indent:2em;\"> 纯正弦波与修正波逆变器在输出波形、适用负载与成本上存在差异。选对波形类型，既能保障设备工作，又能控制投资。本文说明两类波形分别适配哪些负载。 </p>\n<p style=\"text-align:center;text-indent:2em;\">\n<img align=\"\" alt=\"纯正弦波与修正波逆变器的适用负载差异\" height=\"364\" src=\"/images/3b9666e6b373.jpg\" title=\"纯正弦波与修正波逆变器的适用负载差异\" width=\"500\"/>\n</p>\n<h2 style=\"text-indent:2em;\"> 一、波形对设备的影响 </h2>\n<p style=\"text-indent:2em;\"> 纯正弦波输出接近市电，适配范围广，对电机、精密仪器与敏感电子设备更友好。 </p>\n<p style=\"text-indent:2em;\"> 修正波波形失真较大，适合对电能质量要求不高的普通负载。 </p>\n<h2 style=\"text-indent:2em;\"> 二、电机与感性负载 </h2>\n<p style=\"text-indent:2em;\"> 电机类负载启动电流与谐波敏感，纯正弦波更有利于平稳启动与运行。 </p>\n<p style=\"text-indent:2em;\"> 感性负载在修正波下可能出现发热、噪声与效率下降。 </p>\n<h2 style=\"text-indent:2em;\"> 三、电子与精密设备 </h2>\n<p style=\"text-indent:2em;\"> 仪器仪表、医疗设备、通信设备对波形失真与稳压精度要求高，应优先选用纯正弦波机型。 </p>\n<p style=\"text-indent:2em;\"> 普通照明、电热等阻性负载对波形容忍度较高。 </p>\n<h2 style=\"text-indent:2em;\"> 四、选型建议 </h2>\n<p style=\"text-indent:2em;\"> 按负载敏感度确定波形等级，避免不必要的高配，也不要在敏感负载上使用低波形机型。 </p>\n<p style=\"text-indent:2em;\"> 能华机电电源提供纯正弦波逆变器，适配通信与工业备用供电场景。 </p>\n</div>",
+      "images": [
+        "3b9666e6b373.jpg"
+      ],
+      "keywords": "正弦波修正波逆变器"
+    },
+    {
+      "id": "11072075",
+      "type": "news",
+      "title": "逆变器带电机类负载时启动冲击电流怎么处理",
+      "date": "2026/12/23",
+      "cat": "article",
+      "summary": "电机、风机、水泵等感性负载启动电流远大于额定电流，逆变器选型与配置不当容易过载保护。本文说明电机类负载冲击电流的处理思路与余量预留方法。",
+      "body": "<div id=\"newcontent\">\n<p><p style=\"text-indent:2em;\"> 电机、风机、水泵等感性负载启动电流远大于额定电流，逆变器选型与配置不当容易过载保护。本文说明电机类负载冲击电流的处理思路与余量预留方法。 </p>\n<p style=\"text-align:center;text-indent:2em;\">\n<img align=\"\" alt=\"逆变器带电机类负载时启动冲击电流怎么处理\" height=\"364\" src=\"/images/6d1eadb5c094.jpg\" title=\"逆变器带电机类负载时启动冲击电流怎么处理\" width=\"500\"/>\n</p>\n<h2 style=\"text-indent:2em;\"> 一、认识启动冲击电流 </h2>\n<p style=\"text-indent:2em;\"> 电机类负载启动瞬间电流可达额定电流的数倍，持续时间随负载类型不同而变化。 </p>\n<p style=\"text-indent:2em;\"> 逆变器若按持续功率选型，启动时容易触发过载保护。 </p>\n<h2 style=\"text-indent:2em;\"> 二、余量与容量配置 </h2>\n<p style=\"text-indent:2em;\"> 核算额定输出时预留启动余量，按电机启动电流与持续功率综合选择逆变器容量。 </p>\n<p style=\"text-indent:2em;\"> 多台电机分批启动，避免同时启动叠加冲击电流。 </p>\n<h2 style=\"text-indent:2em;\"> 三、软启动与负载配合 </h2>\n<p style=\"text-indent:2em;\"> 具备条件时采用软启动方式降低启动电流，减小对逆变器的冲击。 </p>\n<p style=\"text-indent:2em;\"> 合理安排启动顺序与延时，避免负载叠加。 </p>\n<h2 style=\"text-indent:2em;\"> 四、选型复核 </h2>\n<p style=\"text-indent:2em;\"> 交付前按电机功率、启动方式与数量复核逆变器容量与保护定值。 </p>\n<p style=\"text-indent:2em;\"> 能华机电电源在逆变方案中按感性负载工况核算容量与余量。 </p>\n</div>",
+      "images": [
+        "6d1eadb5c094.jpg"
+      ],
+      "keywords": "逆变器电机启动冲击"
+    },
+    {
+      "id": "11072076",
+      "type": "news",
+      "title": "逆变电源输出稳压精度与波形失真对精密设备的影响",
+      "date": "2026/12/23",
+      "cat": "article",
+      "summary": "精密仪器、通信与医疗设备对电压稳定性与波形质量敏感，逆变器的稳压精度、失真度直接影响设备运行。本文说明这两项指标对敏感负载的实际影响。",
+      "body": "<div id=\"newcontent\">\n<p><p style=\"text-indent:2em;\"> 精密仪器、通信与医疗设备对电压稳定性与波形质量敏感，逆变器的稳压精度、失真度直接影响设备运行。本文说明这两项指标对敏感负载的实际影响。 </p>\n<p style=\"text-align:center;text-indent:2em;\">\n<img align=\"\" alt=\"逆变电源输出稳压精度与波形失真对精密设备的影响\" height=\"364\" src=\"/images/5eb6ff95b4f4.jpg\" title=\"逆变电源输出稳压精度与波形失真对精密设备的影响\" width=\"500\"/>\n</p>\n<h2 style=\"text-indent:2em;\"> 一、稳压精度的意义 </h2>\n<p style=\"text-indent:2em;\"> 稳压精度反映负载变化时输出电压的稳定程度，电压波动过大会影响精密设备工作。 </p>\n<p style=\"text-indent:2em;\"> 关键负载应关注逆变器在负载阶跃下的动态响应。 </p>\n<h2 style=\"text-indent:2em;\"> 二、波形失真的影响 </h2>\n<p style=\"text-indent:2em;\"> 波形失真与谐波会增加器件发热与噪声，敏感设备可能出现误动作或性能下降。 </p>\n<p style=\"text-indent:2em;\"> 纯正弦波输出更适合对波形敏感的设备。 </p>\n<h2 style=\"text-indent:2em;\"> 三、负载敏感度分级 </h2>\n<p style=\"text-indent:2em;\"> 按设备对电能质量的要求分级，确定逆变器应达到的精度与波形等级。 </p>\n<p style=\"text-indent:2em;\"> 普通阻性负载可适当放宽要求。 </p>\n<h2 style=\"text-indent:2em;\"> 四、验收核对 </h2>\n<p style=\"text-indent:2em;\"> 验收时结合负载工况核对稳压精度、纹波与波形，记录实测数据。 </p>\n<p style=\"text-indent:2em;\"> 能华机电电源提供适配精密设备的纯正弦波逆变电源方案。 </p>\n</div>",
+      "images": [
+        "5eb6ff95b4f4.jpg"
+      ],
+      "keywords": "逆变器稳压精度波形"
+    },
+    {
+      "id": "11072077",
+      "type": "news",
+      "title": "离网逆变器并机扩容的通信与均流要求",
+      "date": "2026/12/23",
+      "cat": "article",
+      "summary": "离网供电容量扩大时，多台逆变器并机扩容可提升总输出功率。并机方案对通信联动、负载均流与参数一致性有明确要求。本文说明逆变器并机扩容的关键要点。",
+      "body": "<div id=\"newcontent\">\n<p><p style=\"text-indent:2em;\"> 离网供电容量扩大时，多台逆变器并机扩容可提升总输出功率。并机方案对通信联动、负载均流与参数一致性有明确要求。本文说明逆变器并机扩容的关键要点。 </p>\n<p style=\"text-align:center;text-indent:2em;\">\n<img align=\"\" alt=\"离网逆变器并机扩容的通信与均流要求\" height=\"364\" src=\"/images/3b9666e6b373.jpg\" title=\"离网逆变器并机扩容的通信与均流要求\" width=\"500\"/>\n</p>\n<h2 style=\"text-indent:2em;\"> 一、并机扩容的作用 </h2>\n<p style=\"text-indent:2em;\"> 多台逆变器并联提升总输出功率，同时保留一定冗余，单台故障时其余设备继续供电。 </p>\n<p style=\"text-indent:2em;\"> 并机方案比单台大容量设备更便于分期扩容与检修。 </p>\n<h2 style=\"text-indent:2em;\"> 二、通信联动与均流 </h2>\n<p style=\"text-indent:2em;\"> 并机模块需通过通信链路联动，保证输出同步与负载均分，避免环流与负载不均。 </p>\n<p style=\"text-indent:2em;\"> 均流偏差过大将加重重载模块温升与损耗。 </p>\n<h2 style=\"text-indent:2em;\"> 三、参数一致性 </h2>\n<p style=\"text-indent:2em;\"> 并机设备尽量选用匹配批次，核对输出电压、频率与均流参数，保证特性一致。 </p>\n<p style=\"text-indent:2em;\"> 更换模块时注意批次与参数匹配。 </p>\n<h2 style=\"text-indent:2em;\"> 四、方案配置 </h2>\n<p style=\"text-indent:2em;\"> 按总功率、冗余需求与扩容分期确定并机数量与余量。 </p>\n<p style=\"text-indent:2em;\"> 能华机电电源在成套逆变方案中按并机要求配置通信与均流参数。 </p>\n</div>",
+      "images": [
+        "3b9666e6b373.jpg"
+      ],
+      "keywords": "逆变器并机扩容"
+    },
+    {
+      "id": "11072078",
+      "type": "news",
+      "title": "通信逆变器日常开关机顺序与常见告警处理",
+      "date": "2026/12/23",
+      "cat": "article",
+      "summary": "规范的开关机顺序与及时的告警处置，能减少逆变器误动作与故障扩大。本文说明通信逆变器的日常操作顺序、常见告警含义与处理方向。",
+      "body": "<div id=\"newcontent\">\n<p><p style=\"text-indent:2em;\"> 规范的开关机顺序与及时的告警处置，能减少逆变器误动作与故障扩大。本文说明通信逆变器的日常操作顺序、常见告警含义与处理方向。 </p>\n<p style=\"text-align:center;text-indent:2em;\">\n<img align=\"\" alt=\"通信逆变器日常开关机顺序与常见告警处理\" height=\"364\" src=\"/images/6d1eadb5c094.jpg\" title=\"通信逆变器日常开关机顺序与常见告警处理\" width=\"500\"/>\n</p>\n<h2 style=\"text-indent:2em;\"> 一、开关机顺序 </h2>\n<p style=\"text-indent:2em;\"> 开机按先直流后交流、先空载后带载的顺序操作，关机顺序相反，避免冲击电流。 </p>\n<p style=\"text-indent:2em;\"> 操作前核对输入电压与接线极性。 </p>\n<h2 style=\"text-indent:2em;\"> 二、常见告警含义 </h2>\n<p style=\"text-indent:2em;\"> 过压、欠压、过载、过热与缺相告警分别对应不同工况，应先判断告警类型再处置。 </p>\n<p style=\"text-indent:2em;\"> 电池低压告警需检查蓄电池状态与后备时长。 </p>\n<h2 style=\"text-indent:2em;\"> 三、发热与风扇检查 </h2>\n<p style=\"text-indent:2em;\"> 风扇过载、异响与风道堵塞会导致过热告警，及时清理风道、排查风机。 </p>\n<p style=\"text-indent:2em;\"> 结合测温排查母排与端子发热点。 </p>\n<h2 style=\"text-indent:2em;\"> 四、记录与跟踪 </h2>\n<p style=\"text-indent:2em;\"> 告警与处置过程记录留档，便于趋势分析与后续维护。 </p>\n<p style=\"text-indent:2em;\"> 能华机电电源配套监控显示，可查看逆变器运行参数与告警状态。 </p>\n</div>",
+      "images": [
+        "6d1eadb5c094.jpg"
+      ],
+      "keywords": "通信逆变器告警处理"
+    },
+    {
+      "id": "11072079",
+      "type": "news",
+      "title": "数据中心逆变电源模块化冗余方案的优势",
+      "date": "2026/12/23",
+      "cat": "article",
+      "summary": "数据中心对供电连续性要求高，模块化逆变电源通过并机冗余提升可用性并便于扩容检修。本文说明模块化逆变方案在数据中心场景下的主要优势。",
+      "body": "<div id=\"newcontent\">\n<p><p style=\"text-indent:2em;\"> 数据中心对供电连续性要求高，模块化逆变电源通过并机冗余提升可用性并便于扩容检修。本文说明模块化逆变方案在数据中心场景下的主要优势。 </p>\n<p style=\"text-align:center;text-indent:2em;\">\n<img align=\"\" alt=\"数据中心逆变电源模块化冗余方案的优势\" height=\"364\" src=\"/images/5eb6ff95b4f4.jpg\" title=\"数据中心逆变电源模块化冗余方案的优势\" width=\"500\"/>\n</p>\n<h2 style=\"text-indent:2em;\"> 一、可用性提升 </h2>\n<p style=\"text-indent:2em;\"> 模块化并机与备份使单模块故障不影响整体供电，冗余配置保障业务连续运行。 </p>\n<p style=\"text-indent:2em;\"> 在线更换模块减少停机检修时间。 </p>\n<h2 style=\"text-indent:2em;\"> 二、分期扩容 </h2>\n<p style=\"text-indent:2em;\"> 模块按负载增长分期增加，避免一次性按远期容量高配，投资更灵活。 </p>\n<p style=\"text-indent:2em;\"> 并机架构便于根据机柜功率逐步扩容。 </p>\n<h2 style=\"text-indent:2em;\"> 三、维护与监测 </h2>\n<p style=\"text-indent:2em;\"> 集中监控各模块电压、电流、温升与告警，便于远程运维与趋势判断。 </p>\n<p style=\"text-indent:2em;\"> 模块更换与备件管理更简便。 </p>\n<h2 style=\"text-indent:2em;\"> 四、方案适配 </h2>\n<p style=\"text-indent:2em;\"> 按数据中心等级与负载重要性确定冗余等级与模块数量。 </p>\n<p style=\"text-indent:2em;\"> 能华机电电源可提供成套模块化逆变与备用供电方案。 </p>\n</div>",
+      "images": [
+        "5eb6ff95b4f4.jpg"
+      ],
+      "keywords": "数据中心逆变冗余"
+    },
+    {
+      "id": "11072080",
+      "type": "news",
+      "title": "逆变器在低温与高温环境下的降额使用",
+      "date": "2026/12/23",
+      "cat": "article",
+      "summary": "环境温度偏离标称范围时，逆变器应按工况降额使用，以控制温升、保护器件。本文说明高低温环境下逆变器的降额原则与散热防护要点。",
+      "body": "<div id=\"newcontent\">\n<p><p style=\"text-indent:2em;\"> 环境温度偏离标称范围时，逆变器应按工况降额使用，以控制温升、保护器件。本文说明高低温环境下逆变器的降额原则与散热防护要点。 </p>\n<p style=\"text-align:center;text-indent:2em;\">\n<img align=\"\" alt=\"逆变器在低温与高温环境下的降额使用\" height=\"364\" src=\"/images/3b9666e6b373.jpg\" title=\"逆变器在低温与高温环境下的降额使用\" width=\"500\"/>\n</p>\n<h2 style=\"text-indent:2em;\"> 一、高温环境的影响 </h2>\n<p style=\"text-indent:2em;\"> 高温加剧器件温升，加速电容与绝缘老化，散热不足时故障与保护动作概率上升。 </p>\n<p style=\"text-indent:2em;\"> 温度接近上限时应预留容量裕度，适当降低输出功率。 </p>\n<h2 style=\"text-indent:2em;\"> 二、低温环境注意事项 </h2>\n<p style=\"text-indent:2em;\"> 低温下器件特性与电池容量发生变化，开机前确认电池电压与设备状态。 </p>\n<p style=\"text-indent:2em;\"> 低温启动避免带载冲击，按规程逐步上电。 </p>\n<h2 style=\"text-indent:2em;\"> 三、散热与通风 </h2>\n<p style=\"text-indent:2em;\"> 保证进排风路径顺畅，定期清理滤网与风道，避免积尘堵塞。 </p>\n<p style=\"text-indent:2em;\"> 户外机柜做好遮阳、防尘与防潮。 </p>\n<h2 style=\"text-indent:2em;\"> 四、降额选型 </h2>\n<p style=\"text-indent:2em;\"> 按现场极端温度工况确定容量裕度，必要时在选型阶段留足降额空间。 </p>\n<p style=\"text-indent:2em;\"> 能华机电电源按现场温度与环境条件配置逆变器容量与防护。 </p>\n</div>",
+      "images": [
+        "3b9666e6b373.jpg"
+      ],
+      "keywords": "逆变器高低温降额"
+    },
+    {
+      "id": "11072081",
+      "type": "news",
+      "title": "逆变器接线、接地与防雷的安全检查项",
+      "date": "2026/12/23",
+      "cat": "article",
+      "summary": "逆变器接线极性、接地与防雷是供电安全的基础环节，接线错误与接地不良会造成设备损坏或安全隐患。本文列出逆变器投运前的安全检查项。",
+      "body": "<div id=\"newcontent\">\n<p><p style=\"text-indent:2em;\"> 逆变器接线极性、接地与防雷是供电安全的基础环节，接线错误与接地不良会造成设备损坏或安全隐患。本文列出逆变器投运前的安全检查项。 </p>\n<p style=\"text-align:center;text-indent:2em;\">\n<img align=\"\" alt=\"逆变器接线、接地与防雷的安全检查项\" height=\"364\" src=\"/images/6d1eadb5c094.jpg\" title=\"逆变器接线、接地与防雷的安全检查项\" width=\"500\"/>\n</p>\n<h2 style=\"text-indent:2em;\"> 一、接线与极性 </h2>\n<p style=\"text-indent:2em;\"> 上电前核对直流输入极性、交流输出接线与端子压接，避免反接与松动。 </p>\n<p style=\"text-indent:2em;\"> 导线载流与端子规格匹配，走线规整并标识清楚。 </p>\n<h2 style=\"text-indent:2em;\"> 二、接地与等电位 </h2>\n<p style=\"text-indent:2em;\"> 柜体与设备接地可靠，接地母排连通，接地电阻满足要求。 </p>\n<p style=\"text-indent:2em;\"> 信号线屏蔽接地规范，避免形成环流。 </p>\n<h2 style=\"text-indent:2em;\"> 三、防雷保护 </h2>\n<p style=\"text-indent:2em;\"> 进线侧配置防雷器，做好等电位连接，减少雷击与浪涌影响。 </p>\n<p style=\"text-indent:2em;\"> 防雷器动作后检查状态并按需更换。 </p>\n<h2 style=\"text-indent:2em;\"> 四、投运前检查 </h2>\n<p style=\"text-indent:2em;\"> 完成绝缘、极性与接地检查后再空载试机，确认正常后逐步带载。 </p>\n<p style=\"text-indent:2em;\"> 能华机电电源成套方案包含接地、防雷与接线规范检查。 </p>\n</div>",
+      "images": [
+        "6d1eadb5c094.jpg"
+      ],
+      "keywords": "逆变器接线接地防雷"
+    },
+    {
+      "id": "11072082",
+      "type": "news",
+      "title": "逆变电源风扇过载、异响与散热风道检查",
+      "date": "2026/12/23",
+      "cat": "article",
+      "summary": "风扇过载、异响与风道堵塞是逆变器过热告警的常见诱因。及时检查散热风道与风机状态，能避免因散热不足造成的故障。本文说明相关检查要点。",
+      "body": "<div id=\"newcontent\">\n<p><p style=\"text-indent:2em;\"> 风扇过载、异响与风道堵塞是逆变器过热告警的常见诱因。及时检查散热风道与风机状态，能避免因散热不足造成的故障。本文说明相关检查要点。 </p>\n<p style=\"text-align:center;text-indent:2em;\">\n<img align=\"\" alt=\"逆变电源风扇过载、异响与散热风道检查\" height=\"364\" src=\"/images/5eb6ff95b4f4.jpg\" title=\"逆变电源风扇过载、异响与散热风道检查\" width=\"500\"/>\n</p>\n<h2 style=\"text-indent:2em;\"> 一、风机异响与过载 </h2>\n<p style=\"text-indent:2em;\"> 风机轴承磨损、异物卡滞会产生异响并触发过载告警，应及时检查风机运转状态。 </p>\n<p style=\"text-indent:2em;\"> 风道积尘、滤网堵塞会增加风机负荷与柜内温度。 </p>\n<h2 style=\"text-indent:2em;\"> 二、风道清理 </h2>\n<p style=\"text-indent:2em;\"> 定期清理滤网、进出风口与柜内积尘，保证气流路径顺畅。 </p>\n<p style=\"text-indent:2em;\"> 检查密封条与封堵，防止粉尘进入柜内。 </p>\n<h2 style=\"text-indent:2em;\"> 三、温升排查 </h2>\n<p style=\"text-indent:2em;\"> 结合红外测温排查母排、端子与接触器发热点，识别接触不良与过载部位。 </p>\n<p style=\"text-indent:2em;\"> 柜内温度偏高时先检查风道与负载情况。 </p>\n<h2 style=\"text-indent:2em;\"> 四、维护记录 </h2>\n<p style=\"text-indent:2em;\"> 风机与风道维护情况记入巡检记录，异常风机提前列入备件更换计划。 </p>\n<p style=\"text-indent:2em;\"> 能华机电电源在成套逆变设备中配套散热风道与监控告警。 </p>\n</div>",
+      "images": [
+        "5eb6ff95b4f4.jpg"
+      ],
+      "keywords": "逆变器风扇风道"
     }
   ],
   "cats": {
