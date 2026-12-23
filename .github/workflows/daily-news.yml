@@ -7,6 +7,8 @@ name: Daily News Publish
 on:
   schedule:
     - cron: "50 22 * * *"
+  push:
+    branches: [main]   # main 有推送时重建；workflow 内 GITHUB_TOKEN 提交不会再次触发本流程，无循环
   workflow_dispatch: {}   # 允许在 Actions 页手动触发一次
 
 permissions:
