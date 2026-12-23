@@ -149,6 +149,56 @@
       <guid>https://nbq.nhpwr.com/newshow-11072092.html</guid>
       <pubDate>2026/12/23</pubDate>
       <description>EPS应急电源在市电中断时为关键设备提供应急供电，切换响应时间与后备时长是配置的关键指标。本文说明EPS的切换过程、响应时间与配置要点。</description></item>
+    <item><title>UPS蓄电池容量核对与定期充放电维护方法</title>
+      <link>https://nbq.nhpwr.com/newshow-11072093.html</link>
+      <guid>https://nbq.nhpwr.com/newshow-11072093.html</guid>
+      <pubDate>2026/12/23</pubDate>
+      <description>UPS蓄电池容量决定后备能力，定期容量核对与充放电维护可及时发现落后单体与容量衰减。本文说明UPS电池组的维护方法与核对流程。</description></item>
+    <item><title>UPS旁路切换、冗余并机与供电可用性设计</title>
+      <link>https://nbq.nhpwr.com/newshow-11072094.html</link>
+      <guid>https://nbq.nhpwr.com/newshow-11072094.html</guid>
+      <pubDate>2026/12/23</pubDate>
+      <description>UPS通过旁路切换、冗余并机与备份配置提升供电可用性，避免单点故障与检修停机。本文说明旁路切换、并机冗余在可用性设计中的作用。</description></item>
+    <item><title>数据中心UPS后备时长与负载功率的配比经验</title>
+      <link>https://nbq.nhpwr.com/newshow-11072095.html</link>
+      <guid>https://nbq.nhpwr.com/newshow-11072095.html</guid>
+      <pubDate>2026/12/23</pubDate>
+      <description>UPS后备时长由负载功率与电池容量共同决定，配比不合理会造成后备不足或投资浪费。本文说明数据中心UPS后备时长与负载功率的配比经验。</description></item>
+    <item><title>UPS电源日常巡检的电气指标与告警项</title>
+      <link>https://nbq.nhpwr.com/newshow-11072096.html</link>
+      <guid>https://nbq.nhpwr.com/newshow-11072096.html</guid>
+      <pubDate>2026/12/23</pubDate>
+      <description>UPS日常巡检及时发现电压、电流、温升与告警异常，可避免故障扩大。本文列出UPS巡检应关注的主要电气指标与常见告警项。</description></item>
+    <item><title>电力UPS在恶劣工况下的散热与防腐考量</title>
+      <link>https://nbq.nhpwr.com/newshow-11072097.html</link>
+      <guid>https://nbq.nhpwr.com/newshow-11072097.html</guid>
+      <pubDate>2026/12/23</pubDate>
+      <description>工业与电力现场常伴随高温、粉尘、潮湿与腐蚀气体，UPS的散热与防腐设计影响长期可靠性。本文说明恶劣工况下UPS的散热、防尘与防腐考量。</description></item>
+    <item><title>成套定制电源的需求沟通与参数确认流程</title>
+      <link>https://nbq.nhpwr.com/newshow-11072098.html</link>
+      <guid>https://nbq.nhpwr.com/newshow-11072098.html</guid>
+      <pubDate>2026/12/23</pubDate>
+      <description>成套定制电源需要在前期把功率、电压、保护、工况与接口参数确认清楚，避免后期反复变更。本文说明定制电源从需求沟通到参数确认的基本流程。</description></item>
+    <item><title>按工况定制功率、电压与保护配置的注意事项</title>
+      <link>https://nbq.nhpwr.com/newshow-11072099.html</link>
+      <guid>https://nbq.nhpwr.com/newshow-11072099.html</guid>
+      <pubDate>2026/12/23</pubDate>
+      <description>定制电源的功率、电压与保护配置必须与实际工况匹配，参数过高浪费投资，过低影响可靠性。本文说明定制时这三类参数的配置注意事项。</description></item>
+    <item><title>定制电源柜内部走线、接地与防护等级选择</title>
+      <link>https://nbq.nhpwr.com/newshow-11072100.html</link>
+      <guid>https://nbq.nhpwr.com/newshow-11072100.html</guid>
+      <pubDate>2026/12/23</pubDate>
+      <description>成套电源柜的内部走线、接地与防护等级，关系到供电安全与后期检修。本文说明定制柜内走线规范、接地做法与防护等级选择要点。</description></item>
+    <item><title>特殊工况（粉尘、盐雾、高温）电源的防护选型</title>
+      <link>https://nbq.nhpwr.com/newshow-11072101.html</link>
+      <guid>https://nbq.nhpwr.com/newshow-11072101.html</guid>
+      <pubDate>2026/12/23</pubDate>
+      <description>粉尘、盐雾、高温等特殊工况对电源的防护等级、器件选型与散热提出更高要求。本文说明恶劣环境下电源的防护选型思路。</description></item>
+    <item><title>成套电源设备交付前的出厂测试与验收要点</title>
+      <link>https://nbq.nhpwr.com/newshow-11072102.html</link>
+      <guid>https://nbq.nhpwr.com/newshow-11072102.html</guid>
+      <pubDate>2026/12/23</pubDate>
+      <description>成套电源设备交付前的出厂测试与验收，是保障现场供电可靠的最后环节。本文说明出厂测试项目、验收指标与资料交付要点。</description></item>
     <item><title>逆变电源生产厂家质量指标极性实现自动调整的关键</title>
       <link>https://nbq.nhpwr.com/newshow-11072061.html</link>
       <guid>https://nbq.nhpwr.com/newshow-11072061.html</guid>
@@ -198,54 +248,4 @@
       <link>https://nbq.nhpwr.com/newshow-11065609.html</link>
       <guid>https://nbq.nhpwr.com/newshow-11065609.html</guid>
       <pubDate>2026/12/14</pubDate>
-      <description>选购通信电源时，面对参数表上密密麻麻的数字，很多用户不知从何下手。事实上，抓住几个关键指标，就能对产品的高下做出判断。48v通信电源作为通信系统的供电基础，</description></item>
-    <item><title>嵌入式直流通信电源基本原理、核心优势及行业应用详解</title>
-      <link>https://nbq.nhpwr.com/newshow-11061793.html</link>
-      <guid>https://nbq.nhpwr.com/newshow-11061793.html</guid>
-      <pubDate>2026/12/11</pubDate>
-      <description>在通信网络向高密度、模块化方向演进的今天，嵌入式直流通信电源凭借小巧的体积与灵活的集成能力，成为基站机柜、机房设备与各类通信终端中常见的供电单元。</description></item>
-    <item><title>嵌入式直流通信电源特性解析，从多维度了解产品特点</title>
-      <link>https://nbq.nhpwr.com/newshow-11061798.html</link>
-      <guid>https://nbq.nhpwr.com/newshow-11061798.html</guid>
-      <pubDate>2026/12/11</pubDate>
-      <description>在通信供电系统中，嵌入式直流通信电源承担着将交流电能转换为稳定直流电能的关键任务。不同厂家、不同型号的产品在参数表上看似相近，实际特性却各有侧重。</description></item>
-    <item><title>48v通信电源在日常应用</title>
-      <link>https://nbq.nhpwr.com/newshow-11057432.html</link>
-      <guid>https://nbq.nhpwr.com/newshow-11057432.html</guid>
-      <pubDate>2026/12/09</pubDate>
-      <description>在通信网络的基础设施中，48v通信电源几乎无处不在——从基站机柜到数据中心，从程控交换到分布式接入，它承担着为通信设备提供稳定直流电能的职责。</description></item>
-    <item><title>如何解决功率大的48v通信电源普遍的几类难题</title>
-      <link>https://nbq.nhpwr.com/newshow-11057433.html</link>
-      <guid>https://nbq.nhpwr.com/newshow-11057433.html</guid>
-      <pubDate>2026/12/09</pubDate>
-      <description>大功率48v通信电源系统在数据中心、大型交换局与汇聚机房中承担核心供电任务，功率等级提升后，散热、均流、配电与安全等方面的矛盾会同步放大。</description></item>
-    <item><title>高频开关电源怎么选？高频开关电源选购指南</title>
-      <link>https://nbq.nhpwr.com/newshow-11054502.html</link>
-      <guid>https://nbq.nhpwr.com/newshow-11054502.html</guid>
-      <pubDate>2026/12/08</pubDate>
-      <description>高频开关电源已经取代传统线性电源，成为通信设备、工业控制与实验室系统中的主流供电方案。面对市场上繁多的品牌与参数表，如何选出适合自身需求的一台设备，</description></item>
-    <item><title>高频开关电源原理解析：性能优势与应用用途</title>
-      <link>https://nbq.nhpwr.com/newshow-11054503.html</link>
-      <guid>https://nbq.nhpwr.com/newshow-11054503.html</guid>
-      <pubDate>2026/12/08</pubDate>
-      <description>从通信设备机柜到工业自动化产线，高频开关电源几乎无处不在。它能迅速普及，根源在于工作原理上的革新：把工频交流先整流成直流，再通过高频开关变换实现电压转换与隔离。</description></item>
-    <item><title>嵌入式通信电源如何开展功率因数校准？</title>
-      <link>https://nbq.nhpwr.com/newshow-11052969.html</link>
-      <guid>https://nbq.nhpwr.com/newshow-11052969.html</guid>
-      <pubDate>2026/12/07</pubDate>
-      <description>功率因数校准是嵌入式通信电源生产与维护中的一项关键工艺，它不仅关系到整机对电网的清洁利用，也直接影响输入电流谐波、器件温升与系统运行的稳定性。</description></item>
-    <item><title>通信开关电源由哪些部分组成？各模块功能详解</title>
-      <link>https://nbq.nhpwr.com/newshow-11052971.html</link>
-      <guid>https://nbq.nhpwr.com/newshow-11052971.html</guid>
-      <pubDate>2026/12/07</pubDate>
-      <description>通信开关电源看似一台简单的机箱设备，内部却是由多个功能单元协同工作的完整系统。了解各部分的构成与职能，不仅有助于选型，也能让日常维护与故障判断更有针对性。</description></item>
-    <item><title>通信电源柜厂家解析不同环境下通信电源柜使用的区别</title>
-      <link>https://nbq.nhpwr.com/newshow-11045151.html</link>
-      <guid>https://nbq.nhpwr.com/newshow-11045151.html</guid>
-      <pubDate>2026/11/30</pubDate>
-      <description>通信电源柜作为整个通信机房供电体系的核心载体，承担着交流配电、整流变换、直流分配以及蓄电池管理等多重职能。能华机电电源在长期的生产与服务实践中发现，</description></item>
-    <item><title>通信电源柜厂家教你辨别通信电源柜产品质量的几个关键参数</title>
-      <link>https://nbq.nhpwr.com/newshow-11045152.html</link>
-      <guid>https://nbq.nhpwr.com/newshow-11045152.html</guid>
-      <pubDate>2026/11/30</pubDate>
-      <description>通信电源柜是通信系统供电的&quot;心脏&quot;，其质量直接关系到整网设备的运行连续性。市场上的产品鱼龙混杂，报价差距悬殊，很多采购人员只看外观和价格，结果投入使用后故障频出。</description></item></channel></rss>
+      <description>选购通信电源时，面对参数表上密密麻麻的数字，很多用户不知从何下手。事实上，抓住几个关键指标，就能对产品的高下做出判断。48v通信电源作为通信系统的供电基础，</description></item></channel></rss>

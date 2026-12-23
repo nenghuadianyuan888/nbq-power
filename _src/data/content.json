@@ -6718,6 +6718,136 @@
         "5939dc3b3bf8.jpg"
       ],
       "keywords": "EPS应急电源切换"
+    },
+    {
+      "id": "11072093",
+      "type": "news",
+      "title": "UPS蓄电池容量核对与定期充放电维护方法",
+      "date": "2026/12/23",
+      "cat": "article",
+      "summary": "UPS蓄电池容量决定后备能力，定期容量核对与充放电维护可及时发现落后单体与容量衰减。本文说明UPS电池组的维护方法与核对流程。",
+      "body": "<div id=\"newcontent\">\n<p><p style=\"text-indent:2em;\"> UPS蓄电池容量决定后备能力，定期容量核对与充放电维护可及时发现落后单体与容量衰减。本文说明UPS电池组的维护方法与核对流程。 </p>\n<p style=\"text-align:center;text-indent:2em;\">\n<img align=\"\" alt=\"UPS蓄电池容量核对与定期充放电维护方法\" height=\"364\" src=\"/images/5939dc3b3bf8.jpg\" title=\"UPS蓄电池容量核对与定期充放电维护方法\" width=\"500\"/>\n</p>\n<h2 style=\"text-indent:2em;\"> 一、日常巡检 </h2>\n<p style=\"text-indent:2em;\"> 检查单体电压、连接条松紧、壳体与环境温度，记录异常鼓包、漏液与氧化。 </p>\n<p style=\"text-indent:2em;\"> 保持电池室通风清洁，避免高温潮气加速老化。 </p>\n<h2 style=\"text-indent:2em;\"> 二、容量核对 </h2>\n<p style=\"text-indent:2em;\"> 按规程做核对性充放电，记录放电曲线与单体电压，评估实际后备容量。 </p>\n<p style=\"text-indent:2em;\"> 容量核对结合环境温度修正，识别衰减趋势。 </p>\n<h2 style=\"text-indent:2em;\"> 三、落后单体处理 </h2>\n<p style=\"text-indent:2em;\"> 电压偏低的落后单体及时更换，避免拖累整组放电。 </p>\n<p style=\"text-indent:2em;\"> 更换时注意批次一致性与连接力矩。 </p>\n<h2 style=\"text-indent:2em;\"> 四、后备能力保障 </h2>\n<p style=\"text-indent:2em;\"> 按后备时长要求定期复核电池组容量与年限，临近寿命的电池提前规划更换。 </p>\n<p style=\"text-indent:2em;\"> 能华机电电源配套UPS电池柜与一体化备用电源。 </p>\n</div>",
+      "images": [
+        "5939dc3b3bf8.jpg"
+      ],
+      "keywords": "UPS电池维护核对"
+    },
+    {
+      "id": "11072094",
+      "type": "news",
+      "title": "UPS旁路切换、冗余并机与供电可用性设计",
+      "date": "2026/12/23",
+      "cat": "article",
+      "summary": "UPS通过旁路切换、冗余并机与备份配置提升供电可用性，避免单点故障与检修停机。本文说明旁路切换、并机冗余在可用性设计中的作用。",
+      "body": "<div id=\"newcontent\">\n<p><p style=\"text-indent:2em;\"> UPS通过旁路切换、冗余并机与备份配置提升供电可用性，避免单点故障与检修停机。本文说明旁路切换、并机冗余在可用性设计中的作用。 </p>\n<p style=\"text-align:center;text-indent:2em;\">\n<img align=\"\" alt=\"UPS旁路切换、冗余并机与供电可用性设计\" height=\"364\" src=\"/images/a571a86d6b17.jpg\" title=\"UPS旁路切换、冗余并机与供电可用性设计\" width=\"500\"/>\n</p>\n<h2 style=\"text-indent:2em;\"> 一、旁路切换 </h2>\n<p style=\"text-indent:2em;\"> UPS在检修或过载时可经旁路供电，保证负载不中断，旁路切换与恢复需规范操作。 </p>\n<p style=\"text-indent:2em;\"> 旁路回路与开关按负载容量配置。 </p>\n<h2 style=\"text-indent:2em;\"> 二、冗余并机 </h2>\n<p style=\"text-indent:2em;\"> 多台UPS并机提升总容量与冗余度，单台故障时其余设备继续承担负载。 </p>\n<p style=\"text-indent:2em;\"> 并机通信与均流参数需统一，保证负载均衡。 </p>\n<h2 style=\"text-indent:2em;\"> 三、可用性设计 </h2>\n<p style=\"text-indent:2em;\"> 按设备重要性确定冗余等级与备份数量，兼顾可靠性与投资。 </p>\n<p style=\"text-indent:2em;\"> 模块化结构便于在线更换与分期扩容。 </p>\n<h2 style=\"text-indent:2em;\"> 四、方案配置 </h2>\n<p style=\"text-indent:2em;\"> 结合负载等级、后备时长与检修需求确定UPS配置。 </p>\n<p style=\"text-indent:2em;\"> 能华机电电源提供并机冗余UPS成套备用供电方案。 </p>\n</div>",
+      "images": [
+        "a571a86d6b17.jpg"
+      ],
+      "keywords": "UPS冗余并机旁路"
+    },
+    {
+      "id": "11072095",
+      "type": "news",
+      "title": "数据中心UPS后备时长与负载功率的配比经验",
+      "date": "2026/12/23",
+      "cat": "article",
+      "summary": "UPS后备时长由负载功率与电池容量共同决定，配比不合理会造成后备不足或投资浪费。本文说明数据中心UPS后备时长与负载功率的配比经验。",
+      "body": "<div id=\"newcontent\">\n<p><p style=\"text-indent:2em;\"> UPS后备时长由负载功率与电池容量共同决定，配比不合理会造成后备不足或投资浪费。本文说明数据中心UPS后备时长与负载功率的配比经验。 </p>\n<p style=\"text-align:center;text-indent:2em;\">\n<img align=\"\" alt=\"数据中心UPS后备时长与负载功率的配比经验\" height=\"364\" src=\"/images/1ade8dae1b48.jpg\" title=\"数据中心UPS后备时长与负载功率的配比经验\" width=\"500\"/>\n</p>\n<h2 style=\"text-indent:2em;\"> 一、负载功率统计 </h2>\n<p style=\"text-indent:2em;\"> 先统计持续负载与峰值功率，作为UPS额定容量与电池配置的基础。 </p>\n<p style=\"text-indent:2em;\"> 感性与冲击性负载预留合理余量。 </p>\n<h2 style=\"text-indent:2em;\"> 二、后备时长核算 </h2>\n<p style=\"text-indent:2em;\"> 按要求的后备时间反推电池容量，考虑温度、老化与放电深度的折减。 </p>\n<p style=\"text-indent:2em;\"> 关键负载的后备时长需结合柴油发电或其他应急电源安排。 </p>\n<h2 style=\"text-indent:2em;\"> 三、容量配比 </h2>\n<p style=\"text-indent:2em;\"> UPS额定功率与负载匹配并预留裕度，避免长期高负荷运行。 </p>\n<p style=\"text-indent:2em;\"> 电池组按后备时长与年限定期复核。 </p>\n<h2 style=\"text-indent:2em;\"> 四、方案落地 </h2>\n<p style=\"text-indent:2em;\"> 按数据中心等级与应急供电方案确定UPS与电池配置。 </p>\n<p style=\"text-indent:2em;\"> 能华机电电源可提供成套UPS备用供电与电池柜方案。 </p>\n</div>",
+      "images": [
+        "1ade8dae1b48.jpg"
+      ],
+      "keywords": "UPS后备时长配比"
+    },
+    {
+      "id": "11072096",
+      "type": "news",
+      "title": "UPS电源日常巡检的电气指标与告警项",
+      "date": "2026/12/23",
+      "cat": "article",
+      "summary": "UPS日常巡检及时发现电压、电流、温升与告警异常，可避免故障扩大。本文列出UPS巡检应关注的主要电气指标与常见告警项。",
+      "body": "<div id=\"newcontent\">\n<p><p style=\"text-indent:2em;\"> UPS日常巡检及时发现电压、电流、温升与告警异常，可避免故障扩大。本文列出UPS巡检应关注的主要电气指标与常见告警项。 </p>\n<p style=\"text-align:center;text-indent:2em;\">\n<img align=\"\" alt=\"UPS电源日常巡检的电气指标与告警项\" height=\"364\" src=\"/images/5939dc3b3bf8.jpg\" title=\"UPS电源日常巡检的电气指标与告警项\" width=\"500\"/>\n</p>\n<h2 style=\"text-indent:2em;\"> 一、电气指标核对 </h2>\n<p style=\"text-indent:2em;\"> 核对输出电压、各支路电流与并机负载分配，记录偏差与趋势。 </p>\n<p style=\"text-indent:2em;\"> 电压漂移、电流突增往往是早期故障信号。 </p>\n<h2 style=\"text-indent:2em;\"> 二、温升与散热 </h2>\n<p style=\"text-indent:2em;\"> 检查风机运转、柜内温度与风道，结合测温排查发热点与接触不良。 </p>\n<p style=\"text-indent:2em;\"> 滤网与风道定期清理，避免散热不足。 </p>\n<h2 style=\"text-indent:2em;\"> 三、常见告警 </h2>\n<p style=\"text-indent:2em;\"> 过压、欠压、过载、过热、电池低压等告警分别对应不同工况，先判断类型再处置。 </p>\n<p style=\"text-indent:2em;\"> 电池告警需结合容量与单体状态检查。 </p>\n<h2 style=\"text-indent:2em;\"> 四、记录与跟踪 </h2>\n<p style=\"text-indent:2em;\"> 巡检指标与告警形成记录，便于横向对比与趋势分析。 </p>\n<p style=\"text-indent:2em;\"> 能华机电电源配套监控显示，集中查看UPS运行状态。 </p>\n</div>",
+      "images": [
+        "5939dc3b3bf8.jpg"
+      ],
+      "keywords": "UPS巡检告警"
+    },
+    {
+      "id": "11072097",
+      "type": "news",
+      "title": "电力UPS在恶劣工况下的散热与防腐考量",
+      "date": "2026/12/23",
+      "cat": "article",
+      "summary": "工业与电力现场常伴随高温、粉尘、潮湿与腐蚀气体，UPS的散热与防腐设计影响长期可靠性。本文说明恶劣工况下UPS的散热、防尘与防腐考量。",
+      "body": "<div id=\"newcontent\">\n<p><p style=\"text-indent:2em;\"> 工业与电力现场常伴随高温、粉尘、潮湿与腐蚀气体，UPS的散热与防腐设计影响长期可靠性。本文说明恶劣工况下UPS的散热、防尘与防腐考量。 </p>\n<p style=\"text-align:center;text-indent:2em;\">\n<img align=\"\" alt=\"电力UPS在恶劣工况下的散热与防腐考量\" height=\"364\" src=\"/images/a571a86d6b17.jpg\" title=\"电力UPS在恶劣工况下的散热与防腐考量\" width=\"500\"/>\n</p>\n<h2 style=\"text-indent:2em;\"> 一、散热与高温 </h2>\n<p style=\"text-indent:2em;\"> 高温环境加剧器件温升，需在风道、散热器与容量裕度上针对性设计。 </p>\n<p style=\"text-indent:2em;\"> 接近温度上限时按工况降额运行。 </p>\n<h2 style=\"text-indent:2em;\"> 二、防尘防潮 </h2>\n<p style=\"text-indent:2em;\"> 柜体防护等级与密封条满足现场粉尘、潮气要求，进出线孔做好封堵。 </p>\n<p style=\"text-indent:2em;\"> 电路板与端子做防潮防腐处理。 </p>\n<h2 style=\"text-indent:2em;\"> 三、防腐措施 </h2>\n<p style=\"text-indent:2em;\"> 金属件、连接器与紧固件按腐蚀环境选型，防止锈蚀与松动。 </p>\n<p style=\"text-indent:2em;\"> 定期巡检排查氧化、锈蚀与发热部位。 </p>\n<h2 style=\"text-indent:2em;\"> 四、成套配置 </h2>\n<p style=\"text-indent:2em;\"> 按现场极端温度、粉尘与腐蚀条件确定UPS防护与容量配置。 </p>\n<p style=\"text-indent:2em;\"> 能华机电电源提供工业工况适用的成套UPS备用电源。 </p>\n</div>",
+      "images": [
+        "a571a86d6b17.jpg"
+      ],
+      "keywords": "电力UPS散热防腐"
+    },
+    {
+      "id": "11072098",
+      "type": "news",
+      "title": "成套定制电源的需求沟通与参数确认流程",
+      "date": "2026/12/23",
+      "cat": "article",
+      "summary": "成套定制电源需要在前期把功率、电压、保护、工况与接口参数确认清楚，避免后期反复变更。本文说明定制电源从需求沟通到参数确认的基本流程。",
+      "body": "<div id=\"newcontent\">\n<p><p style=\"text-indent:2em;\"> 成套定制电源需要在前期把功率、电压、保护、工况与接口参数确认清楚，避免后期反复变更。本文说明定制电源从需求沟通到参数确认的基本流程。 </p>\n<p style=\"text-align:center;text-indent:2em;\">\n<img align=\"\" alt=\"成套定制电源的需求沟通与参数确认流程\" height=\"364\" src=\"/images/3b3017acbd9e.jpg\" title=\"成套定制电源的需求沟通与参数确认流程\" width=\"500\"/>\n</p>\n<h2 style=\"text-indent:2em;\"> 一、明确负载与工况 </h2>\n<p style=\"text-indent:2em;\"> 沟通负载类型、持续与峰值功率、输入来源、输出电压等级与使用环境。 </p>\n<p style=\"text-indent:2em;\"> 明确是否存在冲击、感性、高温、粉尘或盐雾等特殊工况。 </p>\n<h2 style=\"text-indent:2em;\"> 二、参数确认清单 </h2>\n<p style=\"text-indent:2em;\"> 逐项确认额定功率、电压电流、稳压精度、保护配置、冗余备份与监控接口。 </p>\n<p style=\"text-indent:2em;\"> 确定支路数量、空开规格与进线出线方式。 </p>\n<h2 style=\"text-indent:2em;\"> 三、方案与图纸 </h2>\n<p style=\"text-indent:2em;\"> 根据需求形成成套方案与柜体布置图纸，核对走线、接地与防护等级。 </p>\n<p style=\"text-indent:2em;\"> 关键参数与客户书面确认后再进入生产。 </p>\n<h2 style=\"text-indent:2em;\"> 四、交付测试 </h2>\n<p style=\"text-indent:2em;\"> 设备出厂前完成空载、满载与保护测试，记录实测指标。 </p>\n<p style=\"text-indent:2em;\"> 能华机电电源可按现场工况提供成套定制电源柜与供电方案。 </p>\n</div>",
+      "images": [
+        "3b3017acbd9e.jpg"
+      ],
+      "keywords": "定制电源需求确认"
+    },
+    {
+      "id": "11072099",
+      "type": "news",
+      "title": "按工况定制功率、电压与保护配置的注意事项",
+      "date": "2026/12/23",
+      "cat": "article",
+      "summary": "定制电源的功率、电压与保护配置必须与实际工况匹配，参数过高浪费投资，过低影响可靠性。本文说明定制时这三类参数的配置注意事项。",
+      "body": "<div id=\"newcontent\">\n<p><p style=\"text-indent:2em;\"> 定制电源的功率、电压与保护配置必须与实际工况匹配，参数过高浪费投资，过低影响可靠性。本文说明定制时这三类参数的配置注意事项。 </p>\n<p style=\"text-align:center;text-indent:2em;\">\n<img align=\"\" alt=\"按工况定制功率、电压与保护配置的注意事项\" height=\"364\" src=\"/images/4d35c5699190.jpg\" title=\"按工况定制功率、电压与保护配置的注意事项\" width=\"500\"/>\n</p>\n<h2 style=\"text-indent:2em;\"> 一、功率与余量 </h2>\n<p style=\"text-indent:2em;\"> 按持续负载并预留冲击与余量选择额定功率，避免长期满负荷运行。 </p>\n<p style=\"text-indent:2em;\"> 感性与冲击性负载单独核算启动余量。 </p>\n<h2 style=\"text-indent:2em;\"> 二、电压等级匹配 </h2>\n<p style=\"text-indent:2em;\"> 输入输出电压覆盖工况区间，稳压精度满足后级负载要求。 </p>\n<p style=\"text-indent:2em;\"> 多路输出分别核对各支路电压与电流。 </p>\n<h2 style=\"text-indent:2em;\"> 三、保护配置 </h2>\n<p style=\"text-indent:2em;\"> 过压、过流、过载、过热与缺相保护按负载特性设定，空开与导线规格匹配。 </p>\n<p style=\"text-indent:2em;\"> 关键回路配置冗余与备份。 </p>\n<h2 style=\"text-indent:2em;\"> 四、工况适配 </h2>\n<p style=\"text-indent:2em;\"> 高温、粉尘、盐雾等工况在散热、防护与器件选型上预留裕度。 </p>\n<p style=\"text-indent:2em;\"> 能华机电电源按工况定制功率、电压与保护成套方案。 </p>\n</div>",
+      "images": [
+        "4d35c5699190.jpg"
+      ],
+      "keywords": "定制电源功率电压保护"
+    },
+    {
+      "id": "11072100",
+      "type": "news",
+      "title": "定制电源柜内部走线、接地与防护等级选择",
+      "date": "2026/12/23",
+      "cat": "article",
+      "summary": "成套电源柜的内部走线、接地与防护等级，关系到供电安全与后期检修。本文说明定制柜内走线规范、接地做法与防护等级选择要点。",
+      "body": "<div id=\"newcontent\">\n<p><p style=\"text-indent:2em;\"> 成套电源柜的内部走线、接地与防护等级，关系到供电安全与后期检修。本文说明定制柜内走线规范、接地做法与防护等级选择要点。 </p>\n<p style=\"text-align:center;text-indent:2em;\">\n<img align=\"\" alt=\"定制电源柜内部走线、接地与防护等级选择\" height=\"364\" src=\"/images/8c33dc262ede.jpg\" title=\"定制电源柜内部走线、接地与防护等级选择\" width=\"500\"/>\n</p>\n<h2 style=\"text-indent:2em;\"> 一、内部走线 </h2>\n<p style=\"text-indent:2em;\"> 强弱信号分开布置，主回路与信号线规整走线，端子与空开标识清楚。 </p>\n<p style=\"text-indent:2em;\"> 导线载流与端子规格匹配，预留备用端子。 </p>\n<h2 style=\"text-indent:2em;\"> 二、接地与等电位 </h2>\n<p style=\"text-indent:2em;\"> 柜体、母排与设备接地可靠，接地母排连通，等电位连接完整。 </p>\n<p style=\"text-indent:2em;\"> 信号线屏蔽单端接地，避免形成环流。 </p>\n<h2 style=\"text-indent:2em;\"> 三、防护等级选择 </h2>\n<p style=\"text-indent:2em;\"> 按现场粉尘、潮湿与溅水情况确定柜体防护等级，密封条与封堵配合到位。 </p>\n<p style=\"text-indent:2em;\"> 户外与多尘环境需提高防护级别。 </p>\n<h2 style=\"text-indent:2em;\"> 四、检修与扩容 </h2>\n<p style=\"text-indent:2em;\"> 模块更换与接线位置预留检修空间，支路便于后期增减负载。 </p>\n<p style=\"text-indent:2em;\"> 能华机电电源成套柜按走线、接地与防护规范设计交付。 </p>\n</div>",
+      "images": [
+        "8c33dc262ede.jpg"
+      ],
+      "keywords": "电源柜走线接地防护"
+    },
+    {
+      "id": "11072101",
+      "type": "news",
+      "title": "特殊工况（粉尘、盐雾、高温）电源的防护选型",
+      "date": "2026/12/23",
+      "cat": "article",
+      "summary": "粉尘、盐雾、高温等特殊工况对电源的防护等级、器件选型与散热提出更高要求。本文说明恶劣环境下电源的防护选型思路。",
+      "body": "<div id=\"newcontent\">\n<p><p style=\"text-indent:2em;\"> 粉尘、盐雾、高温等特殊工况对电源的防护等级、器件选型与散热提出更高要求。本文说明恶劣环境下电源的防护选型思路。 </p>\n<p style=\"text-align:center;text-indent:2em;\">\n<img align=\"\" alt=\"特殊工况（粉尘、盐雾、高温）电源的防护选型\" height=\"364\" src=\"/images/3b3017acbd9e.jpg\" title=\"特殊工况（粉尘、盐雾、高温）电源的防护选型\" width=\"500\"/>\n</p>\n<h2 style=\"text-indent:2em;\"> 一、粉尘环境 </h2>\n<p style=\"text-indent:2em;\"> 防尘等级与滤网、进出风口设计减少粉尘进入，定期清理风道与滤网。 </p>\n<p style=\"text-indent:2em;\"> 电路板与端子做防尘处理，防止积尘影响绝缘与散热。 </p>\n<h2 style=\"text-indent:2em;\"> 二、盐雾与潮湿 </h2>\n<p style=\"text-indent:2em;\"> 盐雾环境金属件、连接器按防腐选型，柜体密封与防潮处理到位。 </p>\n<p style=\"text-indent:2em;\"> 定期巡检锈蚀与氧化部位。 </p>\n<h2 style=\"text-indent:2em;\"> 三、高温工况 </h2>\n<p style=\"text-indent:2em;\"> 高温环境在散热器、风道与容量裕度上针对性设计，必要时降额运行。 </p>\n<p style=\"text-indent:2em;\"> 关注器件结温与电容寿命。 </p>\n<h2 style=\"text-indent:2em;\"> 四、成套适配 </h2>\n<p style=\"text-indent:2em;\"> 按极端工况确定防护等级、器件防腐与散热配置。 </p>\n<p style=\"text-indent:2em;\"> 能华机电电源可提供特殊工况成套防护电源柜。 </p>\n</div>",
+      "images": [
+        "3b3017acbd9e.jpg"
+      ],
+      "keywords": "特殊工况电源防护"
+    },
+    {
+      "id": "11072102",
+      "type": "news",
+      "title": "成套电源设备交付前的出厂测试与验收要点",
+      "date": "2026/12/23",
+      "cat": "article",
+      "summary": "成套电源设备交付前的出厂测试与验收，是保障现场供电可靠的最后环节。本文说明出厂测试项目、验收指标与资料交付要点。",
+      "body": "<div id=\"newcontent\">\n<p><p style=\"text-indent:2em;\"> 成套电源设备交付前的出厂测试与验收，是保障现场供电可靠的最后环节。本文说明出厂测试项目、验收指标与资料交付要点。 </p>\n<p style=\"text-align:center;text-indent:2em;\">\n<img align=\"\" alt=\"成套电源设备交付前的出厂测试与验收要点\" height=\"364\" src=\"/images/4d35c5699190.jpg\" title=\"成套电源设备交付前的出厂测试与验收要点\" width=\"500\"/>\n</p>\n<h2 style=\"text-indent:2em;\"> 一、空载与满载测试 </h2>\n<p style=\"text-indent:2em;\"> 完成空载试运行与满载考核，核对输出电压、电流、稳压精度与温升。 </p>\n<p style=\"text-indent:2em;\"> 记录实测数据，确认与方案参数一致。 </p>\n<h2 style=\"text-indent:2em;\"> 二、保护与告警测试 </h2>\n<p style=\"text-indent:2em;\"> 验证过压、过流、过载、过热等保护动作与告警指示是否正常。 </p>\n<p style=\"text-indent:2em;\"> 冗余与切换功能按方案测试。 </p>\n<h2 style=\"text-indent:2em;\"> 三、外观与接线检查 </h2>\n<p style=\"text-indent:2em;\"> 检查走线、接地、标识、端子压接与防护封堵，确认柜体整洁牢固。 </p>\n<p style=\"text-indent:2em;\"> 核对支路数量、空开规格与图纸一致。 </p>\n<h2 style=\"text-indent:2em;\"> 四、资料交付 </h2>\n<p style=\"text-indent:2em;\"> 交付测试记录、原理图、支路清单与使用说明，便于现场运维。 </p>\n<p style=\"text-indent:2em;\"> 能华机电电源成套设备出厂前完成成套测试与验收资料整理。 </p>\n</div>",
+      "images": [
+        "4d35c5699190.jpg"
+      ],
+      "keywords": "电源出厂测试验收"
     }
   ],
   "cats": {
