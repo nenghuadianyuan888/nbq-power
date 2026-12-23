@@ -99,6 +99,56 @@
       <guid>https://nbq.nhpwr.com/newshow-11072082.html</guid>
       <pubDate>2026/12/23</pubDate>
       <description>风扇过载、异响与风道堵塞是逆变器过热告警的常见诱因。及时检查散热风道与风机状态，能避免因散热不足造成的故障。本文说明相关检查要点。</description></item>
+    <item><title>DC-DC直流变换器输入输出电压等级的匹配原则</title>
+      <link>https://nbq.nhpwr.com/newshow-11072083.html</link>
+      <guid>https://nbq.nhpwr.com/newshow-11072083.html</guid>
+      <pubDate>2026/12/23</pubDate>
+      <description>DC-DC直流变换器把一种直流电压变换为另一种等级，输入输出电压匹配是选型的首要前提。本文说明变换器电压等级匹配、压差范围与功率配比的基本原则。</description></item>
+    <item><title>直流变换器在通信供电中的隔离与稳压方案</title>
+      <link>https://nbq.nhpwr.com/newshow-11072084.html</link>
+      <guid>https://nbq.nhpwr.com/newshow-11072084.html</guid>
+      <pubDate>2026/12/23</pubDate>
+      <description>通信供电中，直流变换器常承担隔离与稳压功能，把不同电压等级的直流回路可靠衔接。本文说明变换器隔离方式、稳压方案与在通信供电中的作用。</description></item>
+    <item><title>多支路直流变换器负载不均时的均衡措施</title>
+      <link>https://nbq.nhpwr.com/newshow-11072085.html</link>
+      <guid>https://nbq.nhpwr.com/newshow-11072085.html</guid>
+      <pubDate>2026/12/23</pubDate>
+      <description>多支路变换器并联运行时，负载不均会使部分模块重载、温升偏高。本文说明直流变换器负载不均的成因与均衡措施。</description></item>
+    <item><title>直流变换器效率、温升与散热设计要点</title>
+      <link>https://nbq.nhpwr.com/newshow-11072086.html</link>
+      <guid>https://nbq.nhpwr.com/newshow-11072086.html</guid>
+      <pubDate>2026/12/23</pubDate>
+      <description>效率与温升直接决定直流变换器的能耗、寿命与运行稳定性。本文从损耗来源、散热设计与温升控制几个方面，说明变换器的效率与散热要点。</description></item>
+    <item><title>机柜内直流变换器的安装间距与风道布置</title>
+      <link>https://nbq.nhpwr.com/newshow-11072087.html</link>
+      <guid>https://nbq.nhpwr.com/newshow-11072087.html</guid>
+      <pubDate>2026/12/23</pubDate>
+      <description>机柜内变换器的安装间距、走线与风道布置，直接影响散热与检修安全。本文说明机柜内直流变换器的安装间距、风道与布线要点。</description></item>
+    <item><title>直流变换器故障波形与采样回路排查思路</title>
+      <link>https://nbq.nhpwr.com/newshow-11072088.html</link>
+      <guid>https://nbq.nhpwr.com/newshow-11072088.html</guid>
+      <pubDate>2026/12/23</pubDate>
+      <description>变换器输出异常时，波形与采样回路是重要的排查方向。本文说明从输出波形、采样信号到模块一致性的故障排查思路。</description></item>
+    <item><title>车载与移动场景直流变换器的振动与防护</title>
+      <link>https://nbq.nhpwr.com/newshow-11072089.html</link>
+      <guid>https://nbq.nhpwr.com/newshow-11072089.html</guid>
+      <pubDate>2026/12/23</pubDate>
+      <description>车载、移动与便携场景下，直流变换器要承受振动、颠簸与温湿度变化，防护要求与机房工况不同。本文说明移动场景变换器的振动、固定与防护要点。</description></item>
+    <item><title>直流变换器冗余备份在关键供电回路的作用</title>
+      <link>https://nbq.nhpwr.com/newshow-11072090.html</link>
+      <guid>https://nbq.nhpwr.com/newshow-11072090.html</guid>
+      <pubDate>2026/12/23</pubDate>
+      <description>关键供电回路采用变换器冗余备份，可在单台设备故障时保障负载持续供电。本文说明直流变换器冗余备份的形式、余量与适用场景。</description></item>
+    <item><title>电力专用UPS与普通商用UPS在通信供电中的区别</title>
+      <link>https://nbq.nhpwr.com/newshow-11072091.html</link>
+      <guid>https://nbq.nhpwr.com/newshow-11072091.html</guid>
+      <pubDate>2026/12/23</pubDate>
+      <description>电力专用UPS与普通商用UPS在供电可靠性、工况适应性与配置上存在差异。通信与电力场景对不间断供电要求高，选型时需区分两者适用范围。本文说明主要区别。</description></item>
+    <item><title>EPS应急电源在停电切换中的响应时间与配置</title>
+      <link>https://nbq.nhpwr.com/newshow-11072092.html</link>
+      <guid>https://nbq.nhpwr.com/newshow-11072092.html</guid>
+      <pubDate>2026/12/23</pubDate>
+      <description>EPS应急电源在市电中断时为关键设备提供应急供电，切换响应时间与后备时长是配置的关键指标。本文说明EPS的切换过程、响应时间与配置要点。</description></item>
     <item><title>逆变电源生产厂家质量指标极性实现自动调整的关键</title>
       <link>https://nbq.nhpwr.com/newshow-11072061.html</link>
       <guid>https://nbq.nhpwr.com/newshow-11072061.html</guid>
@@ -198,54 +248,4 @@
       <link>https://nbq.nhpwr.com/newshow-11045152.html</link>
       <guid>https://nbq.nhpwr.com/newshow-11045152.html</guid>
       <pubDate>2026/11/30</pubDate>
-      <description>通信电源柜是通信系统供电的&quot;心脏&quot;，其质量直接关系到整网设备的运行连续性。市场上的产品鱼龙混杂，报价差距悬殊，很多采购人员只看外观和价格，结果投入使用后故障频出。</description></item>
-    <item><title>抑止高频直流电源对于外发生搅扰的次要办法</title>
-      <link>https://nbq.nhpwr.com/newshow-11043462.html</link>
-      <guid>https://nbq.nhpwr.com/newshow-11043462.html</guid>
-      <pubDate>2026/11/27</pubDate>
-      <description>抑止高频直流电源对外搅扰需组合设防：生成侧以软开关与吸收电路压低噪声，线路以EMI滤波切断传导路径，空间以屏蔽与规范布局拦截辐射，接地防雷提供泄放通道，工程安装以规范布线与现场测试收口。本文逐层论述各类办法的实施要点。</description></item>
-    <item><title>高频电源的定期保养关系到系统的可靠性和寿命</title>
-      <link>https://nbq.nhpwr.com/newshow-11043464.html</link>
-      <guid>https://nbq.nhpwr.com/newshow-11043464.html</guid>
-      <pubDate>2026/11/27</pubDate>
-      <description>高频电源的劣化是渐进过程，定期保养在前兆阶段介入即可把故障消灭在萌芽状态。本文按月度巡检、季度紧固测温、年度全面校验的分级体系论述保养内容，并给出分级分责、数据台账、备件先行三个实施要点。</description></item>
-    <item><title>48v通信电源的检修方法和常见问题分析</title>
-      <link>https://nbq.nhpwr.com/newshow-11041474.html</link>
-      <guid>https://nbq.nhpwr.com/newshow-11041474.html</guid>
-      <pubDate>2026/11/25</pubDate>
-      <description>48V通信电源检修应按现象采集、分区定位、替换验证的思路分层推进。本文分析输出电压异常、模块告警、电池管理、停电异常、监控失效五类常见问题的成因与处理思路，并给出周期化预防维护体系的搭建要点。</description></item>
-    <item><title>如何来防止外界对于直流-48V通信电源设备的干扰</title>
-      <link>https://nbq.nhpwr.com/newshow-11041476.html</link>
-      <guid>https://nbq.nhpwr.com/newshow-11041476.html</guid>
-      <pubDate>2026/11/25</pubDate>
-      <description>外界干扰沿传导、辐射、耦合三条路径侵入直流-48V通信电源。本文从接地、屏蔽、滤波与浪涌抑制、隔离与布线四个层面论述系统性防干扰方法，涵盖联合接地、电磁密封、分级防雷、强弱电分离布线等工程要点。</description></item>
-    <item><title>嵌入式直流通信电源输出电压的变更就是简言之的负载作用</title>
-      <link>https://nbq.nhpwr.com/newshow-11040123.html</link>
-      <guid>https://nbq.nhpwr.com/newshow-11040123.html</guid>
-      <pubDate>2026/11/24</pubDate>
-      <description>嵌入式直流通信电源输出电压的变更，本质是负载作用的体现：静态由输出阻抗决定，动态由环路响应决定，多路输出还存在交叉调整。本文论述负载作用机理，并给出远端补偿、滤波储能与环路整定等工程抑制方法。</description></item>
-    <item><title>通信电源厂家介绍控制通信电源的方法</title>
-      <link>https://nbq.nhpwr.com/newshow-11040124.html</link>
-      <guid>https://nbq.nhpwr.com/newshow-11040124.html</guid>
-      <pubDate>2026/11/24</pubDate>
-      <description>控制通信电源是一个分层体系：PWM闭环稳压与PFC控制保证电压质量，均流控制协调多模块运行，电池管理控制守护备电根基，保护控制与远程监控守住安全边界、打通运维链路。本文逐一论述各层控制方法。</description></item>
-    <item><title>如何解决功率大的48v通信电源普遍的几类难题</title>
-      <link>https://nbq.nhpwr.com/newshow-11038623.html</link>
-      <guid>https://nbq.nhpwr.com/newshow-11038623.html</guid>
-      <pubDate>2026/11/20</pubDate>
-      <description>48V直流供电是通信行业的主流制式，从基站、传输机房到核心机房，大量通信负载都挂在48V母线上运行。功率越大，问题越集中：一台几十千瓦的大功率48v通信电源，整流模块多、输出电流大、 大功率48v通信电源的常见故障集中在电压跌落、温升过高、均流失衡、电池管理粗放与谐波污染五类。本文结合能华机电电源的现场案</description></item>
-    <item><title>高频开关电源内辅助电源的工作特性与波形解析</title>
-      <link>https://nbq.nhpwr.com/newshow-11038628.html</link>
-      <guid>https://nbq.nhpwr.com/newshow-11038628.html</guid>
-      <pubDate>2026/11/20</pubDate>
-      <description>高频开关电源之所以能够稳定输出，除了主功率变换环节，还依赖一个容易被忽视的幕后角色——辅助电源。它为控制芯片、驱动电路、采样与保护单元持续供电，</description></item>
-    <item><title>论逆变电源的系统设计与结构选型 —— 以能华机电电源产品研发实践为例</title>
-      <link>https://nbq.nhpwr.com/newshow-11037724.html</link>
-      <guid>https://nbq.nhpwr.com/newshow-11037724.html</guid>
-      <pubDate>2026/11/18</pubDate>
-      <description>在新能源、通信基站、电力应急保障等场景持续扩容的背景下，逆变电源作为直流转交流的核心电力电子装备，其系统设计逻辑与硬件结构方案，</description></item>
-    <item><title>析直流通信电源负载效应原理与危害现象 —— 能华机电电源品质管控探析</title>
-      <link>https://nbq.nhpwr.com/newshow-11037728.html</link>
-      <guid>https://nbq.nhpwr.com/newshow-11037728.html</guid>
-      <pubDate>2026/11/18</pubDate>
-      <description>在5G基站、机房通信设备、远程监控站点的供电架构中，-48V直流通信电源是通信业务稳定运行的根基。通信负载并非恒定不变，射频单元、</description></item></channel></rss>
+      <description>通信电源柜是通信系统供电的&quot;心脏&quot;，其质量直接关系到整网设备的运行连续性。市场上的产品鱼龙混杂，报价差距悬殊，很多采购人员只看外观和价格，结果投入使用后故障频出。</description></item></channel></rss>

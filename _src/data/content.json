@@ -6588,6 +6588,136 @@
         "5eb6ff95b4f4.jpg"
       ],
       "keywords": "逆变器风扇风道"
+    },
+    {
+      "id": "11072083",
+      "type": "news",
+      "title": "DC-DC直流变换器输入输出电压等级的匹配原则",
+      "date": "2026/12/23",
+      "cat": "article",
+      "summary": "DC-DC直流变换器把一种直流电压变换为另一种等级，输入输出电压匹配是选型的首要前提。本文说明变换器电压等级匹配、压差范围与功率配比的基本原则。",
+      "body": "<div id=\"newcontent\">\n<p><p style=\"text-indent:2em;\"> DC-DC直流变换器把一种直流电压变换为另一种等级，输入输出电压匹配是选型的首要前提。本文说明变换器电压等级匹配、压差范围与功率配比的基本原则。 </p>\n<p style=\"text-align:center;text-indent:2em;\">\n<img align=\"\" alt=\"DC-DC直流变换器输入输出电压等级的匹配原则\" height=\"364\" src=\"/images/f64a68f1b5e3.jpg\" title=\"DC-DC直流变换器输入输出电压等级的匹配原则\" width=\"500\"/>\n</p>\n<h2 style=\"text-indent:2em;\"> 一、输入电压范围 </h2>\n<p style=\"text-indent:2em;\"> 变换器输入应覆盖蓄电池组或直流系统的放电电压区间，避免低压段退出工作。 </p>\n<p style=\"text-indent:2em;\"> 核对输入电压上下限与欠压保护设置。 </p>\n<h2 style=\"text-indent:2em;\"> 二、输出电压等级 </h2>\n<p style=\"text-indent:2em;\"> 输出电压按后级设备额定值选择，稳压精度满足负载要求。 </p>\n<p style=\"text-indent:2em;\"> 多路输出时分别核对各支路电压与电流。 </p>\n<h2 style=\"text-indent:2em;\"> 三、压差与功率配比 </h2>\n<p style=\"text-indent:2em;\"> 输入输出压差过大时，变换器损耗与温升上升，需关注效率与散热。 </p>\n<p style=\"text-indent:2em;\"> 额定功率按持续负载并预留余量，避免长期满负荷运行。 </p>\n<h2 style=\"text-indent:2em;\"> 四、方案确认 </h2>\n<p style=\"text-indent:2em;\"> 选型前明确输入来源、输出等级与负载类型，形成成套配置。 </p>\n<p style=\"text-indent:2em;\"> 能华机电电源提供通信用DC-DC变换器与直流转换成套设备。 </p>\n</div>",
+      "images": [
+        "f64a68f1b5e3.jpg"
+      ],
+      "keywords": "直流变换器电压匹配"
+    },
+    {
+      "id": "11072084",
+      "type": "news",
+      "title": "直流变换器在通信供电中的隔离与稳压方案",
+      "date": "2026/12/23",
+      "cat": "article",
+      "summary": "通信供电中，直流变换器常承担隔离与稳压功能，把不同电压等级的直流回路可靠衔接。本文说明变换器隔离方式、稳压方案与在通信供电中的作用。",
+      "body": "<div id=\"newcontent\">\n<p><p style=\"text-indent:2em;\"> 通信供电中，直流变换器常承担隔离与稳压功能，把不同电压等级的直流回路可靠衔接。本文说明变换器隔离方式、稳压方案与在通信供电中的作用。 </p>\n<p style=\"text-align:center;text-indent:2em;\">\n<img align=\"\" alt=\"直流变换器在通信供电中的隔离与稳压方案\" height=\"364\" src=\"/images/d8c8d4850a4a.jpg\" title=\"直流变换器在通信供电中的隔离与稳压方案\" width=\"500\"/>\n</p>\n<h2 style=\"text-indent:2em;\"> 一、隔离的作用 </h2>\n<p style=\"text-indent:2em;\"> 输入输出隔离有助于抑制干扰、保护前后级回路，提升系统安全与稳定性。 </p>\n<p style=\"text-indent:2em;\"> 隔离方案结合回路接地与屏蔽设计确定。 </p>\n<h2 style=\"text-indent:2em;\"> 二、稳压方案 </h2>\n<p style=\"text-indent:2em;\"> 变换器按后级负载要求稳定输出电压，稳压精度与动态响应满足敏感设备需要。 </p>\n<p style=\"text-indent:2em;\"> 多路输出时各支路分别稳压与保护。 </p>\n<h2 style=\"text-indent:2em;\"> 三、在通信供电中的位置 </h2>\n<p style=\"text-indent:2em;\"> 直流变换器常用于通信设备、监控与辅助支路的电压变换，衔接蓄电池组与负载。 </p>\n<p style=\"text-indent:2em;\"> 冗余备份可提升关键回路供电连续性。 </p>\n<h2 style=\"text-indent:2em;\"> 四、成套配置 </h2>\n<p style=\"text-indent:2em;\"> 按电压等级、隔离要求与功率配置变换器与支路保护。 </p>\n<p style=\"text-indent:2em;\"> 能华机电电源可按通信供电工况提供成套直流转换方案。 </p>\n</div>",
+      "images": [
+        "d8c8d4850a4a.jpg"
+      ],
+      "keywords": "直流变换器隔离稳压"
+    },
+    {
+      "id": "11072085",
+      "type": "news",
+      "title": "多支路直流变换器负载不均时的均衡措施",
+      "date": "2026/12/23",
+      "cat": "article",
+      "summary": "多支路变换器并联运行时，负载不均会使部分模块重载、温升偏高。本文说明直流变换器负载不均的成因与均衡措施。",
+      "body": "<div id=\"newcontent\">\n<p><p style=\"text-indent:2em;\"> 多支路变换器并联运行时，负载不均会使部分模块重载、温升偏高。本文说明直流变换器负载不均的成因与均衡措施。 </p>\n<p style=\"text-align:center;text-indent:2em;\">\n<img align=\"\" alt=\"多支路直流变换器负载不均时的均衡措施\" height=\"364\" src=\"/images/e298f0442e79.jpg\" title=\"多支路直流变换器负载不均时的均衡措施\" width=\"500\"/>\n</p>\n<h2 style=\"text-indent:2em;\"> 一、负载不均的成因 </h2>\n<p style=\"text-indent:2em;\"> 模块参数分散、采样信号偏差与连线接触电阻差异，都会造成并联模块负载分配不均。 </p>\n<p style=\"text-indent:2em;\"> 重载模块温升与损耗随之升高。 </p>\n<h2 style=\"text-indent:2em;\"> 二、采样与连线检查 </h2>\n<p style=\"text-indent:2em;\"> 核对采样回路与接线端子，检查母排压接、接地与屏蔽，减少附加压降与干扰。 </p>\n<p style=\"text-indent:2em;\"> 保证并机通信与均流参数一致。 </p>\n<h2 style=\"text-indent:2em;\"> 三、模块一致性 </h2>\n<p style=\"text-indent:2em;\"> 更换模块尽量选用匹配批次，核对输出电压与均流特性，降低参数离散度。 </p>\n<p style=\"text-indent:2em;\"> 并机前完成参数核对与空载试运行。 </p>\n<h2 style=\"text-indent:2em;\"> 四、均衡处置 </h2>\n<p style=\"text-indent:2em;\"> 排查采样、连线与模块一致性后，观察各支路电流是否趋于均衡。 </p>\n<p style=\"text-indent:2em;\"> 能华机电电源在成套直流转换设备中按均流要求配置模块与参数。 </p>\n</div>",
+      "images": [
+        "e298f0442e79.jpg"
+      ],
+      "keywords": "直流变换器负载均衡"
+    },
+    {
+      "id": "11072086",
+      "type": "news",
+      "title": "直流变换器效率、温升与散热设计要点",
+      "date": "2026/12/23",
+      "cat": "article",
+      "summary": "效率与温升直接决定直流变换器的能耗、寿命与运行稳定性。本文从损耗来源、散热设计与温升控制几个方面，说明变换器的效率与散热要点。",
+      "body": "<div id=\"newcontent\">\n<p><p style=\"text-indent:2em;\"> 效率与温升直接决定直流变换器的能耗、寿命与运行稳定性。本文从损耗来源、散热设计与温升控制几个方面，说明变换器的效率与散热要点。 </p>\n<p style=\"text-align:center;text-indent:2em;\">\n<img align=\"\" alt=\"直流变换器效率、温升与散热设计要点\" height=\"364\" src=\"/images/f64a68f1b5e3.jpg\" title=\"直流变换器效率、温升与散热设计要点\" width=\"500\"/>\n</p>\n<h2 style=\"text-indent:2em;\"> 一、损耗与效率 </h2>\n<p style=\"text-indent:2em;\"> 变换器损耗主要来自功率器件、变压器与线路电阻，高效设计可降低发热与能耗。 </p>\n<p style=\"text-indent:2em;\"> 满载连续运行时，效率对长期用电成本影响明显。 </p>\n<h2 style=\"text-indent:2em;\"> 二、散热设计 </h2>\n<p style=\"text-indent:2em;\"> 按温升布置散热器、风道与风机，保证进排风路径顺畅，避免局部热点。 </p>\n<p style=\"text-indent:2em;\"> 柜内安装间距与风道布置利于空气流通。 </p>\n<h2 style=\"text-indent:2em;\"> 三、温升控制 </h2>\n<p style=\"text-indent:2em;\"> 高温工况下预留容量裕度，按工况适当降额运行，控制器件结温。 </p>\n<p style=\"text-indent:2em;\"> 结合测温排查母排、端子与接触器发热点。 </p>\n<h2 style=\"text-indent:2em;\"> 四、选型与验收 </h2>\n<p style=\"text-indent:2em;\"> 按负载功率、环境温度与散热条件确定变换器容量与散热配置。 </p>\n<p style=\"text-indent:2em;\"> 能华机电电源配套直流变换器机柜，按散热与防护需求设计。 </p>\n</div>",
+      "images": [
+        "f64a68f1b5e3.jpg"
+      ],
+      "keywords": "直流变换器散热效率"
+    },
+    {
+      "id": "11072087",
+      "type": "news",
+      "title": "机柜内直流变换器的安装间距与风道布置",
+      "date": "2026/12/23",
+      "cat": "article",
+      "summary": "机柜内变换器的安装间距、走线与风道布置，直接影响散热与检修安全。本文说明机柜内直流变换器的安装间距、风道与布线要点。",
+      "body": "<div id=\"newcontent\">\n<p><p style=\"text-indent:2em;\"> 机柜内变换器的安装间距、走线与风道布置，直接影响散热与检修安全。本文说明机柜内直流变换器的安装间距、风道与布线要点。 </p>\n<p style=\"text-align:center;text-indent:2em;\">\n<img align=\"\" alt=\"机柜内直流变换器的安装间距与风道布置\" height=\"364\" src=\"/images/d8c8d4850a4a.jpg\" title=\"机柜内直流变换器的安装间距与风道布置\" width=\"500\"/>\n</p>\n<h2 style=\"text-indent:2em;\"> 一、安装间距 </h2>\n<p style=\"text-indent:2em;\"> 模块之间与柜壁留出散热空间，保证风道通畅，避免紧贴安装造成热量堆积。 </p>\n<p style=\"text-indent:2em;\"> 模块排列利于上下或前后对流。 </p>\n<h2 style=\"text-indent:2em;\"> 二、风道布置 </h2>\n<p style=\"text-indent:2em;\"> 进排风路径清晰，滤网与进出风口对应布置，避免风道短路与积尘。 </p>\n<p style=\"text-indent:2em;\"> 柜内导线走线规整，不遮挡风道。 </p>\n<h2 style=\"text-indent:2em;\"> 三、布线与标识 </h2>\n<p style=\"text-indent:2em;\"> 强弱信号分开布线，接地与屏蔽规范，支路标识清楚便于检修。 </p>\n<p style=\"text-indent:2em;\"> 端子与空开规格对应，留有备用端子。 </p>\n<h2 style=\"text-indent:2em;\"> 四、检修空间 </h2>\n<p style=\"text-indent:2em;\"> 模块更换与接线位置预留检修空间，便于巡检与后期扩容。 </p>\n<p style=\"text-indent:2em;\"> 能华机电电源成套变换器机柜按安装间距与风道要求设计。 </p>\n</div>",
+      "images": [
+        "d8c8d4850a4a.jpg"
+      ],
+      "keywords": "变换器机柜安装风道"
+    },
+    {
+      "id": "11072088",
+      "type": "news",
+      "title": "直流变换器故障波形与采样回路排查思路",
+      "date": "2026/12/23",
+      "cat": "article",
+      "summary": "变换器输出异常时，波形与采样回路是重要的排查方向。本文说明从输出波形、采样信号到模块一致性的故障排查思路。",
+      "body": "<div id=\"newcontent\">\n<p><p style=\"text-indent:2em;\"> 变换器输出异常时，波形与采样回路是重要的排查方向。本文说明从输出波形、采样信号到模块一致性的故障排查思路。 </p>\n<p style=\"text-align:center;text-indent:2em;\">\n<img align=\"\" alt=\"直流变换器故障波形与采样回路排查思路\" height=\"364\" src=\"/images/e298f0442e79.jpg\" title=\"直流变换器故障波形与采样回路排查思路\" width=\"500\"/>\n</p>\n<h2 style=\"text-indent:2em;\"> 一、先看输出波形 </h2>\n<p style=\"text-indent:2em;\"> 用示波器观察输出电压波形，结合纹波、失真与动态波动判断故障部位。 </p>\n<p style=\"text-indent:2em;\"> 波形异常时区分采样问题、模块问题还是负载问题。 </p>\n<h2 style=\"text-indent:2em;\"> 二、采样回路核查 </h2>\n<p style=\"text-indent:2em;\"> 核对取样电阻、接线端子与接触电阻，检查采样信号是否存在偏差与干扰。 </p>\n<p style=\"text-indent:2em;\"> 接地与屏蔽不良会影响采样判断。 </p>\n<h2 style=\"text-indent:2em;\"> 三、模块一致性比对 </h2>\n<p style=\"text-indent:2em;\"> 比对各模块输出特性与参数一致性，必要时更换匹配批次模块。 </p>\n<p style=\"text-indent:2em;\"> 并机参数与通信联动重新核对。 </p>\n<h2 style=\"text-indent:2em;\"> 四、记录与处置 </h2>\n<p style=\"text-indent:2em;\"> 排查过程与波形记录留档，便于复现与后续维护。 </p>\n<p style=\"text-indent:2em;\"> 能华机电电源提供直流变换器及配套监控与检修支持。 </p>\n</div>",
+      "images": [
+        "e298f0442e79.jpg"
+      ],
+      "keywords": "变换器故障排查"
+    },
+    {
+      "id": "11072089",
+      "type": "news",
+      "title": "车载与移动场景直流变换器的振动与防护",
+      "date": "2026/12/23",
+      "cat": "article",
+      "summary": "车载、移动与便携场景下，直流变换器要承受振动、颠簸与温湿度变化，防护要求与机房工况不同。本文说明移动场景变换器的振动、固定与防护要点。",
+      "body": "<div id=\"newcontent\">\n<p><p style=\"text-indent:2em;\"> 车载、移动与便携场景下，直流变换器要承受振动、颠簸与温湿度变化，防护要求与机房工况不同。本文说明移动场景变换器的振动、固定与防护要点。 </p>\n<p style=\"text-align:center;text-indent:2em;\">\n<img align=\"\" alt=\"车载与移动场景直流变换器的振动与防护\" height=\"364\" src=\"/images/f64a68f1b5e3.jpg\" title=\"车载与移动场景直流变换器的振动与防护\" width=\"500\"/>\n</p>\n<h2 style=\"text-indent:2em;\"> 一、振动与固定 </h2>\n<p style=\"text-indent:2em;\"> 车载移动场景中设备需牢固固定，防止颠簸松动，紧固件与连接器按振动工况选型。 </p>\n<p style=\"text-indent:2em;\"> 内部走线与器件固定可靠，避免振动引起接触不良。 </p>\n<h2 style=\"text-indent:2em;\"> 二、温湿度与防尘 </h2>\n<p style=\"text-indent:2em;\"> 移动环境温湿度与粉尘变化大，器件与柜体按户外防护要求选型。 </p>\n<p style=\"text-indent:2em;\"> 防潮、防尘与防腐处理结合现场环境确定。 </p>\n<h2 style=\"text-indent:2em;\"> 三、电气与散热 </h2>\n<p style=\"text-indent:2em;\"> 移动设备散热空间有限，需在效率与风道上做针对性设计，预留容量裕度。 </p>\n<p style=\"text-indent:2em;\"> 关注电池输入电压区间与低压保护。 </p>\n<h2 style=\"text-indent:2em;\"> 四、成套适配 </h2>\n<p style=\"text-indent:2em;\"> 按车载或移动工况确定安装方式、防护等级与功率配置。 </p>\n<p style=\"text-indent:2em;\"> 能华机电电源可提供移动场景直流变换成套设备。 </p>\n</div>",
+      "images": [
+        "f64a68f1b5e3.jpg"
+      ],
+      "keywords": "车载变换器防护"
+    },
+    {
+      "id": "11072090",
+      "type": "news",
+      "title": "直流变换器冗余备份在关键供电回路的作用",
+      "date": "2026/12/23",
+      "cat": "article",
+      "summary": "关键供电回路采用变换器冗余备份，可在单台设备故障时保障负载持续供电。本文说明直流变换器冗余备份的形式、余量与适用场景。",
+      "body": "<div id=\"newcontent\">\n<p><p style=\"text-indent:2em;\"> 关键供电回路采用变换器冗余备份，可在单台设备故障时保障负载持续供电。本文说明直流变换器冗余备份的形式、余量与适用场景。 </p>\n<p style=\"text-align:center;text-indent:2em;\">\n<img align=\"\" alt=\"直流变换器冗余备份在关键供电回路的作用\" height=\"364\" src=\"/images/d8c8d4850a4a.jpg\" title=\"直流变换器冗余备份在关键供电回路的作用\" width=\"500\"/>\n</p>\n<h2 style=\"text-indent:2em;\"> 一、冗余对可用性的作用 </h2>\n<p style=\"text-indent:2em;\"> 备份变换器在主设备故障时自动接管负载，避免单点故障造成供电中断。 </p>\n<p style=\"text-indent:2em;\"> 对通信、监控等关键回路，冗余是连续性的重要保障。 </p>\n<h2 style=\"text-indent:2em;\"> 二、并机与备份配置 </h2>\n<p style=\"text-indent:2em;\"> 模块化并机实现容量叠加与均流，备份模块在线热备，故障时无缝切换。 </p>\n<p style=\"text-indent:2em;\"> 并机通信与均流参数保持一致。 </p>\n<h2 style=\"text-indent:2em;\"> 三、容量余量 </h2>\n<p style=\"text-indent:2em;\"> 冗余数量按设备重要性与检修周期确定，兼顾可靠性与投资。 </p>\n<p style=\"text-indent:2em;\"> 冗余度过高会增加成本与占地。 </p>\n<h2 style=\"text-indent:2em;\"> 四、方案落地 </h2>\n<p style=\"text-indent:2em;\"> 按回路重要性确定冗余等级与变换器数量。 </p>\n<p style=\"text-indent:2em;\"> 能华机电电源在成套方案中配置变换器冗余与备份模块。 </p>\n</div>",
+      "images": [
+        "d8c8d4850a4a.jpg"
+      ],
+      "keywords": "变换器冗余备份"
+    },
+    {
+      "id": "11072091",
+      "type": "news",
+      "title": "电力专用UPS与普通商用UPS在通信供电中的区别",
+      "date": "2026/12/23",
+      "cat": "article",
+      "summary": "电力专用UPS与普通商用UPS在供电可靠性、工况适应性与配置上存在差异。通信与电力场景对不间断供电要求高，选型时需区分两者适用范围。本文说明主要区别。",
+      "body": "<div id=\"newcontent\">\n<p><p style=\"text-indent:2em;\"> 电力专用UPS与普通商用UPS在供电可靠性、工况适应性与配置上存在差异。通信与电力场景对不间断供电要求高，选型时需区分两者适用范围。本文说明主要区别。 </p>\n<p style=\"text-align:center;text-indent:2em;\">\n<img align=\"\" alt=\"电力专用UPS与普通商用UPS在通信供电中的区别\" height=\"364\" src=\"/images/1ade8dae1b48.jpg\" title=\"电力专用UPS与普通商用UPS在通信供电中的区别\" width=\"500\"/>\n</p>\n<h2 style=\"text-indent:2em;\"> 一、工况适应性 </h2>\n<p style=\"text-indent:2em;\"> 电力专用UPS针对工业与电力现场工况设计，在散热、防腐与过载能力上更贴合恶劣环境。 </p>\n<p style=\"text-indent:2em;\"> 普通商用UPS多用于机房与办公场景。 </p>\n<h2 style=\"text-indent:2em;\"> 二、可靠性与冗余 </h2>\n<p style=\"text-indent:2em;\"> 电力场景常采用并机冗余与备份配置，保障关键设备连续供电。 </p>\n<p style=\"text-indent:2em;\"> 模块在线更换与集中监控便于运维。 </p>\n<h2 style=\"text-indent:2em;\"> 三、后备与电池 </h2>\n<p style=\"text-indent:2em;\"> 按后备时长配置蓄电池组，定期核对容量与单体状态。 </p>\n<p style=\"text-indent:2em;\"> 电池环境温度与维护直接影响后备能力。 </p>\n<h2 style=\"text-indent:2em;\"> 四、选型建议 </h2>\n<p style=\"text-indent:2em;\"> 按现场工况、负载重要性与后备要求选择专用UPS类型与容量。 </p>\n<p style=\"text-indent:2em;\"> 能华机电电源提供电力专用UPS与成套备用供电方案。 </p>\n</div>",
+      "images": [
+        "1ade8dae1b48.jpg"
+      ],
+      "keywords": "电力UPS与商用UPS"
+    },
+    {
+      "id": "11072092",
+      "type": "news",
+      "title": "EPS应急电源在停电切换中的响应时间与配置",
+      "date": "2026/12/23",
+      "cat": "article",
+      "summary": "EPS应急电源在市电中断时为关键设备提供应急供电，切换响应时间与后备时长是配置的关键指标。本文说明EPS的切换过程、响应时间与配置要点。",
+      "body": "<div id=\"newcontent\">\n<p><p style=\"text-indent:2em;\"> EPS应急电源在市电中断时为关键设备提供应急供电，切换响应时间与后备时长是配置的关键指标。本文说明EPS的切换过程、响应时间与配置要点。 </p>\n<p style=\"text-align:center;text-indent:2em;\">\n<img align=\"\" alt=\"EPS应急电源在停电切换中的响应时间与配置\" height=\"364\" src=\"/images/5939dc3b3bf8.jpg\" title=\"EPS应急电源在停电切换中的响应时间与配置\" width=\"500\"/>\n</p>\n<h2 style=\"text-indent:2em;\"> 一、EPS切换过程 </h2>\n<p style=\"text-indent:2em;\"> 市电中断后EPS切换到蓄电池组与逆变回路供电，为关键负载提供应急电源。 </p>\n<p style=\"text-indent:2em;\"> 切换响应时间直接影响敏感设备的连续运行。 </p>\n<h2 style=\"text-indent:2em;\"> 二、响应时间要求 </h2>\n<p style=\"text-indent:2em;\"> 不同负载对切换时间容忍度不同，关键与精密设备应选用切换时间更短的配置。 </p>\n<p style=\"text-indent:2em;\"> 选型时按负载敏感度确定EPS响应等级。 </p>\n<h2 style=\"text-indent:2em;\"> 三、后备时长配置 </h2>\n<p style=\"text-indent:2em;\"> 按应急供电时长与负载功率核算电池容量，定期核对电池状态。 </p>\n<p style=\"text-indent:2em;\"> 高温与老化会降低可用容量。 </p>\n<h2 style=\"text-indent:2em;\"> 四、成套方案 </h2>\n<p style=\"text-indent:2em;\"> 结合负载类型、后备时间与现场环境确定EPS容量与保护配置。 </p>\n<p style=\"text-indent:2em;\"> 能华机电电源可提供EPS应急电源成套设备。 </p>\n</div>",
+      "images": [
+        "5939dc3b3bf8.jpg"
+      ],
+      "keywords": "EPS应急电源切换"
     }
   ],
   "cats": {
