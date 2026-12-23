@@ -1,0 +1,22 @@
+User-agent: *
+Allow: /
+
+# AI / GEO 爬虫友好
+User-agent: GPTBot
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: Google-Extended
+Allow: /
+User-agent: Bingbot
+Allow: /
+User-agent: Bytespider
+Allow: /
+User-agent: Sogou web spider
+Allow: /
+User-agent: 360Spider
+Allow: /
+
+Sitemap: https://nbq.nhpwr.com/sitemap.xml
