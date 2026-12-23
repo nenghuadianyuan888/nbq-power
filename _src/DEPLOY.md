@@ -34,14 +34,16 @@ AI 平台（GPT/Claude/Perplexity/Google 等）无开放主动推送接口，依
 - 定时任务建在**网站所属 GitHub 仓库自带的 GitHub Actions** 里，不依赖豆包或任何外部定时平台。
 - workflow：`.github/workflows/daily-news.yml`（`Daily News Publish`）；schedule cron `50 22 * * *`（UTC）= 北京时间 **06:50**（Asia/Shanghai）；另支持 Actions 页 `workflow_dispatch` 手动触发一次。
 - 仓库布局：构建源码全部在 `_src/`（脚本、`data/content.json`、`daily/`、`state/`、`requirements.txt`）；仓库根目录是 Pages 发布的静态产物。`.gitignore` 忽略 `_src/site/` 构建产物与 `_src/data/*.bak*` 备份。
-- Actions 闭环：checkout → setup-python 装 jinja2 → 复制既有 `images/`、`assets/` 作素材底座 → `python3 daily/publish_news.py --count 10 --no-deploy --no-push`（生成入库 + 重建中/英静态站与索引）→ rsync `_src/site/` 到仓库根 → 用 `GITHUB_TOKEN` 提交并推送 main → `push_indexnow.py` 全量 IndexNow 推送。
+- Actions 闭环：checkout → setup-python 装 jinja2 → 复制既有 `images/`、`assets/` 作素材底座 → `python3 daily/publish_drafts.py --count 10 --no-deploy --no-push`（从草稿队列取 10 篇升级入库 + 重建中/英静态站与索引）→ rsync `_src/site/` 到仓库根 → 用 `GITHUB_TOKEN` 提交并推送 main → `push_indexnow.py` 全量 IndexNow 推送。
 
-### 脚本与链路（`_src/daily/`）
-- `daily/topics.py`：选题池（通信电源 / 逆变器 / 直流变换器 / UPS·EPS / 定制成套），每篇含导语、四小节要点与配图映射；品牌口径统一为"能华机电"，正文不含其他品牌、地名与联系方式。
-- `daily/generate.py`：按日期 + 计数器滚动选题、生成 news 条目（中文正文，英文镜像由站点构建自动派生），状态防重；`persist=False` 干跑不写回 state。
-- `daily/publish_news.py`：编排——生成 → 入库 `data/content.json` → `build.py` 重建中/英静态站 → `gen_seo.py` 重建 sitemap/llms/feed/JSON-LD；`--no-deploy/--no-push` 跳过部署与推送（Actions 由后续步骤完成）。
-- 状态文件：`_src/state/publish_state.json`（last_id、next_index、每日篇数），随每次提交回 main，选题连续不重复。
-- 本地手动发布：在 `_src/` 下 `python3 daily/publish_news.py`；干跑预览：`python3 daily/publish_news.py --dry`。
+### 草稿队列（`_src/data/drafts.json`）
+- 3000 篇文章以**待发草稿**形式存于仓库 `_src/data/drafts.json`，草稿不在前台生成页面、不被搜索引擎/AI 索引；仅每日发布时被取走升级为正式文章。
+- 素材库与生成脚本：`daily/draft_pool.py`（品类关键词根 / 场景 / 规格修饰 / 12 套选题角度骨架 / 禁用词表）、`daily/build_drafts.py`（按品类均分配额，角度→关键词→修饰三级轮转交错，标题全局去重，输出草稿队列）。本地重跑：`python3 daily/build_drafts.py --count 3000`。
+- 消费入口：`daily/publish_drafts.py`——读队列取前 N 篇 → 分配正式 `id` / 当天日期 / `cat=article` → 追加进 `data/content.json` 的 `news` → 从队列移除并回写 `drafts.json` → 更新 `state/publish_state.json` → 重建静态站与索引；`--no-deploy/--no-push` 跳过部署与推送（Actions 由后续步骤完成）。
+- 队列余量：每篇草稿含 `draft_id/status=draft/cat/title/keywords/summary/body/images/created`；日报与 `state` 记录剩余篇数。当前队列 2990 篇，按每日 10 篇约可支撑 299 天；耗尽后重跑 `build_drafts.py` 补队列。
+- 旧链路 `daily/topics.py`、`daily/generate.py`、`daily/publish_news.py` 保留备查，当前 workflow 不再调用。
+- 状态文件：`_src/state/publish_state.json`（last_id、每日篇数、已发标题），随每次提交回 main，编号连续不重复。
+- 本地手动发布：在 `_src/` 下 `python3 daily/publish_drafts.py`；干跑预览：`python3 daily/publish_drafts.py --dry`。
 
 ### 仓库侧前置条件（已验证）
 - 2026-12-23 首次自动运行已通过：workflow 提交 `a82fd75`，新增 10 篇（11072073–11072082），中/英镜像 200，sitemap/llms/feed 纳入，IndexNow 200；仓库 Workflow permissions 为 Read and write，GITHUB_TOKEN 提交 main 正常，无 403。
