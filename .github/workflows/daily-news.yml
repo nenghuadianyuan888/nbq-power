@@ -7,8 +7,6 @@ name: Daily News Publish
 on:
   schedule:
     - cron: "50 22 * * *"
-  push:
-    branches: [main]   # main 有推送时重建；workflow 内 GITHUB_TOKEN 提交不会再次触发本流程，无循环
   workflow_dispatch: {}   # 允许在 Actions 页手动触发一次
 
 permissions:
@@ -44,10 +42,10 @@ jobs:
           cp -r ../images site/images
           cp -r ../assets site/assets
 
-      # 生成 10 篇资讯入库，重建中文根目录 + /en 英文镜像，重建 sitemap/llms/feed/JSON-LD。
+      # 从草稿队列取 10 篇升级为正式文章，重建中文根目录 + /en 英文镜像，重建 sitemap/llms/feed/JSON-LD。
       # --no-deploy / --no-push：部署与 IndexNow 由本 workflow 后续步骤完成。
-      - name: Generate articles and build site
-        run: python3 daily/publish_news.py --count 10 --no-deploy --no-push
+      - name: Pick drafts and build site
+        run: python3 daily/publish_drafts.py --count 10 --no-deploy --no-push
 
       # 把构建产物同步到仓库根目录（Pages 从 main 根目录发布）。
       - name: Sync built site to repo root

@@ -126,13 +126,13 @@ for c, label in cat_cn.items():
         lines.append(f"- [{clean(p['title'])}]({HOST}/productshow-{p['id']}.html)：{desc}")
     lines.append("")
 lines += ["## 资讯动态（最新 30）", ""]
-for n in sorted(NEWS.values(), key=lambda x: x.get("date", ""), reverse=True)[:30]:
+for n in sorted(NEWS.values(), key=lambda x: (x.get("date", ""), int(x["id"])), reverse=True)[:30]:
     lines.append(f"- [{clean(n['title'])}]({HOST}/newshow-{n['id']}.html)：{clean(n['summary'])[:80]}")
 open(os.path.join(SITE, "llms.txt"), "w", encoding="utf-8").write("\n".join(lines) + "\n")
 
 # 4) RSS feed.xml（最新资讯）
 rss_items = []
-for n in sorted(NEWS.values(), key=lambda x: x.get("date", ""), reverse=True)[:50]:
+for n in sorted(NEWS.values(), key=lambda x: (x.get("date", ""), int(x["id"])), reverse=True)[:50]:
     loc = f"{HOST}/newshow-{n['id']}.html"
     rss_items.append(
         f"    <item><title>{html.escape(clean(n['title']))}</title>\n"
