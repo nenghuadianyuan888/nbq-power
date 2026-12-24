@@ -1,5 +1,55 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>济南能华机电设备有限公司 - 资讯动态</title><link>https://nbq.nhpwr.com/</link><description>通信电源 / 逆变器 / UPS / 直流变换器 / 定制电源最新动态</description><atom:link href="https://nbq.nhpwr.com/feed.xml" rel="self" type="application/rss+xml"/>    <item><title>定制成套电源柜容量核算与备用时长如何匹配</title>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>济南能华机电设备有限公司 - 资讯动态</title><link>https://nbq.nhpwr.com/</link><description>通信电源 / 逆变器 / UPS / 直流变换器 / 定制电源最新动态</description><atom:link href="https://nbq.nhpwr.com/feed.xml" rel="self" type="application/rss+xml"/>    <item><title>定制成套电源柜在高温高湿多尘环境下的散热与防护要点</title>
+      <link>https://nbq.nhpwr.com/newshow-11072122.html</link>
+      <guid>https://nbq.nhpwr.com/newshow-11072122.html</guid>
+      <pubDate>2026/12/24</pubDate>
+      <description>通信基站常处于高温、高湿、多尘或户外条件，定制成套电源柜的散热与防护直接关系到供电可靠性。本文从散热设计、防潮防尘与降额使用几个方面，说明定制成套电源柜在恶劣工况下的防护要点。</description></item>
+    <item><title>电力专用UPS在高温高湿多尘环境下的散热与防护要点</title>
+      <link>https://nbq.nhpwr.com/newshow-11072121.html</link>
+      <guid>https://nbq.nhpwr.com/newshow-11072121.html</guid>
+      <pubDate>2026/12/24</pubDate>
+      <description>通信基站常处于高温、高湿、多尘或户外条件，电力专用UPS的散热与防护直接关系到供电可靠性。本文从散热设计、防潮防尘与降额使用几个方面，说明电力专用UPS在恶劣工况下的防护要点。</description></item>
+    <item><title>DC-DC直流变换器在高温高湿多尘环境下的散热与防护要点</title>
+      <link>https://nbq.nhpwr.com/newshow-11072120.html</link>
+      <guid>https://nbq.nhpwr.com/newshow-11072120.html</guid>
+      <pubDate>2026/12/24</pubDate>
+      <description>通信基站常处于高温、高湿、多尘或户外条件，DC-DC直流变换器的散热与防护直接关系到供电可靠性。本文从散热设计、防潮防尘与降额使用几个方面，说明DC-DC直流变换器在恶劣工况下的防护要点。</description></item>
+    <item><title>正弦波逆变器在高温高湿多尘环境下的散热与防护要点</title>
+      <link>https://nbq.nhpwr.com/newshow-11072119.html</link>
+      <guid>https://nbq.nhpwr.com/newshow-11072119.html</guid>
+      <pubDate>2026/12/24</pubDate>
+      <description>通信基站常处于高温、高湿、多尘或户外条件，正弦波逆变器的散热与防护直接关系到供电可靠性。本文从散热设计、防潮防尘与降额使用几个方面，说明正弦波逆变器在恶劣工况下的防护要点。</description></item>
+    <item><title>48V通信电源在高温高湿多尘环境下的散热与防护要点</title>
+      <link>https://nbq.nhpwr.com/newshow-11072118.html</link>
+      <guid>https://nbq.nhpwr.com/newshow-11072118.html</guid>
+      <pubDate>2026/12/24</pubDate>
+      <description>通信基站常处于高温、高湿、多尘或户外条件，48V通信电源的散热与防护直接关系到供电可靠性。本文从散热设计、防潮防尘与降额使用几个方面，说明48V通信电源在恶劣工况下的防护要点。</description></item>
+    <item><title>定制成套电源柜并机冗余配置对供电可用性的提升作用</title>
+      <link>https://nbq.nhpwr.com/newshow-11072117.html</link>
+      <guid>https://nbq.nhpwr.com/newshow-11072117.html</guid>
+      <pubDate>2026/12/24</pubDate>
+      <description>多台定制成套电源柜并联运行时，冗余配置可以在单台故障时保障负载不中断，是提升供电可用性的重要手段。本文从冗余架构、均流要求与切换方式几个方面，说明定制成套电源柜在通信基站的并机冗余思路。</description></item>
+    <item><title>电力专用UPS并机冗余配置对供电可用性的提升作用</title>
+      <link>https://nbq.nhpwr.com/newshow-11072116.html</link>
+      <guid>https://nbq.nhpwr.com/newshow-11072116.html</guid>
+      <pubDate>2026/12/24</pubDate>
+      <description>多台电力专用UPS并联运行时，冗余配置可以在单台故障时保障负载不中断，是提升供电可用性的重要手段。本文从冗余架构、均流要求与切换方式几个方面，说明电力专用UPS在通信基站的并机冗余思路。</description></item>
+    <item><title>DC-DC直流变换器并机冗余配置对供电可用性的提升作用</title>
+      <link>https://nbq.nhpwr.com/newshow-11072115.html</link>
+      <guid>https://nbq.nhpwr.com/newshow-11072115.html</guid>
+      <pubDate>2026/12/24</pubDate>
+      <description>多台DC-DC直流变换器并联运行时，冗余配置可以在单台故障时保障负载不中断，是提升供电可用性的重要手段。本文从冗余架构、均流要求与切换方式几个方面，说明DC-DC直流变换器在通信基站的并机冗余…</description></item>
+    <item><title>正弦波逆变器并机冗余配置对供电可用性的提升作用</title>
+      <link>https://nbq.nhpwr.com/newshow-11072114.html</link>
+      <guid>https://nbq.nhpwr.com/newshow-11072114.html</guid>
+      <pubDate>2026/12/24</pubDate>
+      <description>多台正弦波逆变器并联运行时，冗余配置可以在单台故障时保障负载不中断，是提升供电可用性的重要手段。本文从冗余架构、均流要求与切换方式几个方面，说明正弦波逆变器在通信基站的并机冗余思路。</description></item>
+    <item><title>48V通信电源并机冗余配置对供电可用性的提升作用</title>
+      <link>https://nbq.nhpwr.com/newshow-11072113.html</link>
+      <guid>https://nbq.nhpwr.com/newshow-11072113.html</guid>
+      <pubDate>2026/12/24</pubDate>
+      <description>多台48V通信电源并联运行时，冗余配置可以在单台故障时保障负载不中断，是提升供电可用性的重要手段。本文从冗余架构、均流要求与切换方式几个方面，说明48V通信电源在通信基站的并机冗余思路。</description></item>
+    <item><title>定制成套电源柜容量核算与备用时长如何匹配</title>
       <link>https://nbq.nhpwr.com/newshow-11072112.html</link>
       <guid>https://nbq.nhpwr.com/newshow-11072112.html</guid>
       <pubDate>2026/12/23</pubDate>
@@ -198,54 +248,4 @@
       <link>https://nbq.nhpwr.com/newshow-11072073.html</link>
       <guid>https://nbq.nhpwr.com/newshow-11072073.html</guid>
       <pubDate>2026/12/23</pubDate>
-      <description>离网场景下逆变器把直流电转为交流负载供电，选型需匹配负载类型、功率余量与电池体系。本文从负载统计、波形要求与余量预留几个方面，说明48V逆变电源的选型要点。</description></item>
-    <item><title>老旧机房通信电源改造时电缆与空开的复核</title>
-      <link>https://nbq.nhpwr.com/newshow-11072072.html</link>
-      <guid>https://nbq.nhpwr.com/newshow-11072072.html</guid>
-      <pubDate>2026/12/23</pubDate>
-      <description>老旧机房电源改造时，原有电缆截面、空开容量与接地常按旧负荷配置，直接换新电源可能留下隐患。本文说明改造前复核电缆、空开与保护配置的注意事项。</description></item>
-    <item><title>户外一体化通信机柜电源的防尘防潮设计</title>
-      <link>https://nbq.nhpwr.com/newshow-11072071.html</link>
-      <guid>https://nbq.nhpwr.com/newshow-11072071.html</guid>
-      <pubDate>2026/12/23</pubDate>
-      <description>户外一体化机柜直接暴露在风吹日晒与粉尘潮气中，电源的防尘防潮设计直接影响使用寿命。本文从柜体防护、风道密封与器件防潮几个方面说明户外机柜电源的设计要点。</description></item>
-    <item><title>通信电源并机冗余配置对可用性的提升作用</title>
-      <link>https://nbq.nhpwr.com/newshow-11072070.html</link>
-      <guid>https://nbq.nhpwr.com/newshow-11072070.html</guid>
-      <pubDate>2026/12/23</pubDate>
-      <description>并机冗余通过多模块并联与备份，在单台设备故障时保障负载持续供电，是提升通信电源可用性的常用手段。本文说明冗余配置的基本形式、容量余量与适用场景。</description></item>
-    <item><title>高频开关整流模块的效率、纹波与稳压精度怎么看</title>
-      <link>https://nbq.nhpwr.com/newshow-11072069.html</link>
-      <guid>https://nbq.nhpwr.com/newshow-11072069.html</guid>
-      <pubDate>2026/12/23</pubDate>
-      <description>效率、纹波、稳压精度是衡量高频开关整流模块的关键指标。理解这些指标的含义与对负载的影响，有助于合理选型与验收。本文逐项说明整流模块主要性能指标的判断方法。</description></item>
-    <item><title>机房通信电源蓄电池组的日常维护与容量核对</title>
-      <link>https://nbq.nhpwr.com/newshow-11072068.html</link>
-      <guid>https://nbq.nhpwr.com/newshow-11072068.html</guid>
-      <pubDate>2026/12/23</pubDate>
-      <description>蓄电池组是通信电源后备供电的关键，容量衰减、单体落后与连接松动都会拉低后备能力。本文说明蓄电池组日常维护、容量核对与定期充放电的基本方法。</description></item>
-    <item><title>通信电源屏进线柜与馈线支路的配置思路</title>
-      <link>https://nbq.nhpwr.com/newshow-11072067.html</link>
-      <guid>https://nbq.nhpwr.com/newshow-11072067.html</guid>
-      <pubDate>2026/12/23</pubDate>
-      <description>通信电源屏把整流模块、监控、进线与馈线支路集成到同一柜体，支路配置直接关系到负载分配与检修安全。本文说明电源屏进线柜、馈线支路与保护配置的基本思路。</description></item>
-    <item><title>嵌入式通信电源日常巡检需要关注哪些指标</title>
-      <link>https://nbq.nhpwr.com/newshow-11072066.html</link>
-      <guid>https://nbq.nhpwr.com/newshow-11072066.html</guid>
-      <pubDate>2026/12/23</pubDate>
-      <description>嵌入式通信电源是机房供电的核心设备，日常巡检及时发现电压、电流、温升与告警异常，能避免故障扩大。本文列出嵌入式电源巡检应关注的主要电气指标与常见告警项。</description></item>
-    <item><title>基站通信电源在高温高湿环境下的散热与防护要点</title>
-      <link>https://nbq.nhpwr.com/newshow-11072065.html</link>
-      <guid>https://nbq.nhpwr.com/newshow-11072065.html</guid>
-      <pubDate>2026/12/23</pubDate>
-      <description>基站与户外机柜常处于高温、高湿、多尘环境，电源的散热与防护直接关系到供电可靠性。本文从风道设计、防潮防尘与降额使用几个方面，说明高温高湿工况下通信电源的防护要点。</description></item>
-    <item><title>通信电源模块均流不均的常见原因与排查方向</title>
-      <link>https://nbq.nhpwr.com/newshow-11072064.html</link>
-      <guid>https://nbq.nhpwr.com/newshow-11072064.html</guid>
-      <pubDate>2026/12/23</pubDate>
-      <description>多模块并联运行时，均流偏差过大会使部分模块长期重载、另一部分轻载，影响整机寿命与可靠性。本文梳理通信电源模块均流不均的常见原因，并给出从采样、连线到模块一致性的排查方向。</description></item>
-    <item><title>48V通信电源容量核算与备用时长怎么匹配</title>
-      <link>https://nbq.nhpwr.com/newshow-11072063.html</link>
-      <guid>https://nbq.nhpwr.com/newshow-11072063.html</guid>
-      <pubDate>2026/12/23</pubDate>
-      <description>48V通信电源的容量与备用时长，需要结合负载电流、蓄电池配置与供电要求综合核算。容量选小会导致后备不足，选大则增加成本与占地。本文从负载统计、电池配比与冗余配置三个方面，说明通信电源容量与备用…</description></item></channel></rss>
+      <description>离网场景下逆变器把直流电转为交流负载供电，选型需匹配负载类型、功率余量与电池体系。本文从负载统计、波形要求与余量预留几个方面，说明48V逆变电源的选型要点。</description></item></channel></rss>
