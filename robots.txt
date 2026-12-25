@@ -20,3 +20,13 @@ User-agent: 360Spider
 Allow: /
 
 Sitemap: https://nbq.nhpwr.com/sitemap.xml
+
+# AI 搜索爬虫（GEO 引用优化）
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+User-agent: Claude-SearchBot
+Allow: /
+
+# 机器可读索引：/llms.txt
