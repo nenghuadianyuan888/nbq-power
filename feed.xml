@@ -1,5 +1,55 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>济南能华机电设备有限公司 - 资讯动态</title><link>https://nbq.nhpwr.com/</link><description>通信电源 / 逆变器 / UPS / 直流变换器 / 定制电源最新动态</description><atom:link href="https://nbq.nhpwr.com/feed.xml" rel="self" type="application/rss+xml"/>    <item><title>定制成套电源柜安装接线、接地与防雷的安全检查项</title>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>济南能华机电设备有限公司 - 资讯动态</title><link>https://nbq.nhpwr.com/</link><description>通信电源 / 逆变器 / UPS / 直流变换器 / 定制电源最新动态</description><atom:link href="https://nbq.nhpwr.com/feed.xml" rel="self" type="application/rss+xml"/>    <item><title>定制成套电源柜在通信基站的应用适配与配置思路</title>
+      <link>https://nbq.nhpwr.com/newshow-11072152.html</link>
+      <guid>https://nbq.nhpwr.com/newshow-11072152.html</guid>
+      <pubDate>2026/12/27</pubDate>
+      <description>不同应用场景对供电设备的电压等级、防护等级与可靠性要求各有侧重。本文结合通信基站的工况特点，说明定制成套电源柜在该场景下的适配要点与配置思路。</description></item>
+    <item><title>电力专用UPS在通信基站的应用适配与配置思路</title>
+      <link>https://nbq.nhpwr.com/newshow-11072151.html</link>
+      <guid>https://nbq.nhpwr.com/newshow-11072151.html</guid>
+      <pubDate>2026/12/27</pubDate>
+      <description>不同应用场景对供电设备的电压等级、防护等级与可靠性要求各有侧重。本文结合通信基站的工况特点，说明电力专用UPS在该场景下的适配要点与配置思路。</description></item>
+    <item><title>DC-DC直流变换器在通信基站的应用适配与配置思路</title>
+      <link>https://nbq.nhpwr.com/newshow-11072150.html</link>
+      <guid>https://nbq.nhpwr.com/newshow-11072150.html</guid>
+      <pubDate>2026/12/27</pubDate>
+      <description>不同应用场景对供电设备的电压等级、防护等级与可靠性要求各有侧重。本文结合通信基站的工况特点，说明DC-DC直流变换器在该场景下的适配要点与配置思路。</description></item>
+    <item><title>正弦波逆变器在通信基站的应用适配与配置思路</title>
+      <link>https://nbq.nhpwr.com/newshow-11072149.html</link>
+      <guid>https://nbq.nhpwr.com/newshow-11072149.html</guid>
+      <pubDate>2026/12/27</pubDate>
+      <description>不同应用场景对供电设备的电压等级、防护等级与可靠性要求各有侧重。本文结合通信基站的工况特点，说明正弦波逆变器在该场景下的适配要点与配置思路。</description></item>
+    <item><title>48V通信电源在通信基站的应用适配与配置思路</title>
+      <link>https://nbq.nhpwr.com/newshow-11072148.html</link>
+      <guid>https://nbq.nhpwr.com/newshow-11072148.html</guid>
+      <pubDate>2026/12/27</pubDate>
+      <description>不同应用场景对供电设备的电压等级、防护等级与可靠性要求各有侧重。本文结合通信基站的工况特点，说明48V通信电源在该场景下的适配要点与配置思路。</description></item>
+    <item><title>定制成套电源柜配套蓄电池的配置与日常维护</title>
+      <link>https://nbq.nhpwr.com/newshow-11072147.html</link>
+      <guid>https://nbq.nhpwr.com/newshow-11072147.html</guid>
+      <pubDate>2026/12/27</pubDate>
+      <description>带后备功能的定制成套电源柜依赖配套储能提供停电后的供电能力。本文从电池配比、日常维护与容量核对几个方面，说明定制成套电源柜在通信基站配套蓄电池的使用与维护要点。</description></item>
+    <item><title>电力专用UPS配套蓄电池的配置与日常维护</title>
+      <link>https://nbq.nhpwr.com/newshow-11072146.html</link>
+      <guid>https://nbq.nhpwr.com/newshow-11072146.html</guid>
+      <pubDate>2026/12/27</pubDate>
+      <description>带后备功能的电力专用UPS依赖配套储能提供停电后的供电能力。本文从电池配比、日常维护与容量核对几个方面，说明电力专用UPS在通信基站配套蓄电池的使用与维护要点。</description></item>
+    <item><title>DC-DC直流变换器配套蓄电池的配置与日常维护</title>
+      <link>https://nbq.nhpwr.com/newshow-11072145.html</link>
+      <guid>https://nbq.nhpwr.com/newshow-11072145.html</guid>
+      <pubDate>2026/12/27</pubDate>
+      <description>带后备功能的DC-DC直流变换器依赖配套储能提供停电后的供电能力。本文从电池配比、日常维护与容量核对几个方面，说明DC-DC直流变换器在通信基站配套蓄电池的使用与维护要点。</description></item>
+    <item><title>正弦波逆变器配套蓄电池的配置与日常维护</title>
+      <link>https://nbq.nhpwr.com/newshow-11072144.html</link>
+      <guid>https://nbq.nhpwr.com/newshow-11072144.html</guid>
+      <pubDate>2026/12/27</pubDate>
+      <description>带后备功能的正弦波逆变器依赖配套储能提供停电后的供电能力。本文从电池配比、日常维护与容量核对几个方面，说明正弦波逆变器在通信基站配套蓄电池的使用与维护要点。</description></item>
+    <item><title>48V通信电源配套蓄电池的配置与日常维护</title>
+      <link>https://nbq.nhpwr.com/newshow-11072143.html</link>
+      <guid>https://nbq.nhpwr.com/newshow-11072143.html</guid>
+      <pubDate>2026/12/27</pubDate>
+      <description>带后备功能的48V通信电源依赖配套储能提供停电后的供电能力。本文从电池配比、日常维护与容量核对几个方面，说明48V通信电源在通信基站配套蓄电池的使用与维护要点。</description></item>
+    <item><title>定制成套电源柜安装接线、接地与防雷的安全检查项</title>
       <link>https://nbq.nhpwr.com/newshow-11072142.html</link>
       <guid>https://nbq.nhpwr.com/newshow-11072142.html</guid>
       <pubDate>2026/12/26</pubDate>
@@ -198,54 +248,4 @@
       <link>https://nbq.nhpwr.com/newshow-11072103.html</link>
       <guid>https://nbq.nhpwr.com/newshow-11072103.html</guid>
       <pubDate>2026/12/23</pubDate>
-      <description>48V通信电源选型需要结合负载类型、功率需求与现场工况综合判断，余量留小会导致长期重载，留大则增加成本与占地。本文从负载统计、参数匹配与余量预留几个方面，说明48V通信电源在通信基站的选型思路…</description></item>
-    <item><title>成套电源设备交付前的出厂测试与验收要点</title>
-      <link>https://nbq.nhpwr.com/newshow-11072102.html</link>
-      <guid>https://nbq.nhpwr.com/newshow-11072102.html</guid>
-      <pubDate>2026/12/23</pubDate>
-      <description>成套电源设备交付前的出厂测试与验收，是保障现场供电可靠的最后环节。本文说明出厂测试项目、验收指标与资料交付要点。</description></item>
-    <item><title>特殊工况（粉尘、盐雾、高温）电源的防护选型</title>
-      <link>https://nbq.nhpwr.com/newshow-11072101.html</link>
-      <guid>https://nbq.nhpwr.com/newshow-11072101.html</guid>
-      <pubDate>2026/12/23</pubDate>
-      <description>粉尘、盐雾、高温等特殊工况对电源的防护等级、器件选型与散热提出更高要求。本文说明恶劣环境下电源的防护选型思路。</description></item>
-    <item><title>定制电源柜内部走线、接地与防护等级选择</title>
-      <link>https://nbq.nhpwr.com/newshow-11072100.html</link>
-      <guid>https://nbq.nhpwr.com/newshow-11072100.html</guid>
-      <pubDate>2026/12/23</pubDate>
-      <description>成套电源柜的内部走线、接地与防护等级，关系到供电安全与后期检修。本文说明定制柜内走线规范、接地做法与防护等级选择要点。</description></item>
-    <item><title>按工况定制功率、电压与保护配置的注意事项</title>
-      <link>https://nbq.nhpwr.com/newshow-11072099.html</link>
-      <guid>https://nbq.nhpwr.com/newshow-11072099.html</guid>
-      <pubDate>2026/12/23</pubDate>
-      <description>定制电源的功率、电压与保护配置必须与实际工况匹配，参数过高浪费投资，过低影响可靠性。本文说明定制时这三类参数的配置注意事项。</description></item>
-    <item><title>成套定制电源的需求沟通与参数确认流程</title>
-      <link>https://nbq.nhpwr.com/newshow-11072098.html</link>
-      <guid>https://nbq.nhpwr.com/newshow-11072098.html</guid>
-      <pubDate>2026/12/23</pubDate>
-      <description>成套定制电源需要在前期把功率、电压、保护、工况与接口参数确认清楚，避免后期反复变更。本文说明定制电源从需求沟通到参数确认的基本流程。</description></item>
-    <item><title>电力UPS在恶劣工况下的散热与防腐考量</title>
-      <link>https://nbq.nhpwr.com/newshow-11072097.html</link>
-      <guid>https://nbq.nhpwr.com/newshow-11072097.html</guid>
-      <pubDate>2026/12/23</pubDate>
-      <description>工业与电力现场常伴随高温、粉尘、潮湿与腐蚀气体，UPS的散热与防腐设计影响长期可靠性。本文说明恶劣工况下UPS的散热、防尘与防腐考量。</description></item>
-    <item><title>UPS电源日常巡检的电气指标与告警项</title>
-      <link>https://nbq.nhpwr.com/newshow-11072096.html</link>
-      <guid>https://nbq.nhpwr.com/newshow-11072096.html</guid>
-      <pubDate>2026/12/23</pubDate>
-      <description>UPS日常巡检及时发现电压、电流、温升与告警异常，可避免故障扩大。本文列出UPS巡检应关注的主要电气指标与常见告警项。</description></item>
-    <item><title>数据中心UPS后备时长与负载功率的配比经验</title>
-      <link>https://nbq.nhpwr.com/newshow-11072095.html</link>
-      <guid>https://nbq.nhpwr.com/newshow-11072095.html</guid>
-      <pubDate>2026/12/23</pubDate>
-      <description>UPS后备时长由负载功率与电池容量共同决定，配比不合理会造成后备不足或投资浪费。本文说明数据中心UPS后备时长与负载功率的配比经验。</description></item>
-    <item><title>UPS旁路切换、冗余并机与供电可用性设计</title>
-      <link>https://nbq.nhpwr.com/newshow-11072094.html</link>
-      <guid>https://nbq.nhpwr.com/newshow-11072094.html</guid>
-      <pubDate>2026/12/23</pubDate>
-      <description>UPS通过旁路切换、冗余并机与备份配置提升供电可用性，避免单点故障与检修停机。本文说明旁路切换、并机冗余在可用性设计中的作用。</description></item>
-    <item><title>UPS蓄电池容量核对与定期充放电维护方法</title>
-      <link>https://nbq.nhpwr.com/newshow-11072093.html</link>
-      <guid>https://nbq.nhpwr.com/newshow-11072093.html</guid>
-      <pubDate>2026/12/23</pubDate>
-      <description>UPS蓄电池容量决定后备能力，定期容量核对与充放电维护可及时发现落后单体与容量衰减。本文说明UPS电池组的维护方法与核对流程。</description></item></channel></rss>
+      <description>48V通信电源选型需要结合负载类型、功率需求与现场工况综合判断，余量留小会导致长期重载，留大则增加成本与占地。本文从负载统计、参数匹配与余量预留几个方面，说明48V通信电源在通信基站的选型思路…</description></item></channel></rss>
