@@ -1,5 +1,55 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>济南能华机电设备有限公司 - 资讯动态</title><link>https://nbq.nhpwr.com/</link><description>通信电源 / 逆变器 / UPS / 直流变换器 / 定制电源最新动态</description><atom:link href="https://nbq.nhpwr.com/feed.xml" rel="self" type="application/rss+xml"/>    <item><title>定制成套电源柜交付前出厂测试与现场验收要点</title>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>济南能华机电设备有限公司 - 资讯动态</title><link>https://nbq.nhpwr.com/</link><description>通信电源 / 逆变器 / UPS / 直流变换器 / 定制电源最新动态</description><atom:link href="https://nbq.nhpwr.com/feed.xml" rel="self" type="application/rss+xml"/>    <item><title>嵌入式开关电源系统容量核算与备用时长如何匹配</title>
+      <link>https://nbq.nhpwr.com/newshow-11072172.html</link>
+      <guid>https://nbq.nhpwr.com/newshow-11072172.html</guid>
+      <pubDate>2026/12/29</pubDate>
+      <description>嵌入式开关电源系统的容量与备用时长，需要结合负载电流、配套储能与供电要求综合核算。容量选小会导致后备不足，选大则增加成本与占地。本文从负载统计、配比核算与冗余配置几个方面，说明嵌入式开关电源系…</description></item>
+    <item><title>通信UPS容量核算与备用时长如何匹配</title>
+      <link>https://nbq.nhpwr.com/newshow-11072171.html</link>
+      <guid>https://nbq.nhpwr.com/newshow-11072171.html</guid>
+      <pubDate>2026/12/29</pubDate>
+      <description>通信UPS的容量与备用时长，需要结合负载电流、配套储能与供电要求综合核算。容量选小会导致后备不足，选大则增加成本与占地。本文从负载统计、配比核算与冗余配置几个方面，说明通信UPS在通信基站的容…</description></item>
+    <item><title>直流转换器容量核算与备用时长如何匹配</title>
+      <link>https://nbq.nhpwr.com/newshow-11072170.html</link>
+      <guid>https://nbq.nhpwr.com/newshow-11072170.html</guid>
+      <pubDate>2026/12/29</pubDate>
+      <description>直流转换器的容量与备用时长，需要结合负载电流、配套储能与供电要求综合核算。容量选小会导致后备不足，选大则增加成本与占地。本文从负载统计、配比核算与冗余配置几个方面，说明直流转换器在通信基站的容…</description></item>
+    <item><title>离网逆变器容量核算与备用时长如何匹配</title>
+      <link>https://nbq.nhpwr.com/newshow-11072169.html</link>
+      <guid>https://nbq.nhpwr.com/newshow-11072169.html</guid>
+      <pubDate>2026/12/29</pubDate>
+      <description>离网逆变器的容量与备用时长，需要结合负载电流、配套储能与供电要求综合核算。容量选小会导致后备不足，选大则增加成本与占地。本文从负载统计、配比核算与冗余配置几个方面，说明离网逆变器在通信基站的容…</description></item>
+    <item><title>通信电源屏容量核算与备用时长如何匹配</title>
+      <link>https://nbq.nhpwr.com/newshow-11072168.html</link>
+      <guid>https://nbq.nhpwr.com/newshow-11072168.html</guid>
+      <pubDate>2026/12/29</pubDate>
+      <description>通信电源屏的容量与备用时长，需要结合负载电流、配套储能与供电要求综合核算。容量选小会导致后备不足，选大则增加成本与占地。本文从负载统计、配比核算与冗余配置几个方面，说明通信电源屏在通信基站的容…</description></item>
+    <item><title>嵌入式开关电源系统的选型要点与负载余量怎么留</title>
+      <link>https://nbq.nhpwr.com/newshow-11072167.html</link>
+      <guid>https://nbq.nhpwr.com/newshow-11072167.html</guid>
+      <pubDate>2026/12/29</pubDate>
+      <description>嵌入式开关电源系统选型需要结合负载类型、功率需求与现场工况综合判断，余量留小会导致长期重载，留大则增加成本与占地。本文从负载统计、参数匹配与余量预留几个方面，说明嵌入式开关电源系统在通信基站的…</description></item>
+    <item><title>通信UPS的选型要点与负载余量怎么留</title>
+      <link>https://nbq.nhpwr.com/newshow-11072166.html</link>
+      <guid>https://nbq.nhpwr.com/newshow-11072166.html</guid>
+      <pubDate>2026/12/29</pubDate>
+      <description>通信UPS选型需要结合负载类型、功率需求与现场工况综合判断，余量留小会导致长期重载，留大则增加成本与占地。本文从负载统计、参数匹配与余量预留几个方面，说明通信UPS在通信基站的选型思路。</description></item>
+    <item><title>直流转换器的选型要点与负载余量怎么留</title>
+      <link>https://nbq.nhpwr.com/newshow-11072165.html</link>
+      <guid>https://nbq.nhpwr.com/newshow-11072165.html</guid>
+      <pubDate>2026/12/29</pubDate>
+      <description>直流转换器选型需要结合负载类型、功率需求与现场工况综合判断，余量留小会导致长期重载，留大则增加成本与占地。本文从负载统计、参数匹配与余量预留几个方面，说明直流转换器在通信基站的选型思路。</description></item>
+    <item><title>离网逆变器的选型要点与负载余量怎么留</title>
+      <link>https://nbq.nhpwr.com/newshow-11072164.html</link>
+      <guid>https://nbq.nhpwr.com/newshow-11072164.html</guid>
+      <pubDate>2026/12/29</pubDate>
+      <description>离网逆变器选型需要结合负载类型、功率需求与现场工况综合判断，余量留小会导致长期重载，留大则增加成本与占地。本文从负载统计、参数匹配与余量预留几个方面，说明离网逆变器在通信基站的选型思路。</description></item>
+    <item><title>通信电源屏的选型要点与负载余量怎么留</title>
+      <link>https://nbq.nhpwr.com/newshow-11072163.html</link>
+      <guid>https://nbq.nhpwr.com/newshow-11072163.html</guid>
+      <pubDate>2026/12/29</pubDate>
+      <description>通信电源屏选型需要结合负载类型、功率需求与现场工况综合判断，余量留小会导致长期重载，留大则增加成本与占地。本文从负载统计、参数匹配与余量预留几个方面，说明通信电源屏在通信基站的选型思路。</description></item>
+    <item><title>定制成套电源柜交付前出厂测试与现场验收要点</title>
       <link>https://nbq.nhpwr.com/newshow-11072162.html</link>
       <guid>https://nbq.nhpwr.com/newshow-11072162.html</guid>
       <pubDate>2026/12/28</pubDate>
@@ -198,54 +248,4 @@
       <link>https://nbq.nhpwr.com/newshow-11072123.html</link>
       <guid>https://nbq.nhpwr.com/newshow-11072123.html</guid>
       <pubDate>2026/12/25</pubDate>
-      <description>定期巡检是保障48V通信电源稳定运行的基础工作。本文结合通信基站的运行特点，梳理48V通信电源日常巡检应关注的电气指标、状态指示与告警项，便于运维人员快速掌握设备状态。</description></item>
-    <item><title>定制成套电源柜在高温高湿多尘环境下的散热与防护要点</title>
-      <link>https://nbq.nhpwr.com/newshow-11072122.html</link>
-      <guid>https://nbq.nhpwr.com/newshow-11072122.html</guid>
-      <pubDate>2026/12/24</pubDate>
-      <description>通信基站常处于高温、高湿、多尘或户外条件，定制成套电源柜的散热与防护直接关系到供电可靠性。本文从散热设计、防潮防尘与降额使用几个方面，说明定制成套电源柜在恶劣工况下的防护要点。</description></item>
-    <item><title>电力专用UPS在高温高湿多尘环境下的散热与防护要点</title>
-      <link>https://nbq.nhpwr.com/newshow-11072121.html</link>
-      <guid>https://nbq.nhpwr.com/newshow-11072121.html</guid>
-      <pubDate>2026/12/24</pubDate>
-      <description>通信基站常处于高温、高湿、多尘或户外条件，电力专用UPS的散热与防护直接关系到供电可靠性。本文从散热设计、防潮防尘与降额使用几个方面，说明电力专用UPS在恶劣工况下的防护要点。</description></item>
-    <item><title>DC-DC直流变换器在高温高湿多尘环境下的散热与防护要点</title>
-      <link>https://nbq.nhpwr.com/newshow-11072120.html</link>
-      <guid>https://nbq.nhpwr.com/newshow-11072120.html</guid>
-      <pubDate>2026/12/24</pubDate>
-      <description>通信基站常处于高温、高湿、多尘或户外条件，DC-DC直流变换器的散热与防护直接关系到供电可靠性。本文从散热设计、防潮防尘与降额使用几个方面，说明DC-DC直流变换器在恶劣工况下的防护要点。</description></item>
-    <item><title>正弦波逆变器在高温高湿多尘环境下的散热与防护要点</title>
-      <link>https://nbq.nhpwr.com/newshow-11072119.html</link>
-      <guid>https://nbq.nhpwr.com/newshow-11072119.html</guid>
-      <pubDate>2026/12/24</pubDate>
-      <description>通信基站常处于高温、高湿、多尘或户外条件，正弦波逆变器的散热与防护直接关系到供电可靠性。本文从散热设计、防潮防尘与降额使用几个方面，说明正弦波逆变器在恶劣工况下的防护要点。</description></item>
-    <item><title>48V通信电源在高温高湿多尘环境下的散热与防护要点</title>
-      <link>https://nbq.nhpwr.com/newshow-11072118.html</link>
-      <guid>https://nbq.nhpwr.com/newshow-11072118.html</guid>
-      <pubDate>2026/12/24</pubDate>
-      <description>通信基站常处于高温、高湿、多尘或户外条件，48V通信电源的散热与防护直接关系到供电可靠性。本文从散热设计、防潮防尘与降额使用几个方面，说明48V通信电源在恶劣工况下的防护要点。</description></item>
-    <item><title>定制成套电源柜并机冗余配置对供电可用性的提升作用</title>
-      <link>https://nbq.nhpwr.com/newshow-11072117.html</link>
-      <guid>https://nbq.nhpwr.com/newshow-11072117.html</guid>
-      <pubDate>2026/12/24</pubDate>
-      <description>多台定制成套电源柜并联运行时，冗余配置可以在单台故障时保障负载不中断，是提升供电可用性的重要手段。本文从冗余架构、均流要求与切换方式几个方面，说明定制成套电源柜在通信基站的并机冗余思路。</description></item>
-    <item><title>电力专用UPS并机冗余配置对供电可用性的提升作用</title>
-      <link>https://nbq.nhpwr.com/newshow-11072116.html</link>
-      <guid>https://nbq.nhpwr.com/newshow-11072116.html</guid>
-      <pubDate>2026/12/24</pubDate>
-      <description>多台电力专用UPS并联运行时，冗余配置可以在单台故障时保障负载不中断，是提升供电可用性的重要手段。本文从冗余架构、均流要求与切换方式几个方面，说明电力专用UPS在通信基站的并机冗余思路。</description></item>
-    <item><title>DC-DC直流变换器并机冗余配置对供电可用性的提升作用</title>
-      <link>https://nbq.nhpwr.com/newshow-11072115.html</link>
-      <guid>https://nbq.nhpwr.com/newshow-11072115.html</guid>
-      <pubDate>2026/12/24</pubDate>
-      <description>多台DC-DC直流变换器并联运行时，冗余配置可以在单台故障时保障负载不中断，是提升供电可用性的重要手段。本文从冗余架构、均流要求与切换方式几个方面，说明DC-DC直流变换器在通信基站的并机冗余…</description></item>
-    <item><title>正弦波逆变器并机冗余配置对供电可用性的提升作用</title>
-      <link>https://nbq.nhpwr.com/newshow-11072114.html</link>
-      <guid>https://nbq.nhpwr.com/newshow-11072114.html</guid>
-      <pubDate>2026/12/24</pubDate>
-      <description>多台正弦波逆变器并联运行时，冗余配置可以在单台故障时保障负载不中断，是提升供电可用性的重要手段。本文从冗余架构、均流要求与切换方式几个方面，说明正弦波逆变器在通信基站的并机冗余思路。</description></item>
-    <item><title>48V通信电源并机冗余配置对供电可用性的提升作用</title>
-      <link>https://nbq.nhpwr.com/newshow-11072113.html</link>
-      <guid>https://nbq.nhpwr.com/newshow-11072113.html</guid>
-      <pubDate>2026/12/24</pubDate>
-      <description>多台48V通信电源并联运行时，冗余配置可以在单台故障时保障负载不中断，是提升供电可用性的重要手段。本文从冗余架构、均流要求与切换方式几个方面，说明48V通信电源在通信基站的并机冗余思路。</description></item></channel></rss>
+      <description>定期巡检是保障48V通信电源稳定运行的基础工作。本文结合通信基站的运行特点，梳理48V通信电源日常巡检应关注的电气指标、状态指示与告警项，便于运维人员快速掌握设备状态。</description></item></channel></rss>
