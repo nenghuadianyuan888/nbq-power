@@ -1,5 +1,55 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>济南能华机电设备有限公司 - 资讯动态</title><link>https://nbq.nhpwr.com/</link><description>通信电源 / 逆变器 / UPS / 直流变换器 / 定制电源最新动态</description><atom:link href="https://nbq.nhpwr.com/feed.xml" rel="self" type="application/rss+xml"/>    <item><title>嵌入式开关电源系统安装接线、接地与防雷的安全检查项</title>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>济南能华机电设备有限公司 - 资讯动态</title><link>https://nbq.nhpwr.com/</link><description>通信电源 / 逆变器 / UPS / 直流变换器 / 定制电源最新动态</description><atom:link href="https://nbq.nhpwr.com/feed.xml" rel="self" type="application/rss+xml"/>    <item><title>嵌入式开关电源系统在通信基站的应用适配与配置思路</title>
+      <link>https://nbq.nhpwr.com/newshow-11072212.html</link>
+      <guid>https://nbq.nhpwr.com/newshow-11072212.html</guid>
+      <pubDate>2027/01/02</pubDate>
+      <description>不同应用场景对供电设备的电压等级、防护等级与可靠性要求各有侧重。本文结合通信基站的工况特点，说明嵌入式开关电源系统在该场景下的适配要点与配置思路。</description></item>
+    <item><title>通信UPS在通信基站的应用适配与配置思路</title>
+      <link>https://nbq.nhpwr.com/newshow-11072211.html</link>
+      <guid>https://nbq.nhpwr.com/newshow-11072211.html</guid>
+      <pubDate>2027/01/02</pubDate>
+      <description>不同应用场景对供电设备的电压等级、防护等级与可靠性要求各有侧重。本文结合通信基站的工况特点，说明通信UPS在该场景下的适配要点与配置思路。</description></item>
+    <item><title>直流转换器在通信基站的应用适配与配置思路</title>
+      <link>https://nbq.nhpwr.com/newshow-11072210.html</link>
+      <guid>https://nbq.nhpwr.com/newshow-11072210.html</guid>
+      <pubDate>2027/01/02</pubDate>
+      <description>不同应用场景对供电设备的电压等级、防护等级与可靠性要求各有侧重。本文结合通信基站的工况特点，说明直流转换器在该场景下的适配要点与配置思路。</description></item>
+    <item><title>离网逆变器在通信基站的应用适配与配置思路</title>
+      <link>https://nbq.nhpwr.com/newshow-11072209.html</link>
+      <guid>https://nbq.nhpwr.com/newshow-11072209.html</guid>
+      <pubDate>2027/01/02</pubDate>
+      <description>不同应用场景对供电设备的电压等级、防护等级与可靠性要求各有侧重。本文结合通信基站的工况特点，说明离网逆变器在该场景下的适配要点与配置思路。</description></item>
+    <item><title>通信电源屏在通信基站的应用适配与配置思路</title>
+      <link>https://nbq.nhpwr.com/newshow-11072208.html</link>
+      <guid>https://nbq.nhpwr.com/newshow-11072208.html</guid>
+      <pubDate>2027/01/02</pubDate>
+      <description>不同应用场景对供电设备的电压等级、防护等级与可靠性要求各有侧重。本文结合通信基站的工况特点，说明通信电源屏在该场景下的适配要点与配置思路。</description></item>
+    <item><title>嵌入式开关电源系统配套蓄电池的配置与日常维护</title>
+      <link>https://nbq.nhpwr.com/newshow-11072207.html</link>
+      <guid>https://nbq.nhpwr.com/newshow-11072207.html</guid>
+      <pubDate>2027/01/02</pubDate>
+      <description>带后备功能的嵌入式开关电源系统依赖配套储能提供停电后的供电能力。本文从电池配比、日常维护与容量核对几个方面，说明嵌入式开关电源系统在通信基站配套蓄电池的使用与维护要点。</description></item>
+    <item><title>通信UPS配套蓄电池的配置与日常维护</title>
+      <link>https://nbq.nhpwr.com/newshow-11072206.html</link>
+      <guid>https://nbq.nhpwr.com/newshow-11072206.html</guid>
+      <pubDate>2027/01/02</pubDate>
+      <description>带后备功能的通信UPS依赖配套储能提供停电后的供电能力。本文从电池配比、日常维护与容量核对几个方面，说明通信UPS在通信基站配套蓄电池的使用与维护要点。</description></item>
+    <item><title>直流转换器配套蓄电池的配置与日常维护</title>
+      <link>https://nbq.nhpwr.com/newshow-11072205.html</link>
+      <guid>https://nbq.nhpwr.com/newshow-11072205.html</guid>
+      <pubDate>2027/01/02</pubDate>
+      <description>带后备功能的直流转换器依赖配套储能提供停电后的供电能力。本文从电池配比、日常维护与容量核对几个方面，说明直流转换器在通信基站配套蓄电池的使用与维护要点。</description></item>
+    <item><title>离网逆变器配套蓄电池的配置与日常维护</title>
+      <link>https://nbq.nhpwr.com/newshow-11072204.html</link>
+      <guid>https://nbq.nhpwr.com/newshow-11072204.html</guid>
+      <pubDate>2027/01/02</pubDate>
+      <description>带后备功能的离网逆变器依赖配套储能提供停电后的供电能力。本文从电池配比、日常维护与容量核对几个方面，说明离网逆变器在通信基站配套蓄电池的使用与维护要点。</description></item>
+    <item><title>通信电源屏配套蓄电池的配置与日常维护</title>
+      <link>https://nbq.nhpwr.com/newshow-11072203.html</link>
+      <guid>https://nbq.nhpwr.com/newshow-11072203.html</guid>
+      <pubDate>2027/01/02</pubDate>
+      <description>带后备功能的通信电源屏依赖配套储能提供停电后的供电能力。本文从电池配比、日常维护与容量核对几个方面，说明通信电源屏在通信基站配套蓄电池的使用与维护要点。</description></item>
+    <item><title>嵌入式开关电源系统安装接线、接地与防雷的安全检查项</title>
       <link>https://nbq.nhpwr.com/newshow-11072202.html</link>
       <guid>https://nbq.nhpwr.com/newshow-11072202.html</guid>
       <pubDate>2027/01/01</pubDate>
@@ -198,54 +248,4 @@
       <link>https://nbq.nhpwr.com/newshow-11072163.html</link>
       <guid>https://nbq.nhpwr.com/newshow-11072163.html</guid>
       <pubDate>2026/12/29</pubDate>
-      <description>通信电源屏选型需要结合负载类型、功率需求与现场工况综合判断，余量留小会导致长期重载，留大则增加成本与占地。本文从负载统计、参数匹配与余量预留几个方面，说明通信电源屏在通信基站的选型思路。</description></item>
-    <item><title>定制成套电源柜交付前出厂测试与现场验收要点</title>
-      <link>https://nbq.nhpwr.com/newshow-11072162.html</link>
-      <guid>https://nbq.nhpwr.com/newshow-11072162.html</guid>
-      <pubDate>2026/12/28</pubDate>
-      <description>成套定制成套电源柜交付前需要经过出厂测试，现场安装后再完成验收确认。本文从出厂检验、参数测试到现场验收几个方面，说明定制成套电源柜在通信基站交付环节应核对的要点。</description></item>
-    <item><title>电力专用UPS交付前出厂测试与现场验收要点</title>
-      <link>https://nbq.nhpwr.com/newshow-11072161.html</link>
-      <guid>https://nbq.nhpwr.com/newshow-11072161.html</guid>
-      <pubDate>2026/12/28</pubDate>
-      <description>成套电力专用UPS交付前需要经过出厂测试，现场安装后再完成验收确认。本文从出厂检验、参数测试到现场验收几个方面，说明电力专用UPS在通信基站交付环节应核对的要点。</description></item>
-    <item><title>DC-DC直流变换器交付前出厂测试与现场验收要点</title>
-      <link>https://nbq.nhpwr.com/newshow-11072160.html</link>
-      <guid>https://nbq.nhpwr.com/newshow-11072160.html</guid>
-      <pubDate>2026/12/28</pubDate>
-      <description>成套DC-DC直流变换器交付前需要经过出厂测试，现场安装后再完成验收确认。本文从出厂检验、参数测试到现场验收几个方面，说明DC-DC直流变换器在通信基站交付环节应核对的要点。</description></item>
-    <item><title>正弦波逆变器交付前出厂测试与现场验收要点</title>
-      <link>https://nbq.nhpwr.com/newshow-11072159.html</link>
-      <guid>https://nbq.nhpwr.com/newshow-11072159.html</guid>
-      <pubDate>2026/12/28</pubDate>
-      <description>成套正弦波逆变器交付前需要经过出厂测试，现场安装后再完成验收确认。本文从出厂检验、参数测试到现场验收几个方面，说明正弦波逆变器在通信基站交付环节应核对的要点。</description></item>
-    <item><title>48V通信电源交付前出厂测试与现场验收要点</title>
-      <link>https://nbq.nhpwr.com/newshow-11072158.html</link>
-      <guid>https://nbq.nhpwr.com/newshow-11072158.html</guid>
-      <pubDate>2026/12/28</pubDate>
-      <description>成套48V通信电源交付前需要经过出厂测试，现场安装后再完成验收确认。本文从出厂检验、参数测试到现场验收几个方面，说明48V通信电源在通信基站交付环节应核对的要点。</description></item>
-    <item><title>定制成套电源柜模块化设计与后期扩容方式</title>
-      <link>https://nbq.nhpwr.com/newshow-11072157.html</link>
-      <guid>https://nbq.nhpwr.com/newshow-11072157.html</guid>
-      <pubDate>2026/12/28</pubDate>
-      <description>模块化结构使定制成套电源柜可以按负载增长逐步补充模块，兼顾首期投资与后期扩展。本文从模块组成、热插拔与并机扩容几个方面，说明定制成套电源柜在通信基站的模块化应用思路。</description></item>
-    <item><title>电力专用UPS模块化设计与后期扩容方式</title>
-      <link>https://nbq.nhpwr.com/newshow-11072156.html</link>
-      <guid>https://nbq.nhpwr.com/newshow-11072156.html</guid>
-      <pubDate>2026/12/28</pubDate>
-      <description>模块化结构使电力专用UPS可以按负载增长逐步补充模块，兼顾首期投资与后期扩展。本文从模块组成、热插拔与并机扩容几个方面，说明电力专用UPS在通信基站的模块化应用思路。</description></item>
-    <item><title>DC-DC直流变换器模块化设计与后期扩容方式</title>
-      <link>https://nbq.nhpwr.com/newshow-11072155.html</link>
-      <guid>https://nbq.nhpwr.com/newshow-11072155.html</guid>
-      <pubDate>2026/12/28</pubDate>
-      <description>模块化结构使DC-DC直流变换器可以按负载增长逐步补充模块，兼顾首期投资与后期扩展。本文从模块组成、热插拔与并机扩容几个方面，说明DC-DC直流变换器在通信基站的模块化应用思路。</description></item>
-    <item><title>正弦波逆变器模块化设计与后期扩容方式</title>
-      <link>https://nbq.nhpwr.com/newshow-11072154.html</link>
-      <guid>https://nbq.nhpwr.com/newshow-11072154.html</guid>
-      <pubDate>2026/12/28</pubDate>
-      <description>模块化结构使正弦波逆变器可以按负载增长逐步补充模块，兼顾首期投资与后期扩展。本文从模块组成、热插拔与并机扩容几个方面，说明正弦波逆变器在通信基站的模块化应用思路。</description></item>
-    <item><title>48V通信电源模块化设计与后期扩容方式</title>
-      <link>https://nbq.nhpwr.com/newshow-11072153.html</link>
-      <guid>https://nbq.nhpwr.com/newshow-11072153.html</guid>
-      <pubDate>2026/12/28</pubDate>
-      <description>模块化结构使48V通信电源可以按负载增长逐步补充模块，兼顾首期投资与后期扩展。本文从模块组成、热插拔与并机扩容几个方面，说明48V通信电源在通信基站的模块化应用思路。</description></item></channel></rss>
+      <description>通信电源屏选型需要结合负载类型、功率需求与现场工况综合判断，余量留小会导致长期重载，留大则增加成本与占地。本文从负载统计、参数匹配与余量预留几个方面，说明通信电源屏在通信基站的选型思路。</description></item></channel></rss>
